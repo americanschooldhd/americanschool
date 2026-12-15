@@ -1,0 +1,2307 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>American School Dahod — Play • Learn • Fun</title>
+  <meta name="description" content="American School Dahod — A joyful, modern learning campus built around Play, Learn, and Fun in Dahod, Gujarat. Enquire now or schedule a campus visit." />
+  <link rel="icon" type="image/png" href="assets/images/img_02.png" />
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet" />
+
+  <!-- Tailwind CSS & Design System Tokens -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'primary-fixed': '#d4e3ff',
+            'surface-container-high': '#e1e8ff',
+            secondary: '#ba002d',
+            'tertiary-container': '#003d3b',
+            'on-error-container': '#93000a',
+            'surface-tint': '#446087',
+            'on-tertiary-fixed-variant': '#00504e',
+            'surface-container-highest': '#d9e2fc',
+            'secondary-container': '#e02641',
+            'surface-container-lowest': '#ffffff',
+            background: '#f9f9ff',
+            'surface-bright': '#f9f9ff',
+            'secondary-fixed-dim': '#ffb3b3',
+            'on-secondary': '#ffffff',
+            'inverse-surface': '#273044',
+            'on-tertiary-fixed': '#00201f',
+            'on-secondary-container': '#fffbff',
+            'on-background': '#121b2e',
+            surface: '#f9f9ff',
+            'outline-variant': '#c4c6cf',
+            'surface-container-low': '#f1f3ff',
+            'on-surface': '#121b2e',
+            error: '#ba1a1a',
+            'surface-container': '#e9edff',
+            'secondary-fixed': '#ffdad9',
+            'on-primary': '#ffffff',
+            'primary-container': '#19375c',
+            'on-tertiary': '#ffffff',
+            'primary-fixed-dim': '#acc8f5',
+            'surface-variant': '#d9e2fc',
+            'on-secondary-fixed-variant': '#920021',
+            'on-primary-fixed': '#001c3a',
+            'on-primary-fixed-variant': '#2b486e',
+            'on-primary-container': '#85a1cc',
+            primary: '#002144',
+            'on-surface-variant': '#43474e',
+            'on-secondary-fixed': '#400009',
+            tertiary: '#002624',
+            'inverse-on-surface': '#edf0ff',
+            'surface-dim': '#d1daf4',
+            outline: '#74777f',
+            'tertiary-fixed': '#85f5f0',
+            'on-tertiary-container': '#36afab',
+            'tertiary-fixed-dim': '#67d8d4',
+            'error-container': '#ffdad6',
+            'inverse-primary': '#acc8f5',
+          },
+          borderRadius: {
+            DEFAULT: '0.25rem',
+            lg: '0.5rem',
+            xl: '0.75rem',
+            full: '9999px',
+          },
+          spacing: {
+            'space-xs': '0.25rem',
+            'space-sm': '0.5rem',
+            gutter: '1.5rem',
+            'space-lg': '1.5rem',
+            margin: '2rem',
+            'space-2xl': '4rem',
+            'margin-sm': '1rem',
+            'gutter-sm': '1rem',
+            'space-xl': '2.5rem',
+            'margin-lg': '4rem',
+            'space-md': '1rem',
+          },
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            'display-hero': ['Plus Jakarta Sans', 'sans-serif'],
+            'headline-xl': ['Plus Jakarta Sans', 'sans-serif'],
+            'headline-lg': ['Plus Jakarta Sans', 'sans-serif'],
+            'headline-md': ['Plus Jakarta Sans', 'sans-serif'],
+            'headline-sm': ['Plus Jakarta Sans', 'sans-serif'],
+            'body-lg': ['Plus Jakarta Sans', 'sans-serif'],
+            'body-md': ['Plus Jakarta Sans', 'sans-serif'],
+            'body-sm': ['Plus Jakarta Sans', 'sans-serif'],
+            'label-lg': ['Plus Jakarta Sans', 'sans-serif'],
+            'label-md': ['Plus Jakarta Sans', 'sans-serif'],
+            'label-telemetry': ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          fontSize: {
+            'display-hero-mobile': ['34px', { lineHeight: '42px', letterSpacing: '-0.02em', fontWeight: '800' }],
+            'display-hero': ['54px', { lineHeight: '62px', letterSpacing: '-0.03em', fontWeight: '800' }],
+            'headline-xl': ['38px', { lineHeight: '46px', letterSpacing: '-0.02em', fontWeight: '700' }],
+            'headline-lg': ['30px', { lineHeight: '38px', letterSpacing: '-0.015em', fontWeight: '700' }],
+            'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.01em', fontWeight: '600' }],
+            'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.005em', fontWeight: '600' }],
+            'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0em', fontWeight: '400' }],
+            'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0em', fontWeight: '400' }],
+            'body-sm': ['14px', { lineHeight: '21px', letterSpacing: '0.01em', fontWeight: '400' }],
+            'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.02em', fontWeight: '600' }],
+            'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.04em', fontWeight: '600' }],
+            'label-telemetry': ['11px', { lineHeight: '14px', letterSpacing: '0.08em', fontWeight: '700' }],
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body class="bg-surface font-sans text-body-md text-on-surface antialiased min-h-screen flex flex-col">
+  <!-- Skip Link for Keyboard Accessibility -->
+  <a href="#main-content" class="visually-hidden focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:px-4 focus:py-2 focus:rounded-lg focus:bg-primary focus:text-white focus:font-bold">
+    Skip to main content
+  </a>
+
+  <!-- FIXED HEADER -->
+  <header class="fixed top-0 inset-x-0 z-50 flex flex-col">
+    <!-- Top Utility Bar -->
+    <div class="w-full bg-primary text-on-primary border-b border-primary-container/40">
+      <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-16 h-9 flex items-center justify-between text-label-telemetry">
+        <div class="flex items-center gap-3">
+          <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-tertiary-container/80 text-tertiary-fixed">
+            <span class="relative flex h-2 w-2">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-tertiary-fixed opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2 w-2 bg-tertiary-fixed"></span>
+            </span>
+            <span class="uppercase tracking-wider">Campus Active</span>
+          </div>
+          <span class="hidden sm:inline text-primary-fixed-dim/60">•</span>
+          <span class="hidden sm:inline text-on-primary font-medium tracking-normal">Admissions Open — Welcoming Young Learners</span>
+        </div>
+
+        <div class="flex items-center gap-4 lg:gap-6 text-primary-fixed-dim">
+          <div class="hidden md:flex items-center gap-3 tracking-normal font-normal">
+            <a href="#book-visit" class="flex items-center gap-1 hover:text-white transition-colors">
+              <span class="material-symbols-outlined text-[14px]">location_on</span>
+              <span>Dahod, Gujarat</span>
+            </a>
+            <span>|</span>
+            <a href="tel:+917303030080" class="flex items-center gap-1 hover:text-white transition-colors">
+              <span class="material-symbols-outlined text-[14px]">call</span>
+              <span>+91 73030 30080</span>
+            </a>
+            <span>|</span>
+            <a href="mailto:americanschool.dhd@gmail.com" class="flex items-center gap-1 hover:text-white transition-colors">
+              <span class="material-symbols-outlined text-[14px]">mail</span>
+              <span>americanschool.dhd@gmail.com</span>
+            </a>
+          </div>
+          <button type="button" data-modal-key="portal-connect" class="inline-flex items-center gap-1 text-tertiary-fixed font-semibold hover:text-white transition-colors">
+            <span class="material-symbols-outlined text-[14px]">support_agent</span>
+            <span>Parent Desk</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Navigation Bar -->
+    <div class="w-full bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_4px_20px_-2px_rgba(25,55,92,0.06)] border-b border-outline-variant/30">
+      <div class="max-w-[1320px] mx-auto px-3 sm:px-6 lg:px-12 h-18 sm:h-20 flex items-center justify-between gap-2 sm:gap-4">
+        <a href="#home" class="flex items-center gap-2 sm:gap-3 group min-w-0">
+          <img src="assets/images/img_02.png" alt="American School Dahod Logo" class="h-10 w-10 sm:h-12 sm:w-12 object-contain rounded-full shrink-0" width="48" height="48" />
+          <div class="flex flex-col min-w-0">
+            <div class="flex items-center gap-1.5 sm:gap-2">
+              <span class="font-headline-sm text-[15px] sm:text-[18px] lg:text-[20px] font-bold tracking-tight text-primary leading-none truncate group-hover:text-primary-container transition-colors">American School</span>
+              <span class="hidden sm:inline-block px-1.5 py-0.5 rounded text-[10px] font-bold uppercase bg-surface-container-high text-primary tracking-widest border border-outline-variant/40 shrink-0">Dahod</span>
+            </div>
+            <span class="font-label-telemetry text-[10px] sm:text-label-telemetry tracking-wider sm:tracking-widest uppercase text-secondary font-bold mt-1 whitespace-nowrap">Play • Learn • Fun</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary Navigation" class="hidden xl:flex items-center gap-0.5 font-label-lg text-label-lg shrink-0">
+          <a class="px-2.5 py-2 text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-all rounded-lg whitespace-nowrap" href="#about">About</a>
+          <a class="px-2.5 py-2 text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-all rounded-lg whitespace-nowrap" href="#play-learn-fun">Philosophy</a>
+          <a class="px-2.5 py-2 text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-all rounded-lg whitespace-nowrap" href="#campus-tour">Campus</a>
+          <a class="px-2.5 py-2 text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-all rounded-lg whitespace-nowrap" href="#student-life">Activities</a>
+          <a class="px-2.5 py-2 text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-all rounded-lg whitespace-nowrap" href="#gallery">Gallery</a>
+          <a class="px-2.5 py-2 text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-all rounded-lg whitespace-nowrap" href="#events">Events</a>
+          <a class="px-2.5 py-2 text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-all rounded-lg whitespace-nowrap" href="#notice-board">Notices</a>
+          <a class="px-2.5 py-2 text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-all rounded-lg whitespace-nowrap" href="#book-visit">Visit</a>
+        </nav>
+
+        <!-- Header Actions -->
+        <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
+          <a href="https://wa.me/917303030080?text=Hello%20American%20School%20Dahod%2C%20I%20would%20like%20to%20know%20more%20about%20admissions." target="_blank" rel="noopener noreferrer"
+             class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg font-label-lg text-label-lg text-primary border border-outline-variant hover:bg-surface-container-low transition-all whitespace-nowrap">
+            <span class="material-symbols-outlined text-[18px] text-[#168C48]">chat</span>
+            <span>WhatsApp</span>
+          </a>
+          <a href="#admissions-roadmap"
+             class="inline-flex items-center px-3 sm:px-5 py-2 sm:py-2.5 rounded-lg font-label-lg text-[13px] sm:text-label-lg font-bold text-on-secondary bg-secondary hover:bg-secondary-container transition-all shadow-[0_4px_14px_rgba(217,31,61,0.25)] hover:shadow-[0_6px_20px_rgba(217,31,61,0.35)] active:scale-95 whitespace-nowrap">
+            Enquire<span class="hidden sm:inline">&nbsp;Now</span>
+          </a>
+          <button id="drawer-open" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer"
+                  class="xl:hidden w-10 h-10 sm:w-11 sm:h-11 rounded-lg bg-surface-container-low text-primary flex items-center justify-center hover:bg-surface-container-high transition-colors shrink-0">
+            <span class="material-symbols-outlined text-[24px]">menu</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE NAVIGATION DRAWER (<dialog>) -->
+  <dialog class="Drawer" id="mobile-drawer" aria-label="Mobile Navigation Menu">
+    <div class="Drawer-scroller">
+      <nav class="Drawer-sheet p-6" aria-label="Mobile Navigation">
+        <div class="flex items-center justify-between pb-5 border-b border-outline-variant/30">
+          <div class="flex items-center gap-2.5">
+            <img src="assets/images/img_02.png" alt="American School Dahod Crest" class="w-10 h-10 object-contain" width="40" height="40" />
+            <div>
+              <p class="font-bold text-primary leading-tight">American School</p>
+              <p class="text-[11px] font-bold uppercase tracking-wider text-secondary">Dahod • Play Learn Fun</p>
+            </div>
+          </div>
+          <button id="drawer-close" type="button" autofocus aria-label="Close menu"
+                  class="w-10 h-10 rounded-lg bg-surface-container-low text-primary flex items-center justify-center hover:bg-surface-container-high">
+            <span class="material-symbols-outlined text-[22px]">close</span>
+          </button>
+        </div>
+
+        <ul class="py-5 space-y-1.5 font-label-lg text-body-md">
+          <li><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface hover:bg-surface-container-low hover:text-primary font-semibold" href="#home"><span class="material-symbols-outlined text-[20px] text-primary">home</span>Home</a></li>
+          <li><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface hover:bg-surface-container-low hover:text-primary font-semibold" href="#play-learn-fun"><span class="material-symbols-outlined text-[20px] text-secondary">toys</span>Play • Learn • Fun</a></li>
+          <li><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface hover:bg-surface-container-low hover:text-primary font-semibold" href="#about"><span class="material-symbols-outlined text-[20px] text-primary">auto_stories</span>Learning Approach</a></li>
+          <li><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface hover:bg-surface-container-low hover:text-primary font-semibold" href="#campus-tour"><span class="material-symbols-outlined text-[20px] text-primary">apartment</span>Campus Spaces</a></li>
+          <li><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface hover:bg-surface-container-low hover:text-primary font-semibold" href="#student-life"><span class="material-symbols-outlined text-[20px] text-primary">celebration</span>Campus Life</a></li>
+          <li><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface hover:bg-surface-container-low hover:text-primary font-semibold" href="#gallery"><span class="material-symbols-outlined text-[20px] text-secondary">photo_library</span>Photo Gallery</a></li>
+          <li><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface hover:bg-surface-container-low hover:text-primary font-semibold" href="#events"><span class="material-symbols-outlined text-[20px] text-primary">event</span>Events</a></li>
+          <li><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface hover:bg-surface-container-low hover:text-primary font-semibold" href="#notice-board"><span class="material-symbols-outlined text-[20px] text-primary">campaign</span>Notice Board</a></li>
+          <li><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface hover:bg-surface-container-low hover:text-primary font-semibold" href="#admissions-roadmap"><span class="material-symbols-outlined text-[20px] text-secondary">edit_document</span>Admission Enquiry</a></li>
+          <li><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface hover:bg-surface-container-low hover:text-primary font-semibold" href="#book-visit"><span class="material-symbols-outlined text-[20px] text-primary">directions_walk</span>Book Campus Visit</a></li>
+        </ul>
+
+        <div class="pt-4 border-t border-outline-variant/30 space-y-2.5">
+          <a href="#admissions-roadmap" data-close-drawer
+             class="w-full py-3 rounded-lg bg-secondary text-on-secondary font-bold text-center flex items-center justify-center gap-2 shadow-sm">
+            <span>Submit Enquiry</span>
+            <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+          </a>
+          <a href="https://wa.me/917303030080?text=Hello%20American%20School%20Dahod%2C%20I%20would%20like%20to%20enquire%20about%20admissions." target="_blank" rel="noopener noreferrer"
+             class="w-full py-3 rounded-lg bg-[#168C48] text-white font-bold text-center flex items-center justify-center gap-2">
+            <span class="material-symbols-outlined text-[18px]">chat</span>
+            <span>WhatsApp: +91 73030 30080</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </dialog>
+
+  <!-- MAIN CONTENT -->
+  <main id="main-content" class="w-full flex-grow pt-[116px] bg-surface">
+    <div class="flex flex-col w-full">
+
+      <!-- SECTION 1: HERO & LIVE TELEMETRY -->
+      <section id="home" class="relative overflow-hidden bg-surface py-14 lg:py-20">
+        <!-- Ambient glowing backdrops -->
+        <div class="absolute -top-32 left-1/4 w-96 h-96 rounded-full bg-tertiary-fixed opacity-20 blur-3xl pointer-events-none"></div>
+        <div class="absolute top-1/2 -right-24 w-[30rem] h-[30rem] rounded-full bg-secondary opacity-10 blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-20 left-10 w-80 h-80 rounded-full bg-primary-fixed-dim opacity-30 blur-2xl pointer-events-none"></div>
+
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-16 relative z-10">
+          <!-- Telemetry Status Bar -->
+          <div class="flex flex-wrap items-center justify-between gap-4 p-3 sm:px-5 bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant/20 mb-10">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-tertiary-container/10 text-on-tertiary-fixed-variant font-label-telemetry text-label-telemetry uppercase tracking-wider">
+                <span class="relative flex h-2.5 w-2.5">
+                  <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-tertiary-fixed opacity-75"></span>
+                  <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-tertiary-fixed-dim"></span>
+                </span>
+                Campus Status: Live &amp; Active
+              </span>
+              <span class="text-on-surface-variant font-label-telemetry text-label-telemetry hidden md:inline">DAHOD CAMPUS METRICS</span>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-5 lg:gap-6 font-label-telemetry text-label-telemetry text-on-surface-variant">
+              <div class="flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-primary text-[16px]">schedule</span>
+                <span class="font-bold text-on-surface" id="live-time-ticker">--:--:-- IST</span>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-tertiary-container text-[16px]">verified_user</span>
+                <span>Child-Safe Campus: <strong class="text-on-surface">100%</strong></span>
+              </div>
+              <div class="hidden sm:flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-secondary-container text-[16px]">wb_sunny</span>
+                <span>Dahod Campus: <strong class="text-on-surface">Joyful Learning</strong></span>
+              </div>
+              <a href="#admissions-roadmap" class="flex items-center gap-1.5 hover:underline">
+                <span class="w-2 h-2 rounded-full bg-secondary"></span>
+                <span class="font-bold text-secondary">Admissions Open</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Main Hero Split Grid -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            <!-- Left Editorial Col -->
+            <div class="lg:col-span-7 flex flex-col space-y-5">
+              <div class="inline-flex items-center gap-3 w-fit px-3.5 py-1.5 rounded-full bg-surface-container-high text-primary font-label-telemetry text-label-telemetry uppercase tracking-wider">
+                <img src="assets/images/img_02.png" alt="American School Dahod Crest" class="w-5 h-5 rounded-full object-contain" width="20" height="20" />
+                <span>Play • Learn • Fun • Dahod Innovation Campus</span>
+              </div>
+
+              <h1 class="font-display-hero text-display-hero-mobile sm:text-display-hero text-primary tracking-tight leading-[1.08]">
+                WHERE <span class="text-secondary">LEARNING</span> MEETS INFINITE <span class="text-primary-container underline decoration-tertiary-fixed decoration-4 underline-offset-8">POSSIBILITY</span>.
+              </h1>
+
+              <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+                At American School Dahod, young learners don't merely sit through lessons — they explore, build, paint, discover stories, play sports, and grow with curiosity, confidence, and joy.
+              </p>
+
+              <!-- CTAs -->
+              <div class="flex flex-wrap items-center gap-3.5 pt-2">
+                <a href="#admissions-roadmap"
+                   class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-secondary text-on-secondary font-label-lg text-label-lg font-bold shadow-md hover:bg-secondary-container hover:shadow-lg transition-all active:scale-95">
+                  <span>Admission Enquiry</span>
+                  <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+                </a>
+                <a href="#campus-tour"
+                   class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-surface-container-lowest text-primary border border-outline-variant/40 font-label-lg text-label-lg font-bold shadow-sm hover:bg-surface-container-high transition-all">
+                  <span class="material-symbols-outlined text-primary text-[20px]">explore</span>
+                  <span>Explore Our Campus</span>
+                </a>
+                <a href="#gallery"
+                   class="inline-flex items-center gap-1.5 px-4 py-3 text-secondary font-label-lg text-label-lg font-bold hover:text-primary transition-colors">
+                  <span class="material-symbols-outlined text-[20px]">photo_library</span>
+                  <span>View Photo Gallery</span>
+                </a>
+              </div>
+
+              <!-- Micro Quick Credential Badges -->
+              <div class="pt-4 grid grid-cols-2 sm:grid-cols-4 gap-3.5">
+                <div class="p-3.5 rounded-xl bg-surface-container-lowest border border-outline-variant/20 shadow-sm flex flex-col">
+                  <span class="font-headline-sm text-headline-sm font-bold text-primary">100%</span>
+                  <span class="font-label-telemetry text-label-telemetry text-on-surface-variant uppercase mt-0.5">Smart Classrooms</span>
+                </div>
+                <div class="p-3.5 rounded-xl bg-surface-container-lowest border border-outline-variant/20 shadow-sm flex flex-col">
+                  <span class="font-headline-sm text-headline-sm font-bold text-secondary">1:12</span>
+                  <span class="font-label-telemetry text-label-telemetry text-on-surface-variant uppercase mt-0.5">Mentor Attention</span>
+                </div>
+                <div class="p-3.5 rounded-xl bg-surface-container-lowest border border-outline-variant/20 shadow-sm flex flex-col">
+                  <span class="font-headline-sm text-headline-sm font-bold text-tertiary-container">15+</span>
+                  <span class="font-label-telemetry text-label-telemetry text-on-surface-variant uppercase mt-0.5">Activity &amp; Play Zones</span>
+                </div>
+                <div class="p-3.5 rounded-xl bg-surface-container-lowest border border-outline-variant/20 shadow-sm flex flex-col">
+                  <span class="font-headline-sm text-headline-sm font-bold text-primary-container">100%</span>
+                  <span class="font-label-telemetry text-label-telemetry text-on-surface-variant uppercase mt-0.5">CCTV &amp; GPS Safety</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Visual Mosaic -->
+            <div class="lg:col-span-5 relative">
+              <div class="relative w-full rounded-2xl overflow-hidden bg-surface-container shadow-xl">
+                <img src="assets/images/img_03.jpg"
+                     alt="Young students joyfully building colorful creative discovery blocks and starter robotics kits inside a sunny American School Dahod classroom"
+                     fetchpriority="high"
+                     width="800"
+                     height="460"
+                     class="w-full h-[420px] sm:h-[460px] object-cover" />
+                <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent"></div>
+
+                <!-- Floating Badge Top Right -->
+                <div class="absolute top-4 right-4 bg-surface-container-lowest/90 backdrop-blur-md px-3.5 py-2 rounded-xl shadow-md flex items-center gap-2">
+                  <span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+                  <span class="font-label-md text-label-md text-primary font-bold">Joyful Smart Classrooms</span>
+                </div>
+
+                <!-- Floating Card Bottom Left -->
+                <div class="absolute bottom-4 left-4 right-4 bg-surface-container-lowest/95 backdrop-blur-md p-4 rounded-xl shadow-lg flex items-center justify-between gap-3">
+                  <div class="flex items-center gap-3">
+                    <div class="w-11 h-11 rounded-lg bg-primary-container flex items-center justify-center text-on-primary shrink-0">
+                      <span class="material-symbols-outlined text-[22px]">extension</span>
+                    </div>
+                    <div>
+                      <h2 class="font-headline-sm text-primary font-bold text-[16px] leading-snug">Creative Discovery &amp; Robotics Hub</h2>
+                      <p class="font-body-sm text-on-surface-variant text-[13px]">Hands-on, activity-led learning every day</p>
+                    </div>
+                  </div>
+                  <span class="material-symbols-outlined text-secondary text-[24px] shrink-0">verified</span>
+                </div>
+              </div>
+
+              <!-- Decorative Overlapping Card -->
+              <div class="-mt-7 ml-2 sm:-ml-6 bg-surface-container-lowest p-4 rounded-xl shadow-lg border border-outline-variant/20 max-w-xs relative z-20 flex items-center gap-3">
+                <img src="assets/images/img_04.png" alt="American School Dahod Seal" class="w-12 h-12 object-contain shrink-0" width="48" height="48" />
+                <div>
+                  <span class="font-label-telemetry text-label-telemetry text-secondary uppercase font-bold tracking-wider">Official Motto</span>
+                  <p class="font-headline-sm text-primary font-bold text-[15px]">Play • Learn • Fun</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: SPECIAL BRAND MOTIF INTERACTIVE: 'PLAY | LEARN | FUN' -->
+      <section class="py-16 lg:py-24 bg-surface-container-low" id="play-learn-fun">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-16">
+          <div class="text-center max-w-3xl mx-auto mb-10">
+            <span class="inline-block px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-telemetry text-label-telemetry uppercase tracking-widest font-bold mb-2">Our Core Triad</span>
+            <h2 class="font-headline-xl text-headline-xl text-primary font-extrabold tracking-tight">The Three Pillars of Dahod Excellence</h2>
+            <p class="font-body-md text-body-md text-on-surface-variant mt-2.5">Switch between our core pillars to see how every day at school sparks curiosity, joy, and confidence.</p>
+          </div>
+
+          <!-- Mode Switcher Tabs -->
+          <div class="flex justify-center mb-8">
+            <div id="triad-tablist" class="inline-flex p-1.5 bg-surface-container rounded-xl gap-2 shadow-inner" role="tablist" aria-label="Core School Pillars">
+              <button type="button" role="tab" aria-selected="true" aria-controls="panel-play" id="tab-play" data-triad="play" tabindex="0"
+                      class="triad-btn px-6 py-2.5 rounded-lg font-label-lg text-label-lg font-bold transition-all bg-secondary text-on-secondary shadow-sm">
+                PLAY
+              </button>
+              <button type="button" role="tab" aria-selected="false" aria-controls="panel-learn" id="tab-learn" data-triad="learn" tabindex="-1"
+                      class="triad-btn px-6 py-2.5 rounded-lg font-label-lg text-label-lg font-bold transition-all text-on-surface-variant hover:text-primary">
+                LEARN
+              </button>
+              <button type="button" role="tab" aria-selected="false" aria-controls="panel-fun" id="tab-fun" data-triad="fun" tabindex="-1"
+                      class="triad-btn px-6 py-2.5 rounded-lg font-label-lg text-label-lg font-bold transition-all text-on-surface-variant hover:text-primary">
+                FUN
+              </button>
+            </div>
+          </div>
+
+          <!-- Dynamic Content Wrapper -->
+          <div class="bg-surface-container-lowest rounded-2xl shadow-md border border-outline-variant/20 p-6 sm:p-8 lg:p-10 overflow-hidden relative">
+            <!-- PLAY PANEL -->
+            <div class="triad-panel grid grid-cols-1 lg:grid-cols-12 gap-8 items-center" id="panel-play" role="tabpanel" aria-labelledby="tab-play">
+              <div class="lg:col-span-6 space-y-4">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-telemetry text-label-telemetry font-bold">
+                  <span class="material-symbols-outlined text-[16px]">sports_soccer</span>
+                  <span>Active Play, Motor Skills &amp; Teamwork</span>
+                </div>
+                <h3 class="font-headline-lg text-headline-lg text-primary font-bold">Play Is Where Curiosity Sparks Instinctive Discovery</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                  We believe childhood should be active and joyful. Through cushioned sensory zones, outdoor turf games, balance activities, and guided team play, children develop coordination, resilience, and wonderful friendships.
+                </p>
+                <div class="grid grid-cols-2 gap-3.5 pt-2">
+                  <div class="p-3.5 bg-surface-container-low rounded-xl">
+                    <span class="font-headline-sm text-secondary font-bold">12,000 sq.ft</span>
+                    <p class="font-body-sm text-on-surface-variant mt-0.5">Lush green sports turf &amp; play courts</p>
+                  </div>
+                  <div class="p-3.5 bg-surface-container-low rounded-xl">
+                    <span class="font-headline-sm text-secondary font-bold">18+ Activities</span>
+                    <p class="font-body-sm text-on-surface-variant mt-0.5">Football, skating, athletics &amp; indoor games</p>
+                  </div>
+                </div>
+              </div>
+              <div class="lg:col-span-6">
+                <div class="rounded-xl overflow-hidden shadow-lg h-72 sm:h-80 relative">
+                  <img src="assets/images/img_05.jpg" alt="Children running and playing football joyfully on the sunny green sports field at American School Dahod" loading="lazy" class="w-full h-full object-cover" />
+                  <div class="absolute bottom-3 left-3 bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1.5 rounded-lg text-label-md font-bold text-primary">
+                    Dahod Campus Green Turf
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- LEARN PANEL -->
+            <div class="triad-panel hidden grid-cols-1 lg:grid-cols-12 gap-8 items-center" id="panel-learn" role="tabpanel" aria-labelledby="tab-learn">
+              <div class="lg:col-span-6 space-y-4">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary-fixed text-primary font-label-telemetry text-label-telemetry font-bold">
+                  <span class="material-symbols-outlined text-[16px]">psychology</span>
+                  <span>Joyful Foundations &amp; Hands-On Discovery</span>
+                </div>
+                <h3 class="font-headline-lg text-headline-lg text-primary font-bold">Curiosity-Driven Learning That Children Truly Love</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                  From interactive storytelling and joyful reading corners to colorful math puzzles and simple nature experiments, every lesson turns big ideas into exciting hands-on moments tailored for young minds.
+                </p>
+                <div class="grid grid-cols-2 gap-3.5 pt-2">
+                  <div class="p-3.5 bg-surface-container-low rounded-xl">
+                    <span class="font-headline-sm text-primary font-bold">4K Interactive</span>
+                    <p class="font-body-sm text-on-surface-variant mt-0.5">Visual smart boards in every classroom</p>
+                  </div>
+                  <div class="p-3.5 bg-surface-container-low rounded-xl">
+                    <span class="font-headline-sm text-primary font-bold">Expressive Fluency</span>
+                    <p class="font-body-sm text-on-surface-variant mt-0.5">Phonics, reading &amp; confident speaking</p>
+                  </div>
+                </div>
+              </div>
+              <div class="lg:col-span-6">
+                <div class="rounded-xl overflow-hidden shadow-lg h-72 sm:h-80 relative">
+                  <img src="assets/images/img_16.jpg" alt="Happy young students working together on a colorful floor map puzzle inside a bright classroom" loading="lazy" class="w-full h-full object-cover" />
+                  <div class="absolute bottom-3 left-3 bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1.5 rounded-lg text-label-md font-bold text-primary">
+                    Interactive Discovery Classroom
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- FUN PANEL -->
+            <div class="triad-panel hidden grid-cols-1 lg:grid-cols-12 gap-8 items-center" id="panel-fun" role="tabpanel" aria-labelledby="tab-fun">
+              <div class="lg:col-span-6 space-y-4">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container-high text-tertiary-container font-label-telemetry text-label-telemetry font-bold">
+                  <span class="material-symbols-outlined text-[16px]">celebration</span>
+                  <span>Creative Expression, Music &amp; Celebrations</span>
+                </div>
+                <h3 class="font-headline-lg text-headline-lg text-primary font-bold">Celebration, Artistry, and Unbounded Imagination</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                  A happy child is an eager learner. Our campus comes alive with music and rhythm, colorful art &amp; craft showcases, storytelling theater, festival celebrations, and joyful annual carnivals.
+                </p>
+                <div class="grid grid-cols-2 gap-3.5 pt-2">
+                  <div class="p-3.5 bg-surface-container-low rounded-xl">
+                    <span class="font-headline-sm text-primary-container font-bold">24+ Celebrations</span>
+                    <p class="font-body-sm text-on-surface-variant mt-0.5">Festivals, fairs, concerts &amp; sports days</p>
+                  </div>
+                  <div class="p-3.5 bg-surface-container-low rounded-xl">
+                    <span class="font-headline-sm text-primary-container font-bold">Art &amp; Music Hub</span>
+                    <p class="font-body-sm text-on-surface-variant mt-0.5">Dedicated acoustic studio &amp; craft rooms</p>
+                  </div>
+                </div>
+              </div>
+              <div class="lg:col-span-6">
+                <div class="rounded-xl overflow-hidden shadow-lg h-72 sm:h-80 relative">
+                  <img src="assets/images/img_07.jpg" alt="Students performing on stage in colorful cultural attire at the American School Dahod auditorium" loading="lazy" class="w-full h-full object-cover" />
+                  <div class="absolute bottom-3 left-3 bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1.5 rounded-lg text-label-md font-bold text-primary">
+                    Grand Stage &amp; Cultural Pavilion
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: PEDAGOGICAL FRAMEWORK - 'A DIFFERENT WAY TO LEARN' -->
+      <section class="py-16 lg:py-24 bg-surface" id="about">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-16">
+          <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+            <div>
+              <span class="font-label-telemetry text-label-telemetry uppercase tracking-widest text-secondary font-bold">Our Approach</span>
+              <h2 class="font-headline-xl text-headline-xl text-primary font-bold tracking-tight mt-1">A Different Way to Learn</h2>
+            </div>
+            <p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+              Thoughtfully designed for happy young minds, nurturing curiosity, creativity, physical vitality, and warm character in the heart of Dahod.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <article class="bg-surface-container-lowest p-6 rounded-2xl border border-outline-variant/20 shadow-sm hover:shadow-md transition-all group flex flex-col justify-between">
+              <div>
+                <div class="w-12 h-12 rounded-xl bg-primary flex items-center justify-center text-on-primary mb-4 group-hover:scale-105 transition-transform">
+                  <span class="material-symbols-outlined text-[24px]">auto_stories</span>
+                </div>
+                <span class="font-label-telemetry text-label-telemetry uppercase text-primary font-bold tracking-wider">Pillar 01</span>
+                <h3 class="font-headline-sm text-primary font-bold mt-1">Joyful Inquiry</h3>
+                <p class="font-body-sm text-on-surface-variant mt-2 leading-relaxed">
+                  Moving beyond rote memorization into gentle conceptual understanding, visual storytelling, and curious questioning.
+                </p>
+              </div>
+              <div class="mt-6 bg-surface-container-low/80 rounded-lg p-3">
+                <span class="font-label-telemetry text-primary font-semibold flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-[16px]">done_all</span> Activity-Led Foundations
+                </span>
+              </div>
+            </article>
+
+            <article class="bg-surface-container-lowest p-6 rounded-2xl border border-outline-variant/20 shadow-sm hover:shadow-md transition-all group flex flex-col justify-between">
+              <div>
+                <div class="w-12 h-12 rounded-xl bg-primary-container flex items-center justify-center text-on-primary mb-4 group-hover:scale-105 transition-transform">
+                  <span class="material-symbols-outlined text-[24px]">toys</span>
+                </div>
+                <span class="font-label-telemetry text-label-telemetry uppercase text-on-primary-container font-bold tracking-wider">Pillar 02</span>
+                <h3 class="font-headline-sm text-primary font-bold mt-1">Build &amp; Imagine</h3>
+                <p class="font-body-sm text-on-surface-variant mt-2 leading-relaxed">
+                  Hands-on creative corners with building blocks, craft studios, tactile puzzles, and kid-friendly discovery kits.
+                </p>
+              </div>
+              <div class="mt-6 bg-surface-container-low/80 rounded-lg p-3">
+                <span class="font-label-telemetry text-primary font-semibold flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-[16px]">done_all</span> Creative Maker Corners
+                </span>
+              </div>
+            </article>
+
+            <article class="bg-surface-container-lowest p-6 rounded-2xl border border-outline-variant/20 shadow-sm hover:shadow-md transition-all group flex flex-col justify-between">
+              <div>
+                <div class="w-12 h-12 rounded-xl bg-secondary flex items-center justify-center text-on-secondary mb-4 group-hover:scale-105 transition-transform">
+                  <span class="material-symbols-outlined text-[24px]">park</span>
+                </div>
+                <span class="font-label-telemetry text-label-telemetry uppercase text-secondary font-bold tracking-wider">Pillar 03</span>
+                <h3 class="font-headline-sm text-primary font-bold mt-1">Nature &amp; Wonder</h3>
+                <p class="font-body-sm text-on-surface-variant mt-2 leading-relaxed">
+                  Outdoor sensory gardens, sky-watching mornings, nature walks, and joyful exploration of the world around us.
+                </p>
+              </div>
+              <div class="mt-6 bg-surface-container-low/80 rounded-lg p-3">
+                <span class="font-label-telemetry text-primary font-semibold flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-[16px]">done_all</span> Outdoor Bio-Sensory Park
+                </span>
+              </div>
+            </article>
+
+            <article class="bg-surface-container-lowest p-6 rounded-2xl border border-outline-variant/20 shadow-sm hover:shadow-md transition-all group flex flex-col justify-between">
+              <div>
+                <div class="w-12 h-12 rounded-xl bg-tertiary-container flex items-center justify-center text-tertiary-fixed mb-4 group-hover:scale-105 transition-transform">
+                  <span class="material-symbols-outlined text-[24px]">favorite</span>
+                </div>
+                <span class="font-label-telemetry text-label-telemetry uppercase text-on-tertiary-container font-bold tracking-wider">Pillar 04</span>
+                <h3 class="font-headline-sm text-primary font-bold mt-1">Kindness &amp; Confidence</h3>
+                <p class="font-body-sm text-on-surface-variant mt-2 leading-relaxed">
+                  Nurturing empathy, polite communication, sharing, good habits, and happy stage confidence in a caring environment.
+                </p>
+              </div>
+              <div class="mt-6 bg-surface-container-low/80 rounded-lg p-3">
+                <span class="font-label-telemetry text-primary font-semibold flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-[16px]">done_all</span> Values &amp; Happy Habits
+                </span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: THE JOYFUL GROWTH JOURNEY (NO GRADES/SECTIONS DISCLOSED) -->
+      <section class="py-16 lg:py-24 bg-surface-container-low" id="learning">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-16">
+          <div class="text-center max-w-2xl mx-auto mb-10">
+            <span class="font-label-telemetry text-label-telemetry uppercase tracking-widest text-primary font-bold">Daily Learning Rhythm</span>
+            <h2 class="font-headline-xl text-headline-xl text-primary font-bold tracking-tight mt-1">The Joyful Growth Pathway</h2>
+            <p class="font-body-md text-body-md text-on-surface-variant mt-2">Five gentle steps woven into every child's day to help them bloom with confidence and happiness.</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">
+            <div class="bg-surface-container-lowest p-5 rounded-xl border border-outline-variant/20 shadow-sm">
+              <div class="flex items-center justify-between mb-3">
+                <span class="w-8 h-8 rounded-full bg-primary text-on-primary font-label-md flex items-center justify-center font-bold">01</span>
+                <span class="font-label-telemetry text-on-surface-variant uppercase font-bold">Curiosity</span>
+              </div>
+              <h3 class="font-headline-sm text-primary font-bold text-[18px]">Discover</h3>
+              <p class="font-body-sm text-on-surface-variant mt-2 leading-relaxed">
+                Sensory exploration, joyful phonics, playful colors, and warm social bonding in welcoming rooms.
+              </p>
+            </div>
+
+            <div class="bg-surface-container-lowest p-5 rounded-xl border border-outline-variant/20 shadow-sm">
+              <div class="flex items-center justify-between mb-3">
+                <span class="w-8 h-8 rounded-full bg-primary text-on-primary font-label-md flex items-center justify-center font-bold">02</span>
+                <span class="font-label-telemetry text-on-surface-variant uppercase font-bold">Wonder</span>
+              </div>
+              <h3 class="font-headline-sm text-primary font-bold text-[18px]">Explore</h3>
+              <p class="font-body-sm text-on-surface-variant mt-2 leading-relaxed">
+                Interactive stories, playful numbers, hands-on nature curiosity, and energetic outdoor movement.
+              </p>
+            </div>
+
+            <div class="bg-surface-container-lowest p-5 rounded-xl border border-outline-variant/20 shadow-sm">
+              <div class="flex items-center justify-between mb-3">
+                <span class="w-8 h-8 rounded-full bg-secondary text-on-secondary font-label-md flex items-center justify-center font-bold">03</span>
+                <span class="font-label-telemetry text-secondary uppercase font-bold">Imagination</span>
+              </div>
+              <h3 class="font-headline-sm text-primary font-bold text-[18px]">Create</h3>
+              <p class="font-body-sm text-on-surface-variant mt-2 leading-relaxed">
+                Art &amp; clay projects, block engineering, joyful music, and imaginative show-and-tell moments.
+              </p>
+            </div>
+
+            <div class="bg-surface-container-lowest p-5 rounded-xl border border-outline-variant/20 shadow-sm">
+              <div class="flex items-center justify-between mb-3">
+                <span class="w-8 h-8 rounded-full bg-primary text-on-primary font-label-md flex items-center justify-center font-bold">04</span>
+                <span class="font-label-telemetry text-on-surface-variant uppercase font-bold">Teamwork</span>
+              </div>
+              <h3 class="font-headline-sm text-primary font-bold text-[18px]">Collaborate</h3>
+              <p class="font-body-sm text-on-surface-variant mt-2 leading-relaxed">
+                Group puzzles, cheerful team games, collaborative projects, and learning to listen and share.
+              </p>
+            </div>
+
+            <div class="bg-surface-container-lowest p-5 rounded-xl border border-outline-variant/20 shadow-sm sm:col-span-2 lg:col-span-1">
+              <div class="flex items-center justify-between mb-3">
+                <span class="w-8 h-8 rounded-full bg-tertiary-container text-tertiary-fixed font-label-md flex items-center justify-center font-bold">05</span>
+                <span class="font-label-telemetry text-on-surface-variant uppercase font-bold">Confidence</span>
+              </div>
+              <h3 class="font-headline-sm text-primary font-bold text-[18px]">Shine &amp; Grow</h3>
+              <p class="font-body-sm text-on-surface-variant mt-2 leading-relaxed">
+                Expressive speaking, bright problem solving, caring manners, and everyday pride in learning.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: EXPLORE YOUR WORLD - 8 KID-FRIENDLY LEARNING VERTICALS -->
+      <section class="py-16 lg:py-24 bg-surface">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-16">
+          <div class="max-w-2xl mb-10">
+            <span class="font-label-telemetry text-label-telemetry uppercase tracking-widest text-secondary font-bold">Holistic Experiences</span>
+            <h2 class="font-headline-xl text-headline-xl text-primary font-bold tracking-tight mt-1">Explore Your World</h2>
+            <p class="font-body-md text-body-md text-on-surface-variant mt-2">
+              Eight joyful learning domains crafted to nurture bright curiosity, creativity, physical energy, and warm confidence.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <div class="bg-surface-container-lowest p-5 rounded-xl border border-outline-variant/20 shadow-sm hover:shadow-md transition-shadow group flex flex-col justify-between">
+              <div>
+                <div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary mb-3 group-hover:bg-primary group-hover:text-on-primary transition-colors">
+                  <span class="material-symbols-outlined text-[22px]">smart_toy</span>
+                </div>
+                <h3 class="font-headline-sm text-primary font-bold text-[18px]">Creative Logic &amp; Tech</h3>
+                <p class="font-body-sm text-on-surface-variant mt-2">
+                  Fun puzzle logic, kid-safe digital tablets, interactive smart boards, and playful starter robotics kits.
+                </p>
+              </div>
+              <span class="mt-4 inline-block font-label-telemetry text-secondary font-bold uppercase tracking-wider">Interactive Discovery</span>
+            </div>
+
+            <div class="bg-surface-container-lowest p-5 rounded-xl border border-outline-variant/20 shadow-sm hover:shadow-md transition-shadow group flex flex-col justify-between">
+              <div>
+                <div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary mb-3 group-hover:bg-primary group-hover:text-on-primary transition-colors">
+                  <span class="material-symbols-outlined text-[22px]">science</span>
+                </div>
+                <h3 class="font-headline-sm text-primary font-bold text-[18px]">Wonder &amp; Nature Science</h3>
+                <p class="font-body-sm text-on-surface-variant mt-2">
+                  Exciting mini-experiments, plant &amp; garden discovery, magnifying explorations, and hands-on curiosity labs.
+                </p>
+              </div>
+              <span class="mt-4 inline-block font-label-telemetry text-secondary font-bold uppercase tracking-wider">Curiosity Zone</span>
+            </div>
+
+            <div class="bg-surface-container-lowest p-5 rounded-xl border border-outline-variant/20 shadow-sm hover:shadow-md transition-shadow group flex flex-col justify-between">
+              <div>
+                <div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary mb-3 group-hover:bg-primary group-hover:text-on-primary transition-colors">
+                  <span class="material-symbols-outlined text-[22px]">palette</span>
+                </div>
+                <h3 class="font-headline-sm text-primary font-bold text-[18px]">Art, Craft &amp; Clay Studio</h3>
+                <p class="font-body-sm text-on-surface-variant mt-2">
+                  Watercolor painting, clay modeling, origami, festive crafts, and colorful creative expression.
+                </p>
+              </div>
+              <span class="mt-4 inline-block font-label-telemetry text-secondary font-bold uppercase tracking-wider">Creative Studio</span>
+            </div>
+
+            <div class="bg-surface-container-lowest p-5 rounded-xl border border-outline-variant/20 shadow-sm hover:shadow-md transition-shadow group flex flex-col justify-between">
+              <div>
+                <div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary mb-3 group-hover:bg-primary group-hover:text-on-primary transition-colors">
+                  <span class="material-symbols-outlined text-[22px]">menu_book</span>
+                </div>
+                <h3 class="font-headline-sm text-primary font-bold text-[18px]">Stories &amp; Languages</h3>
+                <p class="font-body-sm text-on-surface-variant mt-2">
+                  Joyful phonics, picture-book reading corners, expressive English conversation, Hindi, and Gujarati songs.
+                </p>
+              </div>
+              <span class="mt-4 inline-block font-label-telemetry text-secondary font-bold uppercase tracking-wider">Reading &amp; Phonics</span>
+            </div>
+
+            <div class="bg-surface-container-lowest p-5 rounded-xl border border-outline-variant/20 shadow-sm hover:shadow-md transition-shadow group flex flex-col justify-between">
+              <div>
+                <div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary mb-3 group-hover:bg-primary group-hover:text-on-primary transition-colors">
+                  <span class="material-symbols-outlined text-[22px]">calculate</span>
+                </div>
+                <h3 class="font-headline-sm text-primary font-bold text-[18px]">Fun Numbers &amp; Puzzles</h3>
+                <p class="font-body-sm text-on-surface-variant mt-2">
+                  Counting games, colorful pattern blocks, shapes, abacus activities, and playful brain teasers.
+                </p>
+              </div>
+              <span class="mt-4 inline-block font-label-telemetry text-secondary font-bold uppercase tracking-wider">Logical Play</span>
+            </div>
+
+            <div class="bg-surface-container-lowest p-5 rounded-xl border border-outline-variant/20 shadow-sm hover:shadow-md transition-shadow group flex flex-col justify-between">
+              <div>
+                <div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary mb-3 group-hover:bg-primary group-hover:text-on-primary transition-colors">
+                  <span class="material-symbols-outlined text-[22px]">sports_soccer</span>
+                </div>
+                <h3 class="font-headline-sm text-primary font-bold text-[18px]">Active Play &amp; Sports</h3>
+                <p class="font-body-sm text-on-surface-variant mt-2">
+                  Soft-turf football, kid-friendly obstacle runs, skating, badminton, yoga stretching, and joyful team games.
+                </p>
+              </div>
+              <span class="mt-4 inline-block font-label-telemetry text-secondary font-bold uppercase tracking-wider">Sports Complex</span>
+            </div>
+
+            <div class="bg-surface-container-lowest p-5 rounded-xl border border-outline-variant/20 shadow-sm hover:shadow-md transition-shadow group flex flex-col justify-between">
+              <div>
+                <div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary mb-3 group-hover:bg-primary group-hover:text-on-primary transition-colors">
+                  <span class="material-symbols-outlined text-[22px]">music_note</span>
+                </div>
+                <h3 class="font-headline-sm text-primary font-bold text-[18px]">Music, Rhythm &amp; Stage</h3>
+                <p class="font-body-sm text-on-surface-variant mt-2">
+                  Sing-along choir, keyboard &amp; rhythm instruments, dance movement, and cheerful puppet &amp; stage play.
+                </p>
+              </div>
+              <span class="mt-4 inline-block font-label-telemetry text-secondary font-bold uppercase tracking-wider">Performing Arts</span>
+            </div>
+
+            <div class="bg-surface-container-lowest p-5 rounded-xl border border-outline-variant/20 shadow-sm hover:shadow-md transition-shadow group flex flex-col justify-between">
+              <div>
+                <div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary mb-3 group-hover:bg-primary group-hover:text-on-primary transition-colors">
+                  <span class="material-symbols-outlined text-[22px]">diversity_3</span>
+                </div>
+                <h3 class="font-headline-sm text-primary font-bold text-[18px]">Kindness &amp; Life Skills</h3>
+                <p class="font-body-sm text-on-surface-variant mt-2">
+                  Caring manners, teamwork, healthy habits, environmental love, and confident everyday communication.
+                </p>
+              </div>
+              <span class="mt-4 inline-block font-label-telemetry text-secondary font-bold uppercase tracking-wider">Character Building</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 6: CAMPUS SHOWCASE - 'MORE THAN A CLASSROOM' -->
+      <section class="py-16 lg:py-24 bg-surface-container-low" id="campus-tour">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-16">
+          <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+            <div>
+              <span class="font-label-telemetry text-label-telemetry uppercase tracking-widest text-primary font-bold">Child-Friendly Infrastructure</span>
+              <h2 class="font-headline-xl text-headline-xl text-primary font-bold tracking-tight mt-1">More Than a Classroom</h2>
+            </div>
+            <a class="inline-flex items-center gap-1.5 text-secondary font-label-lg font-bold hover:underline" href="#book-visit">
+              <span>Schedule a personal campus tour</span>
+              <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <article class="bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant/20 shadow-sm hover:shadow-md transition-all flex flex-col">
+              <div class="h-48 overflow-hidden relative">
+                <img src="assets/images/img_08.jpg" alt="Bright interactive smart classroom with blue desks and wide digital teaching display" loading="lazy" class="w-full h-full object-cover" />
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-primary text-on-primary font-label-telemetry font-bold">Interactive Boards</span>
+              </div>
+              <div class="p-5 flex-grow flex flex-col justify-between">
+                <div>
+                  <h3 class="font-headline-sm text-primary font-bold text-[17px]">Smart Interactive Rooms</h3>
+                  <p class="font-body-sm text-on-surface-variant mt-1.5">Sunlit, ergonomic spaces with child-safe furniture, bright visuals, and interactive touch boards.</p>
+                </div>
+                <span class="text-on-surface-variant text-[11px] font-label-telemetry uppercase mt-4">Bright &amp; Airy Spaces</span>
+              </div>
+            </article>
+
+            <article class="bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant/20 shadow-sm hover:shadow-md transition-all flex flex-col">
+              <div class="h-48 overflow-hidden relative">
+                <img src="assets/images/img_09.jpg" alt="Modern kid-friendly computer and digital discovery studio" loading="lazy" class="w-full h-full object-cover" />
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-secondary text-on-secondary font-label-telemetry font-bold">Digital Studio</span>
+              </div>
+              <div class="p-5 flex-grow flex flex-col justify-between">
+                <div>
+                  <h3 class="font-headline-sm text-primary font-bold text-[17px]">Kids Tech &amp; Discovery Lab</h3>
+                  <p class="font-body-sm text-on-surface-variant mt-1.5">Guided digital workstations where young learners explore interactive puzzles, drawing, and logic games.</p>
+                </div>
+                <span class="text-on-surface-variant text-[11px] font-label-telemetry uppercase mt-4">Supervised Learning</span>
+              </div>
+            </article>
+
+            <article class="bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant/20 shadow-sm hover:shadow-md transition-all flex flex-col">
+              <div class="h-48 overflow-hidden relative">
+                <img src="assets/images/img_10.jpg" alt="Bright hands-on science and curiosity exploration room" loading="lazy" class="w-full h-full object-cover" />
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-primary text-on-primary font-label-telemetry font-bold">Safety Certified</span>
+              </div>
+              <div class="p-5 flex-grow flex flex-col justify-between">
+                <div>
+                  <h3 class="font-headline-sm text-primary font-bold text-[17px]">Young Explorers Lab</h3>
+                  <p class="font-body-sm text-on-surface-variant mt-1.5">Safe, age-appropriate observation stations for colorful nature, magnet, water, and sensory discoveries.</p>
+                </div>
+                <span class="text-on-surface-variant text-[11px] font-label-telemetry uppercase mt-4">Child-Safe Equipment</span>
+              </div>
+            </article>
+
+            <article class="bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant/20 shadow-sm hover:shadow-md transition-all flex flex-col">
+              <div class="h-48 overflow-hidden relative">
+                <img src="assets/images/img_11.jpg" alt="Warm wooden school library with colorful bean bags and children reading books" loading="lazy" class="w-full h-full object-cover" />
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-primary text-on-primary font-label-telemetry font-bold">Story Corner</span>
+              </div>
+              <div class="p-5 flex-grow flex flex-col justify-between">
+                <div>
+                  <h3 class="font-headline-sm text-primary font-bold text-[17px]">Storybook &amp; Reading Hub</h3>
+                  <p class="font-body-sm text-on-surface-variant mt-1.5">Cozy bean bags, picture books, storytelling pods, and audio read-along stations to spark a love for reading.</p>
+                </div>
+                <span class="text-on-surface-variant text-[11px] font-label-telemetry uppercase mt-4">Cozy Reading Pods</span>
+              </div>
+            </article>
+
+            <article class="bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant/20 shadow-sm hover:shadow-md transition-all flex flex-col">
+              <div class="h-48 overflow-hidden relative">
+                <img src="assets/images/img_12.jpg" alt="Students playing keyboard, guitar, and tabla inside the acoustic music room" loading="lazy" class="w-full h-full object-cover" />
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-primary text-on-primary font-label-telemetry font-bold">Music &amp; Rhythm</span>
+              </div>
+              <div class="p-5 flex-grow flex flex-col justify-between">
+                <div>
+                  <h3 class="font-headline-sm text-primary font-bold text-[17px]">Acoustic Music Studio</h3>
+                  <p class="font-body-sm text-on-surface-variant mt-1.5">Joyful music room with keyboards, guitars, tabla, and singing circles that nurture rhythm and expression.</p>
+                </div>
+                <span class="text-on-surface-variant text-[11px] font-label-telemetry uppercase mt-4">Sound-Treated Room</span>
+              </div>
+            </article>
+
+            <article class="bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant/20 shadow-sm hover:shadow-md transition-all flex flex-col">
+              <div class="h-48 overflow-hidden relative">
+                <img src="assets/images/img_13.jpg" alt="Outdoor lush green athletic turf and running track under blue sky" loading="lazy" class="w-full h-full object-cover" />
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-secondary text-on-secondary font-label-telemetry font-bold">All-Weather Turf</span>
+              </div>
+              <div class="p-5 flex-grow flex flex-col justify-between">
+                <div>
+                  <h3 class="font-headline-sm text-primary font-bold text-[17px]">Multi-Sport Play Arena</h3>
+                  <p class="font-body-sm text-on-surface-variant mt-1.5">Shock-absorbing green turf, running track lanes, and cheerful outdoor spaces guided by caring coaches.</p>
+                </div>
+                <span class="text-on-surface-variant text-[11px] font-label-telemetry uppercase mt-4">Certified Coaches</span>
+              </div>
+            </article>
+
+            <article class="bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant/20 shadow-sm hover:shadow-md transition-all flex flex-col">
+              <div class="h-48 overflow-hidden relative">
+                <img src="assets/images/img_14.jpg" alt="Colorful indoor soft play zone with slides, sensory wall, and cushioned mats" loading="lazy" class="w-full h-full object-cover" />
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-primary text-on-primary font-label-telemetry font-bold">Soft Play Zone</span>
+              </div>
+              <div class="p-5 flex-grow flex flex-col justify-between">
+                <div>
+                  <h3 class="font-headline-sm text-primary font-bold text-[17px]">Sensory &amp; Activity Arena</h3>
+                  <p class="font-body-sm text-on-surface-variant mt-1.5">Cushioned soft mats, colorful indoor slides, and tactile wall panels built for safe, joyful movement.</p>
+                </div>
+                <span class="text-on-surface-variant text-[11px] font-label-telemetry uppercase mt-4">Anti-Skid &amp; Cushioned</span>
+              </div>
+            </article>
+
+            <article class="bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant/20 shadow-sm hover:shadow-md transition-all flex flex-col">
+              <div class="h-48 overflow-hidden relative">
+                <img src="assets/images/img_15.jpg" alt="Hands-on creative building and wooden maker workbench" loading="lazy" class="w-full h-full object-cover" />
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-secondary text-on-secondary font-label-telemetry font-bold">Tinker Studio</span>
+              </div>
+              <div class="p-5 flex-grow flex flex-col justify-between">
+                <div>
+                  <h3 class="font-headline-sm text-primary font-bold text-[17px]">Creative Maker &amp; Lego Hub</h3>
+                  <p class="font-body-sm text-on-surface-variant mt-1.5">Building blocks, craft benches, simple mechanical toys, and imaginative model-building kits.</p>
+                </div>
+                <span class="text-on-surface-variant text-[11px] font-label-telemetry uppercase mt-4">Hands-On Exploration</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 7: FUTURE READY - DARK NAVY SHOWCASE -->
+      <section class="py-16 lg:py-24 bg-primary text-on-primary relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+          <svg class="w-full h-full" height="100%" width="100%" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <pattern height="40" id="grid-pattern" patternUnits="userSpaceOnUse" width="40">
+                <path d="M 40 0 L 0 0 0 40" fill="none" stroke="currentColor" stroke-width="1"></path>
+              </pattern>
+            </defs>
+            <rect fill="url(#grid-pattern)" height="100%" width="100%"></rect>
+          </svg>
+        </div>
+
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-16 relative z-10">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            <div class="lg:col-span-6 space-y-5">
+              <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-primary-container text-tertiary-fixed font-label-telemetry font-bold">
+                <span class="material-symbols-outlined text-[16px]">rocket_launch</span>
+                <span>Bright Foundations Framework</span>
+              </div>
+              <h2 class="font-headline-xl text-headline-xl text-on-primary font-extrabold tracking-tight leading-tight">
+                NURTURING TOMORROW'S BRIGHT MINDS WITH JOY TODAY.
+              </h2>
+              <p class="font-body-lg text-body-lg text-primary-fixed-dim leading-relaxed">
+                A strong, happy childhood builds lifelong confidence. We help children develop fearless curiosity, expressive communication, creative thinking, and warm kindness.
+              </p>
+
+              <div class="pt-2 flex flex-wrap gap-2.5">
+                <span class="px-3.5 py-1.5 rounded-lg bg-primary-container text-on-primary font-label-md font-bold">Creativity</span>
+                <span class="px-3.5 py-1.5 rounded-lg bg-primary-container text-on-primary font-label-md font-bold">Curious Thinking</span>
+                <span class="px-3.5 py-1.5 rounded-lg bg-primary-container text-on-primary font-label-md font-bold">Joyful Reading</span>
+                <span class="px-3.5 py-1.5 rounded-lg bg-primary-container text-on-primary font-label-md font-bold">Active Health</span>
+                <span class="px-3.5 py-1.5 rounded-lg bg-secondary text-on-secondary font-label-md font-bold">Warm Character</span>
+              </div>
+
+              <div class="grid grid-cols-3 gap-4 pt-4">
+                <div class="p-4 rounded-xl bg-primary-container/80">
+                  <span class="font-headline-md text-tertiary-fixed font-extrabold">99%</span>
+                  <p class="font-label-telemetry text-primary-fixed-dim uppercase mt-1">Happy Learners</p>
+                </div>
+                <div class="p-4 rounded-xl bg-primary-container/80">
+                  <span class="font-headline-md text-secondary-fixed font-extrabold">100%</span>
+                  <p class="font-label-telemetry text-primary-fixed-dim uppercase mt-1">Parent Trust</p>
+                </div>
+                <div class="p-4 rounded-xl bg-primary-container/80">
+                  <span class="font-headline-md text-tertiary-fixed font-extrabold">40+</span>
+                  <p class="font-label-telemetry text-primary-fixed-dim uppercase mt-1">Creative Clubs</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Radar Chart Visualization -->
+            <div class="lg:col-span-6 flex justify-center">
+              <div class="w-full max-w-md bg-primary-container/90 backdrop-blur-md p-6 sm:p-8 rounded-2xl shadow-xl flex flex-col items-center">
+                <span class="font-label-telemetry uppercase tracking-wider text-tertiary-fixed font-bold mb-4">Whole-Child Growth Blueprint</span>
+                <div class="w-60 h-60 relative flex items-center justify-center">
+                  <svg class="w-full h-full text-tertiary-fixed" viewBox="0 0 200 200" aria-hidden="true">
+                    <circle cx="100" cy="100" fill="none" r="80" stroke="currentColor" stroke-dasharray="3,3" stroke-opacity="0.15"></circle>
+                    <circle cx="100" cy="100" fill="none" r="60" stroke="currentColor" stroke-opacity="0.2"></circle>
+                    <circle cx="100" cy="100" fill="none" r="40" stroke="currentColor" stroke-opacity="0.25"></circle>
+                    <circle cx="100" cy="100" fill="none" r="20" stroke="currentColor" stroke-opacity="0.3"></circle>
+                    <line stroke="currentColor" stroke-opacity="0.25" x1="100" x2="100" y1="100" y2="15"></line>
+                    <line stroke="currentColor" stroke-opacity="0.25" x1="100" x2="180" y1="100" y2="70"></line>
+                    <line stroke="currentColor" stroke-opacity="0.25" x1="100" x2="160" y1="100" y2="160"></line>
+                    <line stroke="currentColor" stroke-opacity="0.25" x1="100" x2="40" y1="100" y2="160"></line>
+                    <line stroke="currentColor" stroke-opacity="0.25" x1="100" x2="20" y1="100" y2="70"></line>
+                    <polygon fill="currentColor" fill-opacity="0.25" points="100,24 170,75 145,150 55,145 32,80" stroke="currentColor" stroke-width="2"></polygon>
+                    <circle class="fill-secondary" cx="100" cy="24" r="4"></circle>
+                    <circle class="fill-tertiary-fixed" cx="170" cy="75" r="4"></circle>
+                    <circle class="fill-primary-fixed" cx="145" cy="150" r="4"></circle>
+                    <circle class="fill-tertiary-fixed" cx="55" cy="145" r="4"></circle>
+                    <circle class="fill-secondary" cx="32" cy="80" r="4"></circle>
+                  </svg>
+                </div>
+                <div class="w-full grid grid-cols-2 gap-2.5 mt-4 text-center font-label-telemetry text-primary-fixed-dim">
+                  <span class="p-2 rounded bg-primary/40">Curiosity &amp; Logic: 96%</span>
+                  <span class="p-2 rounded bg-primary/40">Creative Expression: 98%</span>
+                  <span class="p-2 rounded bg-primary/40">Confident Speaking: 95%</span>
+                  <span class="p-2 rounded bg-primary/40">Kindness &amp; Sharing: 99%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 8: STUDENT LIFE IN DAHOD (FILTERABLE HIGHLIGHTS) -->
+      <section class="py-16 lg:py-24 bg-surface" id="student-life">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-16">
+          <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-5">
+            <div>
+              <span class="font-label-telemetry text-label-telemetry uppercase tracking-widest text-secondary font-bold">Moments of Joy &amp; Learning</span>
+              <h2 class="font-headline-xl text-headline-xl text-primary font-bold tracking-tight mt-1">Happy Campus Life in Dahod</h2>
+            </div>
+            <!-- Working Filter Pills -->
+            <div id="student-life-filters" class="flex flex-wrap gap-2" role="group" aria-label="Filter campus life highlights">
+              <button type="button" data-filter="all" aria-pressed="true" class="filter-pill px-4 py-2 rounded-full bg-surface-container-high text-primary font-label-md font-bold hover:bg-primary hover:text-on-primary transition-colors">All Highlights</button>
+              <button type="button" data-filter="classrooms" aria-pressed="false" class="filter-pill px-4 py-2 rounded-full bg-surface-container-high text-primary font-label-md font-bold hover:bg-primary hover:text-on-primary transition-colors">Classrooms</button>
+              <button type="button" data-filter="sports" aria-pressed="false" class="filter-pill px-4 py-2 rounded-full bg-surface-container-high text-primary font-label-md font-bold hover:bg-primary hover:text-on-primary transition-colors">Sports</button>
+              <button type="button" data-filter="festivals" aria-pressed="false" class="filter-pill px-4 py-2 rounded-full bg-surface-container-high text-primary font-label-md font-bold hover:bg-primary hover:text-on-primary transition-colors">Festivals</button>
+              <button type="button" data-filter="creativity" aria-pressed="false" class="filter-pill px-4 py-2 rounded-full bg-surface-container-high text-primary font-label-md font-bold hover:bg-primary hover:text-on-primary transition-colors">Creativity</button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <article tabindex="0" role="button" class="life-card gallery-card relative group rounded-xl overflow-hidden shadow-sm h-72"
+                     data-category="classrooms" data-lightbox-group="student-life"
+                     data-badge="Joyful Discovery" data-title="Discovery Through Play"
+                     data-caption="Young learners collaborating joyfully on a colorful map puzzle workshop.">
+              <img src="assets/images/img_16.jpg" alt="Children collaborating on a colorful large floor puzzle map" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/20 to-transparent opacity-85 group-hover:opacity-95 transition-opacity"></div>
+              <div class="absolute bottom-4 left-4 right-4 text-on-primary">
+                <span class="px-2.5 py-0.5 rounded text-[11px] font-bold uppercase bg-secondary">Joyful Discovery</span>
+                <h3 class="font-headline-sm font-bold text-[17px] mt-1.5">Discovery Through Play</h3>
+                <p class="font-body-sm text-primary-fixed-dim text-[13px]">Interactive map &amp; puzzle workshop</p>
+              </div>
+            </article>
+
+            <article tabindex="0" role="button" class="life-card gallery-card relative group rounded-xl overflow-hidden shadow-sm h-72"
+                     data-category="sports" data-lightbox-group="student-life"
+                     data-badge="Championship" data-title="Gujarat Inter-School Sports Meet"
+                     data-caption="Celebrating teamwork, sportsmanship, and golden moments on the athletic track.">
+              <img src="assets/images/img_17.jpg" alt="Students cheering with a golden trophy at an inter-school athletic track meet" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/20 to-transparent opacity-85 group-hover:opacity-95 transition-opacity"></div>
+              <div class="absolute bottom-4 left-4 right-4 text-on-primary">
+                <span class="px-2.5 py-0.5 rounded text-[11px] font-bold uppercase bg-primary-container text-tertiary-fixed">Sports Spirit</span>
+                <h3 class="font-headline-sm font-bold text-[17px] mt-1.5">Inter-School Athletic Cup</h3>
+                <p class="font-body-sm text-primary-fixed-dim text-[13px]">Relay sprints, teamwork &amp; field games</p>
+              </div>
+            </article>
+
+            <article tabindex="0" role="button" class="life-card gallery-card relative group rounded-xl overflow-hidden shadow-sm h-72"
+                     data-category="creativity classrooms" data-lightbox-group="student-life"
+                     data-badge="Innovation Hub" data-title="Hands-On Discovery Kits"
+                     data-caption="Exploring starter electronics and playful robotics builds in our guided maker corner.">
+              <img src="assets/images/img_18.jpg" alt="Student exploring a mini robotic rover build in the discovery workshop" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/20 to-transparent opacity-85 group-hover:opacity-95 transition-opacity"></div>
+              <div class="absolute bottom-4 left-4 right-4 text-on-primary">
+                <span class="px-2.5 py-0.5 rounded text-[11px] font-bold uppercase bg-secondary">Innovation Hub</span>
+                <h3 class="font-headline-sm font-bold text-[17px] mt-1.5">Creative Maker Trials</h3>
+                <p class="font-body-sm text-primary-fixed-dim text-[13px]">Guided hands-on building &amp; logic play</p>
+              </div>
+            </article>
+
+            <article tabindex="0" role="button" class="life-card gallery-card relative group rounded-xl overflow-hidden shadow-sm h-72"
+                     data-category="festivals" data-lightbox-group="student-life"
+                     data-badge="Heritage" data-title="Navratri Cultural Celebration"
+                     data-caption="Joyful traditional Garba and festive celebrations in the school courtyard.">
+              <img src="assets/images/img_19.jpg" alt="Students in colorful traditional attire celebrating Navratri Garba in the school courtyard" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/20 to-transparent opacity-85 group-hover:opacity-95 transition-opacity"></div>
+              <div class="absolute bottom-4 left-4 right-4 text-on-primary">
+                <span class="px-2.5 py-0.5 rounded text-[11px] font-bold uppercase bg-secondary">Heritage</span>
+                <h3 class="font-headline-sm font-bold text-[17px] mt-1.5">Navratri Cultural Celebration</h3>
+                <p class="font-body-sm text-primary-fixed-dim text-[13px]">Celebrating traditions with joy &amp; harmony</p>
+              </div>
+            </article>
+
+            <article tabindex="0" role="button" class="life-card gallery-card relative group rounded-xl overflow-hidden shadow-sm h-72"
+                     data-category="creativity festivals" data-lightbox-group="student-life"
+                     data-badge="Performing Arts" data-title="Annual Winter Music Showcase"
+                     data-caption="Sing-along choir and acoustic music showcase on our auditorium stage.">
+              <img src="assets/images/img_20.jpg" alt="Students performing joyful choir and music on stage" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/20 to-transparent opacity-85 group-hover:opacity-95 transition-opacity"></div>
+              <div class="absolute bottom-4 left-4 right-4 text-on-primary">
+                <span class="px-2.5 py-0.5 rounded text-[11px] font-bold uppercase bg-primary-container text-tertiary-fixed">Performing Arts</span>
+                <h3 class="font-headline-sm font-bold text-[17px] mt-1.5">Annual Winter Symphony</h3>
+                <p class="font-body-sm text-primary-fixed-dim text-[13px]">Student choir &amp; acoustic ensemble</p>
+              </div>
+            </article>
+
+            <article tabindex="0" role="button" class="life-card gallery-card relative group rounded-xl overflow-hidden shadow-sm h-72"
+                     data-category="creativity" data-lightbox-group="student-life"
+                     data-badge="Wonder Club" data-title="Stargazing Evening Dahod"
+                     data-caption="Exploring the moon, stars, and night sky with guided telescopes.">
+              <img src="assets/images/img_21.jpg" alt="Students looking through a telescope under the twilight sky with a mentor" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/20 to-transparent opacity-85 group-hover:opacity-95 transition-opacity"></div>
+              <div class="absolute bottom-4 left-4 right-4 text-on-primary">
+                <span class="px-2.5 py-0.5 rounded text-[11px] font-bold uppercase bg-secondary">Sky &amp; Wonder</span>
+                <h3 class="font-headline-sm font-bold text-[17px] mt-1.5">Stargazing Night Dahod</h3>
+                <p class="font-body-sm text-primary-fixed-dim text-[13px]">Guided moon &amp; planet observation evening</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 9 (NEW): CAMPUS PHOTO GALLERY WITH LIGHTBOX -->
+      <section class="py-16 lg:py-24 bg-surface-container-low" id="gallery">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-16">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-10 gap-6">
+            <div class="max-w-2xl">
+              <span class="font-label-telemetry text-label-telemetry uppercase tracking-widest text-secondary font-bold">Campus Showcase</span>
+              <h2 class="font-headline-xl text-headline-xl text-primary font-bold tracking-tight mt-1">Photo Gallery</h2>
+              <p class="font-body-md text-body-md text-on-surface-variant mt-2">
+                Step inside our vibrant Dahod campus — click any photograph to view it up close.
+              </p>
+            </div>
+
+            <!-- Gallery Category Filter Tabs -->
+            <div id="gallery-filters" class="flex flex-wrap gap-2" role="group" aria-label="Filter photo gallery">
+              <button type="button" data-filter="all" aria-pressed="true"
+                      class="filter-pill px-4 py-2 rounded-full bg-surface-container-lowest border border-outline-variant/30 text-primary font-label-md font-bold hover:bg-primary hover:text-on-primary transition-colors">
+                All Photos
+              </button>
+              <button type="button" data-filter="spaces" aria-pressed="false"
+                      class="filter-pill px-4 py-2 rounded-full bg-surface-container-lowest border border-outline-variant/30 text-primary font-label-md font-bold hover:bg-primary hover:text-on-primary transition-colors">
+                Learning Spaces
+              </button>
+              <button type="button" data-filter="play" aria-pressed="false"
+                      class="filter-pill px-4 py-2 rounded-full bg-surface-container-lowest border border-outline-variant/30 text-primary font-label-md font-bold hover:bg-primary hover:text-on-primary transition-colors">
+                Play &amp; Sports
+              </button>
+              <button type="button" data-filter="arts" aria-pressed="false"
+                      class="filter-pill px-4 py-2 rounded-full bg-surface-container-lowest border border-outline-variant/30 text-primary font-label-md font-bold hover:bg-primary hover:text-on-primary transition-colors">
+                Arts &amp; Celebrations
+              </button>
+            </div>
+          </div>
+
+          <!-- Balanced 3-Column Gallery Grid with Generous Padding & Clean Aspect Ratios -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <figure tabindex="0" role="button" class="gallery-card group bg-surface-container-lowest rounded-2xl overflow-hidden border border-outline-variant/20 shadow-sm hover:shadow-lg transition-all flex flex-col"
+                    data-category="spaces" data-lightbox-group="campus-gallery"
+                    data-badge="Learning Spaces" data-title="Creative Blocks &amp; Robotics Hub"
+                    data-caption="Young learners collaborating with colorful building kits in our sunlit discovery room.">
+              <div class="relative aspect-[4/3] overflow-hidden">
+                <img src="assets/images/img_03.jpg" alt="Students building creative kits in the sunlit American School Dahod discovery hub" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                <span class="absolute top-3 right-3 w-9 h-9 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-primary flex items-center justify-center shadow-sm opacity-90 group-hover:opacity-100">
+                  <span class="material-symbols-outlined text-[18px]">zoom_in</span>
+                </span>
+              </div>
+              <figcaption class="p-4 sm:p-5 flex items-center justify-between gap-3">
+                <div>
+                  <span class="font-label-telemetry text-secondary uppercase font-bold">Learning Spaces</span>
+                  <h3 class="font-headline-sm text-primary font-bold text-[16px] mt-0.5">Creative Discovery Hub</h3>
+                </div>
+                <span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">arrow_outward</span>
+              </figcaption>
+            </figure>
+
+            <figure tabindex="0" role="button" class="gallery-card group bg-surface-container-lowest rounded-2xl overflow-hidden border border-outline-variant/20 shadow-sm hover:shadow-lg transition-all flex flex-col"
+                    data-category="play" data-lightbox-group="campus-gallery"
+                    data-badge="Play &amp; Sports" data-title="Cushioned Soft Play &amp; Sensory Zone"
+                    data-caption="Safe padded mats, indoor slides, and colorful sensory activity boards for joyful movement.">
+              <div class="relative aspect-[4/3] overflow-hidden">
+                <img src="assets/images/img_14.jpg" alt="Children enjoying indoor slides and tactile boards in the soft play zone" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                <span class="absolute top-3 right-3 w-9 h-9 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-primary flex items-center justify-center shadow-sm opacity-90 group-hover:opacity-100">
+                  <span class="material-symbols-outlined text-[18px]">zoom_in</span>
+                </span>
+              </div>
+              <figcaption class="p-4 sm:p-5 flex items-center justify-between gap-3">
+                <div>
+                  <span class="font-label-telemetry text-secondary uppercase font-bold">Play &amp; Sports</span>
+                  <h3 class="font-headline-sm text-primary font-bold text-[16px] mt-0.5">Soft Play &amp; Sensory Zone</h3>
+                </div>
+                <span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">arrow_outward</span>
+              </figcaption>
+            </figure>
+
+            <figure tabindex="0" role="button" class="gallery-card group bg-surface-container-lowest rounded-2xl overflow-hidden border border-outline-variant/20 shadow-sm hover:shadow-lg transition-all flex flex-col"
+                    data-category="spaces" data-lightbox-group="campus-gallery"
+                    data-badge="Learning Spaces" data-title="Sunlit Storybook Reading Library"
+                    data-caption="Cozy reading pods and bean bags where children discover picture books and stories.">
+              <div class="relative aspect-[4/3] overflow-hidden">
+                <img src="assets/images/img_11.jpg" alt="Children reading picture books on cozy bean bags in the bright school library" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                <span class="absolute top-3 right-3 w-9 h-9 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-primary flex items-center justify-center shadow-sm opacity-90 group-hover:opacity-100">
+                  <span class="material-symbols-outlined text-[18px]">zoom_in</span>
+                </span>
+              </div>
+              <figcaption class="p-4 sm:p-5 flex items-center justify-between gap-3">
+                <div>
+                  <span class="font-label-telemetry text-secondary uppercase font-bold">Learning Spaces</span>
+                  <h3 class="font-headline-sm text-primary font-bold text-[16px] mt-0.5">Storybook &amp; Reading Hub</h3>
+                </div>
+                <span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">arrow_outward</span>
+              </figcaption>
+            </figure>
+
+            <figure tabindex="0" role="button" class="gallery-card group bg-surface-container-lowest rounded-2xl overflow-hidden border border-outline-variant/20 shadow-sm hover:shadow-lg transition-all flex flex-col"
+                    data-category="play" data-lightbox-group="campus-gallery"
+                    data-badge="Play &amp; Sports" data-title="Green Campus Sports Ground"
+                    data-caption="Morning football drills and energetic outdoor games on our spacious campus turf.">
+              <div class="relative aspect-[4/3] overflow-hidden">
+                <img src="assets/images/img_05.jpg" alt="Students playing football with coaches on the green campus turf" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                <span class="absolute top-3 right-3 w-9 h-9 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-primary flex items-center justify-center shadow-sm opacity-90 group-hover:opacity-100">
+                  <span class="material-symbols-outlined text-[18px]">zoom_in</span>
+                </span>
+              </div>
+              <figcaption class="p-4 sm:p-5 flex items-center justify-between gap-3">
+                <div>
+                  <span class="font-label-telemetry text-secondary uppercase font-bold">Play &amp; Sports</span>
+                  <h3 class="font-headline-sm text-primary font-bold text-[16px] mt-0.5">Morning Football &amp; Turf</h3>
+                </div>
+                <span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">arrow_outward</span>
+              </figcaption>
+            </figure>
+
+            <figure tabindex="0" role="button" class="gallery-card group bg-surface-container-lowest rounded-2xl overflow-hidden border border-outline-variant/20 shadow-sm hover:shadow-lg transition-all flex flex-col"
+                    data-category="arts" data-lightbox-group="campus-gallery"
+                    data-badge="Arts &amp; Celebrations" data-title="Acoustic Music &amp; Rhythm Room"
+                    data-caption="Learning keyboard, guitar, and tabla together inside our sound-treated music studio.">
+              <div class="relative aspect-[4/3] overflow-hidden">
+                <img src="assets/images/img_12.jpg" alt="Students playing keyboard, guitar, and tabla in the music studio" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                <span class="absolute top-3 right-3 w-9 h-9 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-primary flex items-center justify-center shadow-sm opacity-90 group-hover:opacity-100">
+                  <span class="material-symbols-outlined text-[18px]">zoom_in</span>
+                </span>
+              </div>
+              <figcaption class="p-4 sm:p-5 flex items-center justify-between gap-3">
+                <div>
+                  <span class="font-label-telemetry text-secondary uppercase font-bold">Arts &amp; Celebrations</span>
+                  <h3 class="font-headline-sm text-primary font-bold text-[16px] mt-0.5">Music &amp; Rhythm Studio</h3>
+                </div>
+                <span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">arrow_outward</span>
+              </figcaption>
+            </figure>
+
+            <figure tabindex="0" role="button" class="gallery-card group bg-surface-container-lowest rounded-2xl overflow-hidden border border-outline-variant/20 shadow-sm hover:shadow-lg transition-all flex flex-col"
+                    data-category="arts" data-lightbox-group="campus-gallery"
+                    data-badge="Arts &amp; Celebrations" data-title="Annual Cultural Stage Festival"
+                    data-caption="Colorful costumes, cheerful dancing, and proud parents applauding in our auditorium.">
+              <div class="relative aspect-[4/3] overflow-hidden">
+                <img src="assets/images/img_07.jpg" alt="Students performing cultural dance on the grand school auditorium stage" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                <span class="absolute top-3 right-3 w-9 h-9 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-primary flex items-center justify-center shadow-sm opacity-90 group-hover:opacity-100">
+                  <span class="material-symbols-outlined text-[18px]">zoom_in</span>
+                </span>
+              </div>
+              <figcaption class="p-4 sm:p-5 flex items-center justify-between gap-3">
+                <div>
+                  <span class="font-label-telemetry text-secondary uppercase font-bold">Arts &amp; Celebrations</span>
+                  <h3 class="font-headline-sm text-primary font-bold text-[16px] mt-0.5">Annual Cultural Festival</h3>
+                </div>
+                <span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">arrow_outward</span>
+              </figcaption>
+            </figure>
+
+            <figure tabindex="0" role="button" class="gallery-card group bg-surface-container-lowest rounded-2xl overflow-hidden border border-outline-variant/20 shadow-sm hover:shadow-lg transition-all flex flex-col"
+                    data-category="spaces" data-lightbox-group="campus-gallery"
+                    data-badge="Learning Spaces" data-title="Interactive Smart Classroom"
+                    data-caption="Exploring space and planets together on our wide digital smart screen.">
+              <div class="relative aspect-[4/3] overflow-hidden">
+                <img src="assets/images/img_08.jpg" alt="Teacher and children exploring space visuals on a large smart screen in a blue-desk classroom" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                <span class="absolute top-3 right-3 w-9 h-9 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-primary flex items-center justify-center shadow-sm opacity-90 group-hover:opacity-100">
+                  <span class="material-symbols-outlined text-[18px]">zoom_in</span>
+                </span>
+              </div>
+              <figcaption class="p-4 sm:p-5 flex items-center justify-between gap-3">
+                <div>
+                  <span class="font-label-telemetry text-secondary uppercase font-bold">Learning Spaces</span>
+                  <h3 class="font-headline-sm text-primary font-bold text-[16px] mt-0.5">Smart Visual Classroom</h3>
+                </div>
+                <span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">arrow_outward</span>
+              </figcaption>
+            </figure>
+
+            <figure tabindex="0" role="button" class="gallery-card group bg-surface-container-lowest rounded-2xl overflow-hidden border border-outline-variant/20 shadow-sm hover:shadow-lg transition-all flex flex-col"
+                    data-category="arts" data-lightbox-group="campus-gallery"
+                    data-badge="Arts &amp; Celebrations" data-title="Navratri Garba Courtyard"
+                    data-caption="Festive energy and traditional music bringing our whole campus family together.">
+              <div class="relative aspect-[4/3] overflow-hidden">
+                <img src="assets/images/img_19.jpg" alt="Students celebrating Navratri Garba together in traditional outfits" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                <span class="absolute top-3 right-3 w-9 h-9 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-primary flex items-center justify-center shadow-sm opacity-90 group-hover:opacity-100">
+                  <span class="material-symbols-outlined text-[18px]">zoom_in</span>
+                </span>
+              </div>
+              <figcaption class="p-4 sm:p-5 flex items-center justify-between gap-3">
+                <div>
+                  <span class="font-label-telemetry text-secondary uppercase font-bold">Arts &amp; Celebrations</span>
+                  <h3 class="font-headline-sm text-primary font-bold text-[16px] mt-0.5">Festive Courtyard Garba</h3>
+                </div>
+                <span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">arrow_outward</span>
+              </figcaption>
+            </figure>
+
+            <figure tabindex="0" role="button" class="gallery-card group bg-surface-container-lowest rounded-2xl overflow-hidden border border-outline-variant/20 shadow-sm hover:shadow-lg transition-all flex flex-col"
+                    data-category="play" data-lightbox-group="campus-gallery"
+                    data-badge="Play &amp; Sports" data-title="Joyful Map Puzzle Collaboration"
+                    data-caption="Learning geography through laughter, teamwork, and giant floor puzzles.">
+              <div class="relative aspect-[4/3] overflow-hidden">
+                <img src="assets/images/img_16.jpg" alt="Young students laughing while completing a large colorful India map puzzle on the floor" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                <span class="absolute top-3 right-3 w-9 h-9 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-primary flex items-center justify-center shadow-sm opacity-90 group-hover:opacity-100">
+                  <span class="material-symbols-outlined text-[18px]">zoom_in</span>
+                </span>
+              </div>
+              <figcaption class="p-4 sm:p-5 flex items-center justify-between gap-3">
+                <div>
+                  <span class="font-label-telemetry text-secondary uppercase font-bold">Play &amp; Sports</span>
+                  <h3 class="font-headline-sm text-primary font-bold text-[16px] mt-0.5">Hands-On Puzzle Play</h3>
+                </div>
+                <span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">arrow_outward</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 10: UPCOMING EVENTS & SHOWCASES -->
+      <section class="py-16 lg:py-24 bg-surface" id="events">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-16">
+          <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+            <div>
+              <span class="font-label-telemetry text-label-telemetry uppercase tracking-widest text-primary font-bold">Campus Calendar</span>
+              <h2 class="font-headline-xl text-headline-xl text-primary font-bold tracking-tight mt-1">Upcoming Events &amp; Showcases</h2>
+            </div>
+            <a class="inline-flex items-center gap-1.5 text-primary font-label-lg font-bold hover:text-secondary transition-colors" href="#notice-board">
+              <span>View Notice Board</span>
+              <span class="material-symbols-outlined text-[18px]">calendar_month</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <article class="bg-surface-container-lowest p-6 rounded-xl border border-outline-variant/20 shadow-sm flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <div class="flex items-center gap-2">
+                    <span class="px-3 py-1 rounded bg-secondary text-on-secondary font-headline-sm font-bold leading-none">12</span>
+                    <span class="font-label-telemetry uppercase font-bold text-on-surface-variant">DEC</span>
+                  </div>
+                  <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-surface-container text-primary">Makers &amp; Wonder</span>
+                </div>
+                <h3 class="font-headline-sm text-primary font-bold text-[18px]">Little Makers &amp; Science Carnival</h3>
+                <p class="font-body-sm text-on-surface-variant mt-2 leading-relaxed">
+                  A cheerful morning of simple science wonders, colorful craft booths, and creative building stations for children and families.
+                </p>
+                <div class="mt-4 flex items-center gap-2 text-on-surface-variant text-[13px]">
+                  <span class="material-symbols-outlined text-[18px]">pin_drop</span>
+                  <span>Discovery Hall &amp; Activity Lawn</span>
+                </div>
+              </div>
+              <div class="mt-6 pt-4 border-t border-surface-container flex items-center justify-between">
+                <span class="font-label-telemetry text-secondary font-bold">Open For Families</span>
+                <button type="button" data-event-title="Little Makers & Science Carnival" data-event-date="12 Dec • 10:00 AM" data-event-venue="Discovery Hall & Activity Lawn"
+                        class="px-4 py-2 rounded-lg bg-primary text-on-primary font-label-md font-bold hover:bg-primary-container transition-colors">
+                  Register
+                </button>
+              </div>
+            </article>
+
+            <article class="bg-surface-container-lowest p-6 rounded-xl border border-outline-variant/20 shadow-sm flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <div class="flex items-center gap-2">
+                    <span class="px-3 py-1 rounded bg-primary text-on-primary font-headline-sm font-bold leading-none">19</span>
+                    <span class="font-label-telemetry uppercase font-bold text-on-surface-variant">DEC</span>
+                  </div>
+                  <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-surface-container text-primary">Admissions</span>
+                </div>
+                <h3 class="font-headline-sm text-primary font-bold text-[18px]">Family Open House &amp; Campus Walk</h3>
+                <p class="font-body-sm text-on-surface-variant mt-2 leading-relaxed">
+                  Meet our friendly educators, explore our play zones and smart rooms, and enjoy fun outdoor games with your child.
+                </p>
+                <div class="mt-4 flex items-center gap-2 text-on-surface-variant text-[13px]">
+                  <span class="material-symbols-outlined text-[18px]">pin_drop</span>
+                  <span>Main Reception &amp; Sports Lawn</span>
+                </div>
+              </div>
+              <div class="mt-6 pt-4 border-t border-surface-container flex items-center justify-between">
+                <span class="font-label-telemetry text-secondary font-bold">Limited Slots</span>
+                <button type="button" data-event-title="Family Open House & Campus Walk" data-event-date="19 Dec • 09:30 AM" data-event-venue="Main Reception & Sports Lawn"
+                        class="px-4 py-2 rounded-lg bg-secondary text-on-secondary font-label-md font-bold hover:bg-secondary-container transition-colors">
+                  Book Seat
+                </button>
+              </div>
+            </article>
+
+            <article class="bg-surface-container-lowest p-6 rounded-xl border border-outline-variant/20 shadow-sm flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <div class="flex items-center gap-2">
+                    <span class="px-3 py-1 rounded bg-tertiary-container text-tertiary-fixed font-headline-sm font-bold leading-none">27</span>
+                    <span class="font-label-telemetry uppercase font-bold text-on-surface-variant">DEC</span>
+                  </div>
+                  <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-surface-container text-primary">Arts &amp; Stories</span>
+                </div>
+                <h3 class="font-headline-sm text-primary font-bold text-[18px]">Storytelling, Music &amp; Cultural Fest</h3>
+                <p class="font-body-sm text-on-surface-variant mt-2 leading-relaxed">
+                  Joyful puppetry, cheerful group songs, colorful folk dances, and expressive storytelling on our grand stage.
+                </p>
+                <div class="mt-4 flex items-center gap-2 text-on-surface-variant text-[13px]">
+                  <span class="material-symbols-outlined text-[18px]">pin_drop</span>
+                  <span>Grand Campus Auditorium</span>
+                </div>
+              </div>
+              <div class="mt-6 pt-4 border-t border-surface-container flex items-center justify-between">
+                <span class="font-label-telemetry text-secondary font-bold">All Welcome</span>
+                <button type="button" data-event-title="Storytelling, Music & Cultural Fest" data-event-date="27 Dec • 05:00 PM" data-event-venue="Grand Campus Auditorium"
+                        class="px-4 py-2 rounded-lg bg-primary text-on-primary font-label-md font-bold hover:bg-primary-container transition-colors">
+                  Free Entry
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 11: DIGITAL NOTICE BOARD -->
+      <section class="py-16 lg:py-24 bg-surface-container-low" id="notice-board">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-16">
+          <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+            <div>
+              <span class="font-label-telemetry text-label-telemetry uppercase tracking-widest text-secondary font-bold">Official Campus Feed</span>
+              <h2 class="font-headline-xl text-headline-xl text-primary font-bold tracking-tight mt-1">Digital Notice Board</h2>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+              <span class="font-label-telemetry text-on-surface-variant uppercase font-bold">Updated Campus Notices</span>
+            </div>
+          </div>
+
+          <div class="bg-surface-container-lowest rounded-2xl border border-outline-variant/20 shadow-sm p-4 sm:p-6">
+            <div class="space-y-3.5">
+              <div class="p-4 rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-lg bg-secondary/10 text-secondary flex items-center justify-center shrink-0 mt-0.5">
+                    <span class="material-symbols-outlined text-[20px]">campaign</span>
+                  </div>
+                  <div>
+                    <div class="flex flex-wrap items-center gap-2">
+                      <h3 class="font-headline-sm text-primary font-bold text-[16px]">Admissions Open — Enquire Online or Visit Campus</h3>
+                      <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-secondary text-on-secondary uppercase">Urgent</span>
+                    </div>
+                    <p class="font-body-sm text-on-surface-variant text-[13px] mt-1">
+                      Welcome enquiries are open. Submit your child’s details online or call +91 73030 30080 to schedule a guided family visit.
+                    </p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-3 shrink-0 self-end sm:self-center">
+                  <span class="font-label-telemetry text-on-surface-variant">Latest</span>
+                  <button type="button" data-modal-key="notice-admissions" aria-label="View Admissions Notice Details"
+                          class="px-3.5 py-2 rounded-lg bg-surface-container-lowest text-primary hover:text-secondary shadow-sm font-label-md font-bold inline-flex items-center gap-1">
+                    <span>View</span>
+                    <span class="material-symbols-outlined text-[16px]">open_in_new</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="p-4 rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-lg bg-primary/10 text-primary flex items-center justify-center shrink-0 mt-0.5">
+                    <span class="material-symbols-outlined text-[20px]">celebration</span>
+                  </div>
+                  <div>
+                    <div class="flex flex-wrap items-center gap-2">
+                      <h3 class="font-headline-sm text-primary font-bold text-[16px]">Annual Joy of Learning &amp; Cultural Showcase Schedule</h3>
+                      <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-primary text-on-primary uppercase">Campus Event</span>
+                    </div>
+                    <p class="font-body-sm text-on-surface-variant text-[13px] mt-1">
+                      Details on upcoming art exhibitions, music performances, and joyful outdoor sports days for families.
+                    </p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-3 shrink-0 self-end sm:self-center">
+                  <span class="font-label-telemetry text-on-surface-variant">This Week</span>
+                  <button type="button" data-modal-key="notice-showcase" aria-label="View Cultural Showcase Notice Details"
+                          class="px-3.5 py-2 rounded-lg bg-surface-container-lowest text-primary hover:text-secondary shadow-sm font-label-md font-bold inline-flex items-center gap-1">
+                    <span>View</span>
+                    <span class="material-symbols-outlined text-[16px]">open_in_new</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="p-4 rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-lg bg-tertiary-container/10 text-tertiary-container flex items-center justify-center shrink-0 mt-0.5">
+                    <span class="material-symbols-outlined text-[20px]">directions_bus</span>
+                  </div>
+                  <div>
+                    <div class="flex flex-wrap items-center gap-2">
+                      <h3 class="font-headline-sm text-primary font-bold text-[16px]">Updated GPS Transport Routes Across Dahod &amp; Nearby Hubs</h3>
+                      <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-surface-container text-primary uppercase">Transport</span>
+                    </div>
+                    <p class="font-body-sm text-on-surface-variant text-[13px] mt-1">
+                      Safe, air-conditioned school buses with trained attendants and live GPS tracking for parent peace of mind.
+                    </p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-3 shrink-0 self-end sm:self-center">
+                  <span class="font-label-telemetry text-on-surface-variant">Updated</span>
+                  <button type="button" data-modal-key="notice-transport" aria-label="View Transport Routes Notice Details"
+                          class="px-3.5 py-2 rounded-lg bg-surface-container-lowest text-primary hover:text-secondary shadow-sm font-label-md font-bold inline-flex items-center gap-1">
+                    <span>View</span>
+                    <span class="material-symbols-outlined text-[16px]">open_in_new</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 12: ADMISSIONS ROADMAP & WORKING ENQUIRY FORM -->
+      <section class="py-16 lg:py-24 bg-surface" id="admissions-roadmap">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-16">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+            <!-- Left: Process Roadmap -->
+            <div class="lg:col-span-5 space-y-6">
+              <div>
+                <span class="font-label-telemetry text-label-telemetry uppercase tracking-widest text-secondary font-bold">Welcome To Our Campus</span>
+                <h2 class="font-headline-xl text-headline-xl text-primary font-bold tracking-tight mt-1">Your Child's Next Chapter Starts Here</h2>
+                <p class="font-body-md text-body-md text-on-surface-variant mt-2.5">
+                  We warmly welcome families from Dahod and surrounding neighborhoods with a simple, transparent 3-step admission experience.
+                </p>
+              </div>
+
+              <div class="space-y-4">
+                <div class="p-4 bg-surface-container-lowest rounded-xl border border-outline-variant/20 shadow-sm flex items-start gap-4">
+                  <div class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold shrink-0">1</div>
+                  <div>
+                    <h3 class="font-headline-sm text-primary font-bold text-[17px]">Online Enquiry</h3>
+                    <p class="font-body-sm text-on-surface-variant text-[13px] mt-1">Share your child’s details and contact information — delivered straight to our email &amp; WhatsApp desk.</p>
+                  </div>
+                </div>
+
+                <div class="p-4 bg-surface-container-lowest rounded-xl border border-outline-variant/20 shadow-sm flex items-start gap-4">
+                  <div class="w-10 h-10 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-bold shrink-0">2</div>
+                  <div>
+                    <h3 class="font-headline-sm text-primary font-bold text-[17px]">Interactive Campus Visit</h3>
+                    <p class="font-body-sm text-on-surface-variant text-[13px] mt-1">Walk through our bright learning spaces, soft play zones, and outdoor turf with your child.</p>
+                  </div>
+                </div>
+
+                <div class="p-4 bg-surface-container-lowest rounded-xl border border-outline-variant/20 shadow-sm flex items-start gap-4">
+                  <div class="w-10 h-10 rounded-full bg-tertiary-container text-tertiary-fixed flex items-center justify-center font-bold shrink-0">3</div>
+                  <div>
+                    <h3 class="font-headline-sm text-primary font-bold text-[17px]">Welcome &amp; Enrollment</h3>
+                    <p class="font-body-sm text-on-surface-variant text-[13px] mt-1">Meet our caring team, complete simple paperwork, and receive your child’s welcome kit.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Hotline & Email Card -->
+              <div class="p-5 bg-primary text-on-primary rounded-2xl space-y-3 shadow-md">
+                <div class="flex items-center justify-between gap-3">
+                  <div>
+                    <span class="text-primary-fixed-dim text-label-telemetry uppercase font-bold">Admissions Helpline &amp; WhatsApp</span>
+                    <p class="font-headline-sm font-bold text-tertiary-fixed mt-0.5">+91 73030 30080</p>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <a href="https://wa.me/917303030080?text=Hello%20American%20School%20Dahod%2C%20I%20have%20an%20admission%20enquiry." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"
+                       class="p-2.5 bg-[#168C48] text-white rounded-lg hover:brightness-110 transition-all">
+                      <span class="material-symbols-outlined text-[20px]">chat</span>
+                    </a>
+                    <a href="tel:+917303030080" aria-label="Call +91 73030 30080"
+                       class="p-2.5 bg-secondary text-on-secondary rounded-lg hover:bg-secondary-container transition-colors">
+                      <span class="material-symbols-outlined text-[20px]">call</span>
+                    </a>
+                  </div>
+                </div>
+                <div class="pt-2.5 border-t border-primary-container flex items-center gap-2 text-body-sm text-primary-fixed-dim">
+                  <span class="material-symbols-outlined text-[18px] text-tertiary-fixed">mail</span>
+                  <a href="mailto:americanschool.dhd@gmail.com" class="hover:text-white transition-colors break-all">americanschool.dhd@gmail.com</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: Accessible Dual-Submit Enquiry Form (No Class/Section/Grade Disclosed) -->
+            <div class="lg:col-span-7 bg-surface-container-lowest p-6 sm:p-8 lg:p-10 rounded-2xl border border-outline-variant/20 shadow-md">
+              <div class="flex items-center justify-between gap-4 mb-6">
+                <div>
+                  <h3 id="enquiry-heading" class="font-headline-lg text-primary font-bold text-[22px] sm:text-[24px]">Admission Enquiry Form</h3>
+                  <p class="font-body-sm text-on-surface-variant mt-1">
+                    Submits directly to <strong>americanschool.dhd@gmail.com</strong> &amp; WhatsApp <strong>+91 73030 30080</strong>.
+                  </p>
+                </div>
+                <img src="assets/images/img_22.png" alt="American School Dahod Crest" class="w-12 h-12 object-contain hidden sm:block shrink-0" width="48" height="48" />
+              </div>
+
+              <form id="enquiry-form" aria-labelledby="enquiry-heading" method="POST" action="https://formsubmit.co/americanschool.dhd@gmail.com" class="space-y-5" novalidate>
+                <!-- Honeypot spam trap -->
+                <input type="text" name="_honey" tabindex="-1" aria-hidden="true" autocomplete="off" class="visually-hidden" />
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div class="flex flex-col">
+                    <label for="child-name" class="font-label-md text-primary font-bold mb-1.5">
+                      Child's Full Name <span class="text-secondary" aria-hidden="true">*</span>
+                    </label>
+                    <input id="child-name" name="child_name" type="text" required autocomplete="name" enterkeyhint="next"
+                           data-error="child-name-error"
+                           placeholder="e.g., Aarav Patel"
+                           class="form-control w-full px-4 py-2.5 rounded-lg bg-surface-container-low text-on-surface placeholder:text-on-surface-variant/70 focus:bg-surface-container-lowest focus:outline-none" />
+                    <div id="child-name-error" class="error-msg">
+                      <span role="img" aria-label="Error">❌</span> Please enter your child's full name.
+                    </div>
+                  </div>
+
+                  <div class="flex flex-col">
+                    <label for="child-dob" class="font-label-md text-primary font-bold mb-1.5">
+                      Child's Date of Birth <span class="text-secondary" aria-hidden="true">*</span>
+                    </label>
+                    <input id="child-dob" name="child_dob" type="date" required autocomplete="bday" enterkeyhint="next"
+                           data-error="child-dob-error"
+                           class="form-control w-full px-4 py-2.5 rounded-lg bg-surface-container-low text-on-surface focus:bg-surface-container-lowest focus:outline-none" />
+                    <div id="child-dob-error" class="error-msg">
+                      <span role="img" aria-label="Error">❌</span> Please select your child's date of birth.
+                    </div>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div class="flex flex-col">
+                    <label for="parent-name" class="font-label-md text-primary font-bold mb-1.5">
+                      Parent / Guardian Name <span class="text-secondary" aria-hidden="true">*</span>
+                    </label>
+                    <input id="parent-name" name="parent_name" type="text" required autocomplete="name" enterkeyhint="next"
+                           data-error="parent-name-error"
+                           placeholder="e.g., Rajesh Patel"
+                           class="form-control w-full px-4 py-2.5 rounded-lg bg-surface-container-low text-on-surface placeholder:text-on-surface-variant/70 focus:bg-surface-container-lowest focus:outline-none" />
+                    <div id="parent-name-error" class="error-msg">
+                      <span role="img" aria-label="Error">❌</span> Please enter parent or guardian name.
+                    </div>
+                  </div>
+
+                  <div class="flex flex-col">
+                    <label for="parent-phone" class="font-label-md text-primary font-bold mb-1.5">
+                      Mobile / WhatsApp Number <span class="text-secondary" aria-hidden="true">*</span>
+                    </label>
+                    <input id="parent-phone" name="phone" type="tel" inputmode="tel" required autocomplete="tel" enterkeyhint="next"
+                           pattern="[+\d\s\-()]{10,16}"
+                           data-error="parent-phone-error"
+                           placeholder="+91 98765 00000"
+                           class="form-control w-full px-4 py-2.5 rounded-lg bg-surface-container-low text-on-surface placeholder:text-on-surface-variant/70 focus:bg-surface-container-lowest focus:outline-none" />
+                    <div id="parent-phone-error" class="error-msg">
+                      <span role="img" aria-label="Error">❌</span> Please enter a valid 10-digit mobile number.
+                    </div>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div class="flex flex-col">
+                    <label for="parent-email" class="font-label-md text-primary font-bold mb-1.5">
+                      Email Address
+                    </label>
+                    <input id="parent-email" name="email" type="email" autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="next"
+                           data-error="parent-email-error"
+                           placeholder="parent@example.com"
+                           class="form-control w-full px-4 py-2.5 rounded-lg bg-surface-container-low text-on-surface placeholder:text-on-surface-variant/70 focus:bg-surface-container-lowest focus:outline-none" />
+                    <div id="parent-email-error" class="error-msg">
+                      <span role="img" aria-label="Error">❌</span> Enter an email address like name@example.com.
+                    </div>
+                  </div>
+
+                  <div class="flex flex-col">
+                    <label for="parent-city" class="font-label-md text-primary font-bold mb-1.5">
+                      City / Area
+                    </label>
+                    <input id="parent-city" name="city" type="text" autocomplete="address-level2" enterkeyhint="next"
+                           placeholder="Dahod, Jhalod, Limdi..."
+                           class="form-control w-full px-4 py-2.5 rounded-lg bg-surface-container-low text-on-surface placeholder:text-on-surface-variant/70 focus:bg-surface-container-lowest focus:outline-none" />
+                  </div>
+                </div>
+
+                <!-- Transport Option (Visible Radio Group for 2 options) -->
+                <fieldset class="p-4 rounded-xl bg-surface-container-low/70 border border-outline-variant/25">
+                  <legend class="font-label-md text-primary font-bold px-1">School Bus / Transport Needed?</legend>
+                  <div class="flex flex-wrap gap-6 pt-1">
+                    <label for="transport-yes" class="inline-flex items-center gap-2 cursor-pointer text-body-sm font-medium text-on-surface">
+                      <input id="transport-yes" type="radio" name="transport" value="Yes, school bus required" class="w-4 h-4 accent-primary" />
+                      <span>Yes, bus required</span>
+                    </label>
+                    <label for="transport-no" class="inline-flex items-center gap-2 cursor-pointer text-body-sm font-medium text-on-surface">
+                      <input id="transport-no" type="radio" name="transport" value="No, private drop/pick-up" checked class="w-4 h-4 accent-primary" />
+                      <span>No, own transport</span>
+                    </label>
+                  </div>
+                </fieldset>
+
+                <div class="flex flex-col">
+                  <label for="enquiry-notes" class="font-label-md text-primary font-bold mb-1.5">
+                    Message or Questions
+                  </label>
+                  <textarea id="enquiry-notes" name="notes" rows="3" enterkeyhint="done"
+                            placeholder="Share any questions about campus timings, transport, or scheduling a visit..."
+                            class="form-control w-full px-4 py-2.5 rounded-lg bg-surface-container-low text-on-surface placeholder:text-on-surface-variant/70 focus:bg-surface-container-lowest focus:outline-none"></textarea>
+                </div>
+
+                <div class="pt-1">
+                  <button id="enquiry-submit-btn" type="submit"
+                          class="w-full py-3.5 px-6 rounded-lg bg-secondary text-on-secondary font-label-lg font-bold shadow-md hover:bg-secondary-container transition-all inline-flex items-center justify-center gap-2 active:scale-[0.99]">
+                    <span class="material-symbols-outlined text-[20px]">send</span>
+                    <span>Submit Enquiry (Email &amp; WhatsApp)</span>
+                  </button>
+                  <p class="font-label-telemetry text-on-surface-variant text-center mt-2.5">
+                    Your enquiry goes directly to <strong>americanschool.dhd@gmail.com</strong> &amp; WhatsApp <strong>+91 73030 30080</strong>.
+                  </p>
+                </div>
+
+                <!-- Accessible Status Output -->
+                <div id="enquiry-status" role="status" aria-live="polite" hidden></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 13: BOOK A CAMPUS VISIT -->
+      <section class="py-16 lg:py-24 bg-surface-container-low" id="book-visit">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-16">
+          <div class="bg-primary text-on-primary rounded-3xl p-6 sm:p-10 lg:p-12 relative overflow-hidden shadow-xl">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+              <div class="lg:col-span-6 space-y-4">
+                <span class="inline-block px-3 py-1 rounded-full bg-secondary text-on-secondary font-label-telemetry uppercase tracking-wider font-bold">Personal Guided Tour</span>
+                <h2 class="font-headline-xl text-headline-xl font-bold tracking-tight text-on-primary">See Our Campus in Action</h2>
+                <p class="font-body-md text-body-md text-primary-fixed-dim leading-relaxed">
+                  Nothing compares to walking through our bright classrooms, seeing children smile in our soft play and music rooms, and meeting our caring educators in person.
+                </p>
+                <div class="space-y-2.5 pt-2">
+                  <div class="flex items-center gap-3">
+                    <span class="material-symbols-outlined text-tertiary-fixed text-[20px]">check_circle</span>
+                    <span class="font-body-sm">One-on-one conversation with our Admissions Counselor</span>
+                  </div>
+                  <div class="flex items-center gap-3">
+                    <span class="material-symbols-outlined text-tertiary-fixed text-[20px]">check_circle</span>
+                    <span class="font-body-sm">Guided tour of classrooms, reading hub &amp; play turf</span>
+                  </div>
+                  <div class="flex items-center gap-3">
+                    <span class="material-symbols-outlined text-tertiary-fixed text-[20px]">check_circle</span>
+                    <span class="font-body-sm">Complete overview of safety &amp; GPS bus routes</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="lg:col-span-6 bg-surface-container-lowest text-on-surface p-6 sm:p-7 rounded-2xl shadow-lg">
+                <h3 id="visit-heading" class="font-headline-sm text-primary font-bold mb-4">Select Your Preferred Visit Slot</h3>
+                <form id="visit-form" aria-labelledby="visit-heading" class="space-y-4" novalidate>
+                  <div>
+                    <span class="block font-label-md text-on-surface-variant mb-2">Choose Visit Day</span>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                      <button type="button" data-visit-date="Tomorrow" aria-pressed="false" class="slot-btn p-2.5 rounded-lg bg-surface-container text-center text-primary font-bold text-label-md border border-transparent hover:border-primary/30 transition-all">Tomorrow</button>
+                      <button type="button" data-visit-date="Friday" aria-pressed="true" class="slot-btn p-2.5 rounded-lg bg-surface-container text-center text-primary font-bold text-label-md border border-transparent hover:border-primary/30 transition-all">Friday</button>
+                      <button type="button" data-visit-date="Saturday" aria-pressed="false" class="slot-btn p-2.5 rounded-lg bg-surface-container text-center text-primary font-bold text-label-md border border-transparent hover:border-primary/30 transition-all">Saturday</button>
+                      <button type="button" data-visit-date="Monday" aria-pressed="false" class="slot-btn p-2.5 rounded-lg bg-surface-container text-center text-primary font-bold text-label-md border border-transparent hover:border-primary/30 transition-all">Monday</button>
+                    </div>
+                  </div>
+
+                  <div>
+                    <span class="block font-label-md text-on-surface-variant mb-2">Select Time Window</span>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                      <button type="button" data-visit-batch="Morning Batch (09:30 AM - 11:00 AM)" aria-pressed="true"
+                              class="slot-btn p-3 rounded-lg bg-surface-container text-left flex items-center justify-between border border-transparent hover:border-primary/30 transition-all">
+                        <div>
+                          <span class="block font-bold text-[14px]">Morning Batch</span>
+                          <span class="slot-sub text-[12px] text-on-surface-variant">09:30 AM - 11:00 AM</span>
+                        </div>
+                        <span class="slot-icon material-symbols-outlined text-primary text-[18px]">wb_sunny</span>
+                      </button>
+                      <button type="button" data-visit-batch="Afternoon Batch (02:00 PM - 03:30 PM)" aria-pressed="false"
+                              class="slot-btn p-3 rounded-lg bg-surface-container text-left flex items-center justify-between border border-transparent hover:border-primary/30 transition-all">
+                        <div>
+                          <span class="block font-bold text-[14px]">Afternoon Batch</span>
+                          <span class="slot-sub text-[12px] text-on-surface-variant">02:00 PM - 03:30 PM</span>
+                        </div>
+                        <span class="slot-icon material-symbols-outlined text-secondary text-[18px]">wb_twilight</span>
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div class="flex flex-col">
+                      <label for="visit-parent" class="font-label-md text-on-surface-variant mb-1">Parent Name *</label>
+                      <input id="visit-parent" name="visit_parent" type="text" required autocomplete="name"
+                             data-error="visit-parent-error" placeholder="Your name"
+                             class="form-control w-full px-3.5 py-2 rounded-lg bg-surface-container-low text-on-surface focus:bg-surface-container-lowest focus:outline-none" />
+                      <div id="visit-parent-error" class="error-msg"><span role="img" aria-label="Error">❌</span> Enter your name.</div>
+                    </div>
+                    <div class="flex flex-col">
+                      <label for="visit-phone" class="font-label-md text-on-surface-variant mb-1">Mobile Number *</label>
+                      <input id="visit-phone" name="visit_phone" type="tel" inputmode="tel" required autocomplete="tel"
+                             pattern="[+\d\s\-()]{10,16}" data-error="visit-phone-error" placeholder="+91 98765 00000"
+                             class="form-control w-full px-3.5 py-2 rounded-lg bg-surface-container-low text-on-surface focus:bg-surface-container-lowest focus:outline-none" />
+                      <div id="visit-phone-error" class="error-msg"><span role="img" aria-label="Error">❌</span> Enter a valid mobile number.</div>
+                    </div>
+                  </div>
+
+                  <button id="visit-submit-btn" type="submit"
+                          class="w-full py-3.5 rounded-lg bg-secondary text-on-secondary font-label-lg font-bold shadow hover:bg-secondary-container transition-all inline-flex items-center justify-center gap-2">
+                    <span class="material-symbols-outlined text-[18px]">event_available</span>
+                    <span>Confirm Campus Visit Pass</span>
+                  </button>
+                  <div id="visit-status" role="status" aria-live="polite" hidden></div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 14: HALL OF EXCELLENCE -->
+      <section class="py-16 lg:py-24 bg-surface">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-16">
+          <div class="text-center max-w-2xl mx-auto mb-10">
+            <span class="font-label-telemetry uppercase tracking-widest text-secondary font-bold">Proud Milestones</span>
+            <h2 class="font-headline-xl text-headline-xl text-primary font-bold tracking-tight mt-1">Hall of Excellence</h2>
+            <p class="font-body-md text-on-surface-variant mt-2">Celebrating joyful creativity, teamwork, and confidence across Dahod and beyond.</p>
+          </div>
+
+          <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+            <div class="p-5 bg-surface-container-lowest rounded-xl border border-outline-variant/20 shadow-sm text-center flex flex-col items-center">
+              <div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary mb-2.5">
+                <span class="material-symbols-outlined text-[24px]">military_tech</span>
+              </div>
+              <span class="font-headline-sm font-bold text-primary">1st Place</span>
+              <p class="font-label-telemetry text-on-surface-variant uppercase mt-1">District Activity Fair</p>
+            </div>
+
+            <div class="p-5 bg-surface-container-lowest rounded-xl border border-outline-variant/20 shadow-sm text-center flex flex-col items-center">
+              <div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-secondary mb-2.5">
+                <span class="material-symbols-outlined text-[24px]">emoji_events</span>
+              </div>
+              <span class="font-headline-sm font-bold text-secondary">38 Medals</span>
+              <p class="font-label-telemetry text-on-surface-variant uppercase mt-1">Kids Sports Carnival</p>
+            </div>
+
+            <div class="p-5 bg-surface-container-lowest rounded-xl border border-outline-variant/20 shadow-sm text-center flex flex-col items-center">
+              <div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary mb-2.5">
+                <span class="material-symbols-outlined text-[24px]">workspace_premium</span>
+              </div>
+              <span class="font-headline-sm font-bold text-primary">100%</span>
+              <p class="font-label-telemetry text-on-surface-variant uppercase mt-1">Child-Safe Rating</p>
+            </div>
+
+            <div class="p-5 bg-surface-container-lowest rounded-xl border border-outline-variant/20 shadow-sm text-center flex flex-col items-center">
+              <div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-secondary mb-2.5">
+                <span class="material-symbols-outlined text-[24px]">palette</span>
+              </div>
+              <span class="font-headline-sm font-bold text-secondary">Gold Honor</span>
+              <p class="font-label-telemetry text-on-surface-variant uppercase mt-1">Creative Art Showcase</p>
+            </div>
+
+            <div class="p-5 bg-surface-container-lowest rounded-xl border border-outline-variant/20 shadow-sm text-center flex flex-col items-center">
+              <div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary mb-2.5">
+                <span class="material-symbols-outlined text-[24px]">record_voice_over</span>
+              </div>
+              <span class="font-headline-sm font-bold text-primary">24 Stars</span>
+              <p class="font-label-telemetry text-on-surface-variant uppercase mt-1">Storytelling Laurels</p>
+            </div>
+
+            <div class="p-5 bg-surface-container-lowest rounded-xl border border-outline-variant/20 shadow-sm text-center flex flex-col items-center">
+              <div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-secondary mb-2.5">
+                <span class="material-symbols-outlined text-[24px]">theater_comedy</span>
+              </div>
+              <span class="font-headline-sm font-bold text-secondary">Best Group</span>
+              <p class="font-label-telemetry text-on-surface-variant uppercase mt-1">Cultural Stage Award</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 15: PARENT TESTIMONIALS -->
+      <section class="py-16 lg:py-24 bg-surface-container-low">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-16">
+          <div class="text-center max-w-2xl mx-auto mb-10">
+            <span class="font-label-telemetry uppercase tracking-widest text-secondary font-bold">Trusted Community</span>
+            <h2 class="font-headline-xl text-headline-xl text-primary font-bold tracking-tight mt-1">Voices of Our Parents</h2>
+            <p class="font-body-md text-on-surface-variant mt-2">Hear directly from families across Dahod whose children love coming to school every morning.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <article class="bg-surface-container-lowest p-6 sm:p-7 rounded-2xl border border-outline-variant/20 shadow-sm flex flex-col justify-between">
+              <div>
+                <div class="flex items-center gap-1 text-secondary mb-3" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined text-[18px]">star</span>
+                  <span class="material-symbols-outlined text-[18px]">star</span>
+                  <span class="material-symbols-outlined text-[18px]">star</span>
+                  <span class="material-symbols-outlined text-[18px]">star</span>
+                  <span class="material-symbols-outlined text-[18px]">star</span>
+                </div>
+                <p class="font-body-md text-on-surface italic leading-relaxed">
+                  "Enrolling our daughter at American School Dahod was the best choice we made. Her confidence in speaking English, curiosity for hands-on discovery, and daily excitement to go to school are wonderful."
+                </p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-surface-container flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-bold shrink-0">RP</div>
+                <div>
+                  <h3 class="font-headline-sm text-primary font-bold text-[15px]">Dr. Rajesh Patel</h3>
+                  <p class="font-body-sm text-on-surface-variant text-[12px]">Parent • Physician, Dahod</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="bg-surface-container-lowest p-6 sm:p-7 rounded-2xl border border-outline-variant/20 shadow-sm flex flex-col justify-between">
+              <div>
+                <div class="flex items-center gap-1 text-secondary mb-3" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined text-[18px]">star</span>
+                  <span class="material-symbols-outlined text-[18px]">star</span>
+                  <span class="material-symbols-outlined text-[18px]">star</span>
+                  <span class="material-symbols-outlined text-[18px]">star</span>
+                  <span class="material-symbols-outlined text-[18px]">star</span>
+                </div>
+                <p class="font-body-md text-on-surface italic leading-relaxed">
+                  "The balance of Play, Learn, and Fun is genuine. Teachers never pressure kids with rote learning. Instead, our son learns joyfully through games, art, and energetic outdoor play."
+                </p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-surface-container flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-bold shrink-0">MS</div>
+                <div>
+                  <h3 class="font-headline-sm text-primary font-bold text-[15px]">Meera Shah</h3>
+                  <p class="font-body-sm text-on-surface-variant text-[12px]">Parent • Business Owner, Dahod</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="bg-surface-container-lowest p-6 sm:p-7 rounded-2xl border border-outline-variant/20 shadow-sm flex flex-col justify-between">
+              <div>
+                <div class="flex items-center gap-1 text-secondary mb-3" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined text-[18px]">star</span>
+                  <span class="material-symbols-outlined text-[18px]">star</span>
+                  <span class="material-symbols-outlined text-[18px]">star</span>
+                  <span class="material-symbols-outlined text-[18px]">star</span>
+                  <span class="material-symbols-outlined text-[18px]">star</span>
+                </div>
+                <p class="font-body-md text-on-surface italic leading-relaxed">
+                  "Safety, GPS bus tracking, clean classrooms, and warm, approachable teachers give working parents complete peace of mind. Truly a joyful second home for children in Dahod."
+                </p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-surface-container flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold shrink-0">SB</div>
+                <div>
+                  <h3 class="font-headline-sm text-primary font-bold text-[15px]">Sanjay Bhavsar</h3>
+                  <p class="font-body-sm text-on-surface-variant text-[12px]">Parent • Civil Engineer, Dahod</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 16: MENTORSHIP & EDUCATORS -->
+      <section class="py-16 lg:py-24 bg-surface">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-16">
+          <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+            <div>
+              <span class="font-label-telemetry uppercase tracking-widest text-primary font-bold">Caring Educators</span>
+              <h2 class="font-headline-xl text-headline-xl text-primary font-bold tracking-tight mt-1">Guiding Minds, Inspiring Smiles</h2>
+            </div>
+            <p class="font-body-md text-on-surface-variant max-w-md">
+              Warm, experienced educators committed to nurturing curiosity, joyful learning, and gentle character growth.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <article class="bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant/20 shadow-sm flex flex-col">
+              <div class="h-60 overflow-hidden">
+                <img src="assets/images/img_23.jpg" alt="Dr. Sunita Sharma, Principal and Academic Director" loading="lazy" class="w-full h-full object-cover object-top" />
+              </div>
+              <div class="p-5 flex-grow flex flex-col justify-between">
+                <div>
+                  <h3 class="font-headline-sm text-primary font-bold text-[18px]">Dr. Sunita Sharma</h3>
+                  <p class="font-label-md text-secondary font-bold">Principal &amp; Academic Director</p>
+                  <p class="font-body-sm text-on-surface-variant mt-2 text-[13px]">Over 22 years of experience leading joyful, child-centered learning campuses.</p>
+                </div>
+                <span class="text-[11px] font-label-telemetry uppercase text-on-surface-variant mt-4">Child Pedagogy Specialist</span>
+              </div>
+            </article>
+
+            <article class="bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant/20 shadow-sm flex flex-col">
+              <div class="h-60 overflow-hidden">
+                <img src="assets/images/img_24.jpg" alt="Vikram Joshi, Creative Tech and Activity Mentor" loading="lazy" class="w-full h-full object-cover object-top" />
+              </div>
+              <div class="p-5 flex-grow flex flex-col justify-between">
+                <div>
+                  <h3 class="font-headline-sm text-primary font-bold text-[18px]">Vikram Joshi</h3>
+                  <p class="font-label-md text-secondary font-bold">Head of Creative Discovery</p>
+                  <p class="font-body-sm text-on-surface-variant mt-2 text-[13px]">Guiding young explorers in building games, simple robotics kits, and logical puzzles.</p>
+                </div>
+                <span class="text-[11px] font-label-telemetry uppercase text-on-surface-variant mt-4">Hands-On Learning Mentor</span>
+              </div>
+            </article>
+
+            <article class="bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant/20 shadow-sm flex flex-col">
+              <div class="h-60 overflow-hidden">
+                <img src="assets/images/img_25.jpg" alt="Pooja Desai, Joyful Learning and Play Mentor" loading="lazy" class="w-full h-full object-cover object-top" />
+              </div>
+              <div class="p-5 flex-grow flex flex-col justify-between">
+                <div>
+                  <h3 class="font-headline-sm text-primary font-bold text-[18px]">Pooja Desai</h3>
+                  <p class="font-label-md text-secondary font-bold">Joyful Learning &amp; Play Lead</p>
+                  <p class="font-body-sm text-on-surface-variant mt-2 text-[13px]">Specialist in sensory play, storytelling, and creative confidence for young learners.</p>
+                </div>
+                <span class="text-[11px] font-label-telemetry uppercase text-on-surface-variant mt-4">Sensory Play Pioneer</span>
+              </div>
+            </article>
+
+            <article class="bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant/20 shadow-sm flex flex-col">
+              <div class="h-60 overflow-hidden">
+                <img src="assets/images/img_26.jpg" alt="Coach Amit Solanki, Sports and Wellness Director" loading="lazy" class="w-full h-full object-cover object-top" />
+              </div>
+              <div class="p-5 flex-grow flex flex-col justify-between">
+                <div>
+                  <h3 class="font-headline-sm text-primary font-bold text-[18px]">Coach Amit Solanki</h3>
+                  <p class="font-label-md text-secondary font-bold">Director of Sports &amp; Play</p>
+                  <p class="font-body-sm text-on-surface-variant mt-2 text-[13px]">NIS-certified coach cultivating joyful energy, coordination, and happy team spirit.</p>
+                </div>
+                <span class="text-[11px] font-label-telemetry uppercase text-on-surface-variant mt-4">Youth Sports Coach</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 17: FINAL CALL TO ACTION BANNER -->
+      <section class="py-16 lg:py-24 bg-surface-container-low">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-16">
+          <div class="bg-gradient-to-r from-primary via-primary-container to-primary text-on-primary rounded-3xl p-8 sm:p-12 lg:p-16 relative overflow-hidden shadow-2xl text-center flex flex-col items-center">
+            <img src="assets/images/img_27.png" alt="American School Dahod Emblem" loading="lazy" class="w-20 h-20 object-contain mb-4 filter drop-shadow-md" width="80" height="80" />
+            <span class="px-3.5 py-1 rounded-full bg-secondary text-on-secondary font-label-telemetry uppercase tracking-wider font-bold mb-3">
+              Admissions Open • Welcome Families
+            </span>
+            <h2 class="font-display-hero text-display-hero-mobile sm:text-display-hero max-w-3xl font-extrabold tracking-tight text-on-primary leading-tight">
+              READY TO BEGIN THE JOURNEY?
+            </h2>
+            <p class="font-body-lg text-body-lg text-primary-fixed-dim max-w-2xl mt-3 leading-relaxed">
+              Give your child a joyful, safe, and inspiring campus experience at American School Dahod.
+            </p>
+
+            <div class="flex flex-wrap items-center justify-center gap-4 mt-8">
+              <a href="#admissions-roadmap" class="px-7 py-3.5 rounded-xl bg-secondary text-on-secondary font-label-lg font-bold shadow-lg hover:bg-secondary-container hover:shadow-xl transition-all active:scale-95">
+                Submit Admission Enquiry
+              </a>
+              <a href="#book-visit" class="px-7 py-3.5 rounded-xl bg-surface-container-lowest text-primary font-label-lg font-bold shadow-md hover:bg-surface-container-high transition-all">
+                Schedule a Campus Tour
+              </a>
+            </div>
+
+            <div class="mt-8 flex flex-wrap items-center justify-center gap-4 sm:gap-6 font-body-sm text-primary-fixed-dim">
+              <a href="tel:+917303030080" class="flex items-center gap-1.5 hover:text-white transition-colors">
+                <span class="material-symbols-outlined text-secondary text-[18px]">call</span>
+                <span>Admissions Desk: <strong class="text-on-primary">+91 73030 30080</strong></span>
+              </a>
+              <span class="hidden sm:inline">•</span>
+              <a href="mailto:americanschool.dhd@gmail.com" class="flex items-center gap-1.5 hover:text-white transition-colors">
+                <span class="material-symbols-outlined text-tertiary-fixed text-[18px]">mail</span>
+                <span class="text-on-primary font-semibold">americanschool.dhd@gmail.com</span>
+              </a>
+              <span class="hidden sm:inline">•</span>
+              <span class="flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-tertiary-fixed text-[18px]">location_on</span>
+                <span>Dahod, Gujarat 389151</span>
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="w-full bg-surface border-t border-outline-variant/40">
+    <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-16 pt-16 pb-24 sm:pb-20">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-10">
+        <div class="lg:col-span-4 flex flex-col space-y-4">
+          <div class="flex items-center gap-3">
+            <img src="assets/images/img_02.png" alt="American School Dahod Logo" loading="lazy" class="h-12 w-12 object-contain" width="48" height="48" />
+            <div class="flex flex-col">
+              <span class="font-headline-md font-bold text-primary leading-tight">American School</span>
+              <span class="font-label-md uppercase tracking-wider text-on-surface-variant">Dahod Campus • Gujarat</span>
+            </div>
+          </div>
+          <p class="font-body-sm text-on-surface-variant leading-relaxed">
+            Empowering young learners through joyful play, curious discovery, creative arts, and caring mentorship in a safe modern campus.
+          </p>
+          <div class="flex flex-wrap gap-2 pt-1">
+            <span class="inline-flex items-center px-2.5 py-1 rounded-full text-[11px] font-bold bg-surface-container-high text-primary border border-outline-variant/30">Joyful Learning Campus</span>
+            <span class="inline-flex items-center px-2.5 py-1 rounded-full text-[11px] font-bold bg-secondary-fixed text-on-secondary-fixed-variant">Play • Learn • Fun</span>
+          </div>
+          <div class="pt-2">
+            <h3 class="font-label-telemetry uppercase text-on-surface-variant mb-2.5">Connect With Us</h3>
+            <div class="flex items-center gap-2.5 text-on-surface-variant">
+              <a href="https://wa.me/917303030080" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp American School Dahod"
+                 class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center hover:bg-[#168C48] hover:text-white transition-colors">
+                <span class="material-symbols-outlined text-[18px]">chat</span>
+              </a>
+              <a href="tel:+917303030080" aria-label="Call American School Dahod"
+                 class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center hover:bg-primary hover:text-on-primary transition-colors">
+                <span class="material-symbols-outlined text-[18px]">call</span>
+              </a>
+              <a href="mailto:americanschool.dhd@gmail.com" aria-label="Email American School Dahod"
+                 class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center hover:bg-secondary hover:text-white transition-colors">
+                <span class="material-symbols-outlined text-[18px]">mail</span>
+              </a>
+              <a href="#gallery" aria-label="Campus Photo Gallery"
+                 class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center hover:bg-primary hover:text-on-primary transition-colors">
+                <span class="material-symbols-outlined text-[18px]">photo_camera</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-2 flex flex-col space-y-3">
+          <h3 class="font-headline-sm text-primary font-bold">Campus Life</h3>
+          <ul class="space-y-2.5 font-body-sm text-on-surface-variant">
+            <li><a class="hover:text-primary transition-colors" href="#play-learn-fun">Play • Learn • Fun</a></li>
+            <li><a class="hover:text-primary transition-colors" href="#about">Learning Approach</a></li>
+            <li><a class="hover:text-primary transition-colors" href="#campus-tour">Campus Spaces</a></li>
+            <li><a class="hover:text-primary transition-colors" href="#student-life">Student Activities</a></li>
+            <li><a class="hover:text-primary transition-colors" href="#gallery">Photo Gallery</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-3 flex flex-col space-y-3">
+          <h3 class="font-headline-sm text-primary font-bold">Admissions &amp; Visits</h3>
+          <ul class="space-y-2.5 font-body-sm text-on-surface-variant">
+            <li><a class="hover:text-primary transition-colors" href="#admissions-roadmap">Admission Enquiry Form</a></li>
+            <li><a class="hover:text-primary transition-colors" href="#book-visit">Schedule a Campus Visit</a></li>
+            <li><a class="hover:text-primary transition-colors" href="#events">Upcoming Events</a></li>
+            <li><a class="hover:text-primary transition-colors" href="#notice-board">Digital Notice Board</a></li>
+            <li><button type="button" data-modal-key="notice-transport" class="hover:text-primary transition-colors text-left">Transport Network Dahod</button></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-3 flex flex-col space-y-3">
+          <h3 class="font-headline-sm text-primary font-bold">Contact Office</h3>
+          <ul class="space-y-2.5 font-body-sm text-on-surface-variant">
+            <li class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-primary text-[18px] shrink-0">call</span>
+              <a href="tel:+917303030080" class="hover:text-primary font-semibold whitespace-nowrap">+91 73030 30080</a>
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-secondary text-[18px] shrink-0">mail</span>
+              <a href="mailto:americanschool.dhd@gmail.com" class="hover:text-primary text-[13px] whitespace-nowrap">americanschool.dhd@gmail.com</a>
+            </li>
+            <li class="flex items-start gap-2 pt-1">
+              <span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">pin_drop</span>
+              <span>American School Campus, Dahod, Gujarat 389151, India</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-12 pt-6 border-t border-outline-variant/30 flex flex-col sm:flex-row items-center justify-between gap-4 font-body-sm text-on-surface-variant">
+        <p>© 2026 American School Dahod. All rights reserved.</p>
+        <div class="flex flex-wrap items-center gap-4 font-label-md">
+          <button type="button" data-modal-key="privacy-policy" class="hover:text-primary transition-colors">Privacy Policy</button>
+          <span>•</span>
+          <button type="button" data-modal-key="terms-enrollment" class="hover:text-primary transition-colors">Enrollment Guide</button>
+          <span>•</span>
+          <span class="text-secondary font-semibold">Play • Learn • Fun</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP QUICK ACTION -->
+  <a href="https://wa.me/917303030080?text=Hello%20American%20School%20Dahod%2C%20I%20would%20like%20to%20enquire%20about%20admissions." target="_blank" rel="noopener noreferrer"
+     aria-label="Chat on WhatsApp with American School Dahod"
+     class="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 px-4 py-3 rounded-full bg-[#168C48] text-white font-label-lg font-bold shadow-lg hover:brightness-110 hover:scale-105 transition-all">
+    <span class="material-symbols-outlined text-[20px]">chat</span>
+    <span class="hidden sm:inline">WhatsApp Enquiry</span>
+  </a>
+
+  <!-- DIALOG 1: GALLERY LIGHTBOX -->
+  <dialog id="gallery-dialog" closedby="any" aria-labelledby="lightbox-title" class="modal-dialog">
+    <div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-2xl border border-outline-variant/30 w-full">
+      <div class="flex items-center justify-between px-5 py-3.5 border-b border-outline-variant/20 bg-surface-container-low">
+        <div class="flex items-center gap-2.5">
+          <span id="lightbox-badge" class="px-2.5 py-0.5 rounded-full bg-secondary text-on-secondary text-[11px] font-bold uppercase">Gallery</span>
+          <span id="lightbox-counter" class="text-[12px] font-bold text-on-surface-variant">1 / 9</span>
+        </div>
+        <form method="dialog">
+          <button type="submit" autofocus aria-label="Close photo preview"
+                  class="w-9 h-9 rounded-lg bg-surface-container-lowest text-primary hover:bg-surface-container-high flex items-center justify-center transition-colors">
+            <span class="material-symbols-outlined text-[20px]">close</span>
+          </button>
+        </form>
+      </div>
+
+      <div class="relative bg-primary flex items-center justify-center max-h-[65dvh] overflow-hidden">
+        <img id="lightbox-img" src="" alt="Expanded campus photo" class="max-h-[65dvh] w-auto max-w-full object-contain" />
+        <button id="lightbox-prev" type="button" aria-label="Previous photo"
+                class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-surface-container-lowest/90 text-primary hover:bg-white flex items-center justify-center shadow-md">
+          <span class="material-symbols-outlined text-[22px]">chevron_left</span>
+        </button>
+        <button id="lightbox-next" type="button" aria-label="Next photo"
+                class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-surface-container-lowest/90 text-primary hover:bg-white flex items-center justify-center shadow-md">
+          <span class="material-symbols-outlined text-[22px]">chevron_right</span>
+        </button>
+      </div>
+
+      <div class="p-5 sm:p-6 bg-surface-container-lowest">
+        <h1 id="lightbox-title" class="font-headline-sm text-primary font-bold text-[19px]">Campus Highlight</h1>
+        <p id="lightbox-caption" class="font-body-sm text-on-surface-variant mt-1"></p>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- DIALOG 2: EVENT REGISTRATION MODAL -->
+  <dialog id="event-dialog" closedby="any" aria-labelledby="event-dialog-title" class="modal-dialog modal-dialog-sm">
+    <div class="bg-surface-container-lowest rounded-2xl p-6 sm:p-7 shadow-2xl border border-outline-variant/30 w-full">
+      <div class="flex items-start justify-between gap-4 mb-4">
+        <div>
+          <span class="px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant text-[11px] font-bold uppercase">Event RSVP</span>
+          <h1 id="event-dialog-title" class="font-headline-md text-primary font-bold text-[20px] mt-1.5">Campus Event</h1>
+          <p id="event-dialog-meta" class="font-body-sm text-on-surface-variant mt-0.5"></p>
+        </div>
+        <form method="dialog">
+          <button type="submit" aria-label="Close registration modal"
+                  class="w-9 h-9 rounded-lg bg-surface-container-low text-primary hover:bg-surface-container-high flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]">close</span>
+          </button>
+        </form>
+      </div>
+
+      <form id="event-form" class="space-y-4" novalidate>
+        <input id="event-name-input" type="hidden" name="event_name" value="" />
+        <div class="flex flex-col">
+          <label for="event-parent" class="font-label-md text-primary font-bold mb-1">Parent / Family Name *</label>
+          <input id="event-parent" name="event_parent" type="text" required autofocus autocomplete="name"
+                 data-error="event-parent-error" placeholder="e.g., Meera Shah"
+                 class="form-control w-full px-4 py-2.5 rounded-lg bg-surface-container-low text-on-surface focus:bg-surface-container-lowest focus:outline-none" />
+          <div id="event-parent-error" class="error-msg"><span role="img" aria-label="Error">❌</span> Enter your name.</div>
+        </div>
+
+        <div class="flex flex-col">
+          <label for="event-phone" class="font-label-md text-primary font-bold mb-1">Mobile / WhatsApp Number *</label>
+          <input id="event-phone" name="event_phone" type="tel" inputmode="tel" required autocomplete="tel"
+                 pattern="[+\d\s\-()]{10,16}" data-error="event-phone-error" placeholder="+91 98765 00000"
+                 class="form-control w-full px-4 py-2.5 rounded-lg bg-surface-container-low text-on-surface focus:bg-surface-container-lowest focus:outline-none" />
+          <div id="event-phone-error" class="error-msg"><span role="img" aria-label="Error">❌</span> Enter a valid 10-digit mobile number.</div>
+        </div>
+
+        <button id="event-submit-btn" type="submit"
+                class="w-full py-3 rounded-lg bg-secondary text-on-secondary font-label-lg font-bold shadow hover:bg-secondary-container transition-all inline-flex items-center justify-center gap-2">
+          <span class="material-symbols-outlined text-[18px]">check_circle</span>
+          <span>Confirm Seat (Email &amp; WhatsApp)</span>
+        </button>
+
+        <div id="event-status" role="status" aria-live="polite" hidden></div>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- DIALOG 3: NOTICE / PORTAL / POLICY INFO MODAL -->
+  <dialog id="info-dialog" closedby="any" aria-labelledby="info-dialog-title" class="modal-dialog modal-dialog-sm">
+    <div class="bg-surface-container-lowest rounded-2xl p-6 sm:p-7 shadow-2xl border border-outline-variant/30 w-full">
+      <div class="flex items-start justify-between gap-4 mb-3">
+        <div>
+          <span id="info-dialog-badge" class="px-2.5 py-0.5 rounded-full bg-primary-fixed text-primary text-[11px] font-bold uppercase">Campus Update</span>
+          <h1 id="info-dialog-title" class="font-headline-md text-primary font-bold text-[20px] mt-1.5">Notice Details</h1>
+        </div>
+        <form method="dialog">
+          <button type="submit" autofocus aria-label="Close modal"
+                  class="w-9 h-9 rounded-lg bg-surface-container-low text-primary hover:bg-surface-container-high flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]">close</span>
+          </button>
+        </form>
+      </div>
+      <p id="info-dialog-body" class="font-body-md text-on-surface-variant leading-relaxed"></p>
+      <div class="mt-6 flex flex-wrap items-center justify-end gap-3">
+        <form method="dialog">
+          <button type="submit" class="px-4 py-2 rounded-lg bg-surface-container-low text-primary font-label-md font-bold hover:bg-surface-container-high">Close</button>
+        </form>
+        <a id="info-dialog-cta" href="#admissions-roadmap" class="px-5 py-2.5 rounded-lg bg-secondary text-on-secondary font-label-md font-bold hover:bg-secondary-container">
+          Enquire Now
+        </a>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Client Interactivity -->
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
