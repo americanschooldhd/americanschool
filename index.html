@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>American School Dahod — Play • Learn • Fun</title>
+  <meta name="description" content="American School Dahod — A joyful learning campus built around Play, Learn, and Fun in Dahod, Gujarat." />
+  <link id="site-favicon" rel="icon" type="image/png" href="assets/images/school-logo.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link id="dynamic-google-font" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: 'var(--brand-primary)',
+            'primary-container': 'var(--brand-primary-container)',
+            secondary: 'var(--brand-secondary)',
+            'secondary-container': 'var(--brand-secondary-hover)',
+            surface: 'var(--brand-bg)',
+            'surface-container-lowest': 'var(--brand-surface)',
+            'surface-container-low': 'var(--brand-surface-low)',
+            'surface-container': '#e9edff',
+            'surface-container-high': '#e1e8ff',
+            'on-surface': 'var(--brand-text)',
+            'on-surface-variant': 'var(--brand-muted)',
+            'on-primary': '#ffffff',
+            'on-secondary': '#ffffff',
+            'primary-fixed': '#d4e3ff',
+            'primary-fixed-dim': '#acc8f5',
+            'secondary-fixed': '#ffdad9',
+            'on-secondary-fixed-variant': '#920021',
+            'tertiary-container': '#003d3b',
+            'tertiary-fixed': '#85f5f0',
+            'tertiary-fixed-dim': '#67d8d4',
+            'on-tertiary-fixed-variant': '#00504e',
+            'outline-variant': '#c4c6cf',
+          },
+          fontFamily: {
+            sans: ['var(--brand-font)', 'Plus Jakarta Sans', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body class="bg-surface font-sans text-on-surface antialiased min-h-screen flex flex-col">
+  <a href="#main-content" class="visually-hidden focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:px-4 focus:py-2 focus:rounded-lg focus:bg-primary focus:text-white focus:font-bold">
+    Skip to main content
+  </a>
+
+  <!-- FIXED HEADER -->
+  <header id="site-header" class="fixed top-0 inset-x-0 z-50 flex flex-col">
+    <!-- Top Utility Bar -->
+    <div id="top-utility-bar" class="w-full bg-primary text-on-primary border-b border-white/10">
+      <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-12 h-9 flex items-center justify-between text-[11px] font-bold tracking-wider">
+        <div class="flex items-center gap-3 min-w-0">
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-tertiary-container/80 text-tertiary-fixed shrink-0">
+            <span class="relative flex h-2 w-2">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-tertiary-fixed opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2 w-2 bg-tertiary-fixed"></span>
+            </span>
+            <span class="uppercase">Open</span>
+          </span>
+          <span id="site-announcement-text" class="truncate text-on-primary font-medium tracking-normal">Admissions Open — Welcoming Young Learners</span>
+        </div>
+
+        <div class="flex items-center gap-3 lg:gap-5 text-primary-fixed-dim shrink-0">
+          <div class="hidden md:flex items-center gap-3 tracking-normal font-normal">
+            <span class="flex items-center gap-1">
+              <span class="material-symbols-outlined text-[14px]">location_on</span>
+              <span id="header-address">Dahod, Gujarat</span>
+            </span>
+            <span>|</span>
+            <a id="header-phone-link" href="tel:+917303030080" class="flex items-center gap-1 hover:text-white transition-colors">
+              <span class="material-symbols-outlined text-[14px]">call</span>
+              <span id="header-phone-text">+91 73030 30080</span>
+            </a>
+            <span>|</span>
+            <a id="header-email-link" href="mailto:americanschool.dhd@gmail.com" class="flex items-center gap-1 hover:text-white transition-colors">
+              <span class="material-symbols-outlined text-[14px]">mail</span>
+              <span id="header-email-text">americanschool.dhd@gmail.com</span>
+            </a>
+          </div>
+          <a href="admin.html" class="inline-flex items-center gap-1 text-tertiary-fixed font-semibold hover:text-white transition-colors">
+            <span class="material-symbols-outlined text-[14px]">tune</span>
+            <span>Admin</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Navigation Bar -->
+    <div id="main-nav-bar" class="w-full bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_4px_20px_-2px_rgba(25,55,92,0.06)] border-b border-outline-variant/30">
+      <div class="max-w-[1320px] mx-auto px-3 sm:px-6 lg:px-12 h-18 sm:h-20 flex items-center justify-between gap-2 sm:gap-4">
+        <a href="#home" class="flex items-center gap-2 sm:gap-3 group min-w-0">
+          <img id="header-logo" src="assets/images/school-logo.png" alt="American School Dahod Logo" class="h-10 w-10 sm:h-12 sm:w-12 object-contain rounded-full shrink-0" width="48" height="48" />
+          <div class="flex flex-col min-w-0">
+            <div class="flex items-center gap-1.5 sm:gap-2">
+              <span id="brand-name" class="text-[15px] sm:text-[18px] lg:text-[20px] font-bold tracking-tight text-primary leading-none truncate">American School</span>
+              <span id="brand-city" class="hidden sm:inline-block px-1.5 py-0.5 rounded text-[10px] font-bold uppercase bg-surface-container-high text-primary tracking-widest border border-outline-variant/40 shrink-0">Dahod</span>
+            </div>
+            <span id="brand-motto" class="text-[10px] sm:text-[11px] tracking-wider sm:tracking-widest uppercase text-secondary font-bold mt-1 whitespace-nowrap">Play • Learn • Fun</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary Navigation" class="hidden xl:flex items-center gap-0.5 text-[14px] font-semibold shrink-0">
+          <a class="px-2.5 py-2 text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-all rounded-lg whitespace-nowrap" href="#play-learn-fun">Philosophy</a>
+          <a class="px-2.5 py-2 text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-all rounded-lg whitespace-nowrap" href="#about">Approach</a>
+          <a id="nav-link-spaces" class="px-2.5 py-2 text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-all rounded-lg whitespace-nowrap" href="#campus-tour">Campus</a>
+          <a id="nav-link-gallery" class="px-2.5 py-2 text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-all rounded-lg whitespace-nowrap" href="#gallery">Gallery</a>
+          <a id="nav-link-events" class="px-2.5 py-2 text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-all rounded-lg whitespace-nowrap" href="#events">Events</a>
+          <a id="nav-link-notices" class="px-2.5 py-2 text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-all rounded-lg whitespace-nowrap" href="#notice-board">Notices</a>
+          <a class="px-2.5 py-2 text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-all rounded-lg whitespace-nowrap" href="#book-visit">Visit</a>
+        </nav>
+
+        <!-- Header Actions -->
+        <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
+          <a id="header-wa-link" href="https://wa.me/917303030080?text=Hello%20American%20School%20Dahod%2C%20I%20would%20like%20to%20enquire%20about%20admissions." target="_blank" rel="noopener noreferrer"
+             class="theme-btn hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 text-[14px] font-semibold text-primary border border-outline-variant hover:bg-surface-container-low transition-all whitespace-nowrap">
+            <span class="material-symbols-outlined text-[18px] text-[#168C48]">chat</span>
+            <span>WhatsApp</span>
+          </a>
+          <a id="header-cta-btn" href="#admissions-roadmap"
+             class="theme-btn inline-flex items-center px-3 sm:px-5 py-2 sm:py-2.5 text-[13px] sm:text-[14px] font-bold text-on-secondary bg-secondary hover:bg-secondary-container transition-all shadow-md active:scale-95 whitespace-nowrap">
+            Enquire<span class="hidden sm:inline">&nbsp;Now</span>
+          </a>
+          <button id="drawer-open" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer"
+                  class="xl:hidden w-10 h-10 sm:w-11 sm:h-11 rounded-lg bg-surface-container-low text-primary flex items-center justify-center hover:bg-surface-container-high transition-colors shrink-0">
+            <span class="material-symbols-outlined text-[24px]">menu</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE NAVIGATION DRAWER (<dialog>) -->
+  <dialog class="Drawer" id="mobile-drawer" aria-label="Mobile Navigation Menu">
+    <div class="Drawer-scroller">
+      <nav class="Drawer-sheet p-6" aria-label="Mobile Navigation">
+        <div class="flex items-center justify-between pb-5 border-b border-outline-variant/30">
+          <div class="flex items-center gap-2.5">
+            <img id="drawer-logo" src="assets/images/school-logo.png" alt="American School Dahod Crest" class="w-10 h-10 object-contain" width="40" height="40" />
+            <div>
+              <p id="drawer-brand-name" class="font-bold text-primary leading-tight">American School</p>
+              <p id="drawer-brand-motto" class="text-[11px] font-bold uppercase tracking-wider text-secondary">Dahod • Play Learn Fun</p>
+            </div>
+          </div>
+          <button id="drawer-close" type="button" autofocus aria-label="Close menu"
+                  class="w-10 h-10 rounded-lg bg-surface-container-low text-primary flex items-center justify-center hover:bg-surface-container-high">
+            <span class="material-symbols-outlined text-[22px]">close</span>
+          </button>
+        </div>
+
+        <ul class="py-5 space-y-1.5 text-[15px] font-semibold">
+          <li><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-surface-container-low hover:text-primary" href="#home"><span class="material-symbols-outlined text-[20px] text-primary">home</span>Home</a></li>
+          <li><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-surface-container-low hover:text-primary" href="#play-learn-fun"><span class="material-symbols-outlined text-[20px] text-secondary">toys</span>Play • Learn • Fun</a></li>
+          <li><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-surface-container-low hover:text-primary" href="#about"><span class="material-symbols-outlined text-[20px] text-primary">auto_stories</span>Learning Approach</a></li>
+          <li><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-surface-container-low hover:text-primary" href="#gallery"><span class="material-symbols-outlined text-[20px] text-secondary">photo_library</span>Photo Gallery</a></li>
+          <li><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-surface-container-low hover:text-primary" href="#admissions-roadmap"><span class="material-symbols-outlined text-[20px] text-secondary">edit_document</span>Admission Enquiry</a></li>
+          <li><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-surface-container-low hover:text-primary" href="#book-visit"><span class="material-symbols-outlined text-[20px] text-primary">directions_walk</span>Book Campus Visit</a></li>
+          <li><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-surface-container-low hover:text-primary" href="admin.html"><span class="material-symbols-outlined text-[20px] text-primary">tune</span>Admin Panel</a></li>
+        </ul>
+
+        <div class="pt-4 border-t border-outline-variant/30 space-y-2.5">
+          <a href="#admissions-roadmap" data-close-drawer
+             class="theme-btn w-full py-3 bg-secondary text-on-secondary font-bold text-center flex items-center justify-center gap-2 shadow-sm">
+            <span>Submit Enquiry</span>
+            <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+          </a>
+          <a id="drawer-wa-link" href="https://wa.me/917303030080?text=Hello%20American%20School%20Dahod%2C%20I%20would%20like%20to%20enquire%20about%20admissions." target="_blank" rel="noopener noreferrer"
+             class="theme-btn w-full py-3 bg-[#168C48] text-white font-bold text-center flex items-center justify-center gap-2">
+            <span class="material-symbols-outlined text-[18px]">chat</span>
+            <span id="drawer-wa-text">WhatsApp: +91 73030 30080</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </dialog>
+
+  <!-- MAIN CONTENT -->
+  <main id="main-content" class="w-full flex-grow pt-[114px] bg-surface">
+    <div class="flex flex-col w-full">
+
+      <!-- SECTION 1: HERO -->
+      <section id="home" class="theme-section relative overflow-hidden bg-surface">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-16 relative z-10">
+          <!-- Live Clock Bar (no fake numbers) -->
+          <div class="flex flex-wrap items-center justify-between gap-4 p-3 sm:px-5 bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant/20 mb-10">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-tertiary-container/10 text-on-tertiary-fixed-variant text-[11px] font-bold uppercase tracking-wider">
+                <span class="relative flex h-2.5 w-2.5">
+                  <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-tertiary-fixed opacity-75"></span>
+                  <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-tertiary-fixed-dim"></span>
+                </span>
+                Campus Office Open
+              </span>
+              <span id="status-bar-city" class="text-on-surface-variant text-[11px] font-bold uppercase hidden md:inline">Dahod, Gujarat</span>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-5 text-[11px] font-bold text-on-surface-variant">
+              <div class="flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-primary text-[16px]">schedule</span>
+                <span class="text-on-surface" id="live-time-ticker">--:--:-- IST</span>
+              </div>
+              <a href="#admissions-roadmap" class="flex items-center gap-1.5 hover:underline text-secondary">
+                <span class="w-2 h-2 rounded-full bg-secondary"></span>
+                <span>Admissions Enquiry Open</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            <div class="lg:col-span-7 flex flex-col space-y-5">
+              <div class="inline-flex items-center gap-2.5 w-fit px-3.5 py-1.5 rounded-full bg-surface-container-high text-primary text-[11px] font-bold uppercase tracking-wider">
+                <img id="hero-pill-logo" src="assets/images/school-logo.png" alt="School Crest" class="w-5 h-5 rounded-full object-contain" width="20" height="20" />
+                <span id="hero-badge-text">Play • Learn • Fun • Dahod</span>
+              </div>
+
+              <h1 class="text-[34px] sm:text-[52px] font-extrabold text-primary tracking-tight leading-[1.08]">
+                <span id="hero-headline-start">WHERE</span>
+                <span id="hero-headline-highlight" class="text-secondary">LEARNING</span>
+                <span id="hero-headline-middle">MEETS INFINITE</span>
+                <span id="hero-headline-underline" class="underline decoration-[#85f5f0] decoration-4 underline-offset-8">POSSIBILITY</span>.
+              </h1>
+
+              <p id="hero-subtitle-text" class="text-[17px] sm:text-[18px] text-on-surface-variant max-w-2xl leading-relaxed">
+                At American School Dahod, children explore, create, play, and grow with curiosity, confidence, and joy every day.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-3.5 pt-2">
+                <a href="#admissions-roadmap"
+                   class="theme-btn inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-secondary text-on-secondary text-[14px] font-bold shadow-md hover:bg-secondary-container transition-all active:scale-95">
+                  <span id="hero-primary-btn-text">Admission Enquiry</span>
+                  <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+                </a>
+                <a href="#gallery"
+                   class="theme-btn inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-surface-container-lowest text-primary border border-outline-variant/40 text-[14px] font-bold shadow-sm hover:bg-surface-container-high transition-all">
+                  <span class="material-symbols-outlined text-primary text-[20px]">photo_library</span>
+                  <span id="hero-secondary-btn-text">View Photo Gallery</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Hero Card (Displays uploaded photo if set, otherwise clean Brand Crest Showcase — ZERO fake photos!) -->
+            <div class="lg:col-span-5">
+              <div id="hero-visual-photo-wrap" hidden class="relative w-full theme-card overflow-hidden bg-surface-container shadow-xl">
+                <img id="hero-visual-photo" src="" alt="American School Dahod Campus" fetchpriority="high" class="w-full h-[380px] sm:h-[440px] object-cover" />
+                <div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent"></div>
+                <div class="absolute bottom-4 left-4 right-4 bg-surface-container-lowest/95 backdrop-blur-md p-4 rounded-xl shadow-lg flex items-center justify-between gap-3">
+                  <div>
+                    <h2 id="hero-photo-card-title" class="text-primary font-bold text-[16px]">Joyful Learning Campus</h2>
+                    <p id="hero-photo-card-sub" class="text-on-surface-variant text-[13px]">Safe, caring &amp; activity-led spaces in Dahod</p>
+                  </div>
+                  <span class="material-symbols-outlined text-secondary text-[24px] shrink-0">verified</span>
+                </div>
+              </div>
+
+              <div id="hero-visual-brand-card" class="theme-card bg-surface-container-lowest border border-outline-variant/30 shadow-xl p-7 sm:p-9 flex flex-col items-center text-center space-y-5">
+                <img id="hero-brand-logo" src="assets/images/school-logo.png" alt="American School Dahod Official Logo" fetchpriority="high" class="w-36 h-36 sm:w-44 sm:h-44 object-contain" width="176" height="176" />
+                <div class="space-y-1.5">
+                  <h2 id="hero-brand-card-title" class="text-xl font-extrabold text-primary">Joyful Learning Campus</h2>
+                  <p id="hero-brand-card-sub" class="text-sm text-on-surface-variant">Welcoming, safe &amp; activity-led spaces in Dahod</p>
+                </div>
+                <div class="w-full grid grid-cols-3 gap-2.5 pt-2">
+                  <div class="p-3 rounded-xl bg-surface-container-low text-center">
+                    <span class="material-symbols-outlined text-secondary text-[22px]">sports_soccer</span>
+                    <p class="text-xs font-bold text-primary mt-1">Play</p>
+                  </div>
+                  <div class="p-3 rounded-xl bg-surface-container-low text-center">
+                    <span class="material-symbols-outlined text-primary text-[22px]">auto_stories</span>
+                    <p class="text-xs font-bold text-primary mt-1">Learn</p>
+                  </div>
+                  <div class="p-3 rounded-xl bg-surface-container-low text-center">
+                    <span class="material-symbols-outlined text-tertiary-container text-[22px]">celebration</span>
+                    <p class="text-xs font-bold text-primary mt-1">Fun</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: PLAY | LEARN | FUN TABS -->
+      <section class="theme-section bg-surface-container-low" id="play-learn-fun" data-section="triad">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-16">
+          <div class="text-center max-w-3xl mx-auto mb-10">
+            <span id="triad-eyebrow" class="inline-block px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant text-[11px] font-bold uppercase tracking-widest mb-2">Our Core Triad</span>
+            <h2 id="triad-heading-text" class="text-3xl sm:text-[38px] text-primary font-extrabold tracking-tight">Play • Learn • Fun</h2>
+            <p id="triad-sub-text" class="text-base text-on-surface-variant mt-2.5">Switch between our core pillars to explore how every school day inspires joyful growth.</p>
+          </div>
+
+          <div class="flex justify-center mb-8">
+            <div id="triad-tablist" class="inline-flex p-1.5 bg-surface-container rounded-xl gap-2 shadow-inner" role="tablist" aria-label="Core School Pillars">
+              <button type="button" role="tab" aria-selected="true" id="tab-play" data-triad="play" tabindex="0" class="triad-btn px-6 py-2.5 rounded-lg text-sm font-bold transition-all bg-secondary text-on-secondary shadow-sm">PLAY</button>
+              <button type="button" role="tab" aria-selected="false" id="tab-learn" data-triad="learn" tabindex="-1" class="triad-btn px-6 py-2.5 rounded-lg text-sm font-bold transition-all text-on-surface-variant hover:text-primary">LEARN</button>
+              <button type="button" role="tab" aria-selected="false" id="tab-fun" data-triad="fun" tabindex="-1" class="triad-btn px-6 py-2.5 rounded-lg text-sm font-bold transition-all text-on-surface-variant hover:text-primary">FUN</button>
+            </div>
+          </div>
+
+          <div class="theme-card bg-surface-container-lowest shadow-md border border-outline-variant/20 p-6 sm:p-10">
+            <div id="triad-panel-content" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: LEARNING APPROACH -->
+      <section class="theme-section bg-surface" id="about" data-section="approach">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-16">
+          <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+            <div>
+              <span id="approach-eyebrow" class="text-[11px] font-bold uppercase tracking-widest text-secondary">Our Approach</span>
+              <h2 id="approach-heading" class="text-3xl sm:text-[38px] text-primary font-bold tracking-tight mt-1">A Different Way to Learn</h2>
+            </div>
+            <p id="approach-sub" class="text-base text-on-surface-variant max-w-md">Thoughtfully designed for happy young minds in Dahod.</p>
+          </div>
+          <div id="approach-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: GROWTH PATHWAY -->
+      <section class="theme-section bg-surface-container-low" id="learning" data-section="pathway">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-16">
+          <div class="text-center max-w-2xl mx-auto mb-10">
+            <span id="pathway-eyebrow" class="text-[11px] font-bold uppercase tracking-widest text-primary">Daily Rhythm</span>
+            <h2 id="pathway-heading" class="text-3xl sm:text-[38px] text-primary font-bold tracking-tight mt-1">The Joyful Growth Pathway</h2>
+            <p id="pathway-sub" class="text-base text-on-surface-variant mt-2">Five simple steps woven into every child's experience at school.</p>
+          </div>
+          <div id="pathway-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: EXPLORE YOUR WORLD -->
+      <section class="theme-section bg-surface" id="domains" data-section="domains">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-16">
+          <div class="max-w-2xl mb-10">
+            <span id="domains-eyebrow" class="text-[11px] font-bold uppercase tracking-widest text-secondary">Holistic Experiences</span>
+            <h2 id="domains-heading" class="text-3xl sm:text-[38px] text-primary font-bold tracking-tight mt-1">Explore Your World</h2>
+            <p id="domains-sub" class="text-base text-on-surface-variant mt-2">Eight joyful areas crafted to nurture bright curiosity and creativity.</p>
+          </div>
+          <div id="domains-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 6: CAMPUS SPACES (AUTO-HIDDEN WHEN EMPTY) -->
+      <section class="theme-section bg-surface-container-low" id="campus-tour" data-section="campusSpaces" hidden>
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-16">
+          <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+            <div>
+              <span class="text-[11px] font-bold uppercase tracking-widest text-primary">Our Campus</span>
+              <h2 class="text-3xl sm:text-[38px] text-primary font-bold tracking-tight mt-1">Campus Spaces</h2>
+            </div>
+            <a class="inline-flex items-center gap-1.5 text-secondary text-sm font-bold hover:underline" href="#book-visit">
+              <span>Schedule a Campus Visit</span>
+              <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+            </a>
+          </div>
+          <div id="spaces-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 7: PHOTO GALLERY -->
+      <section class="theme-section bg-surface-container-low" id="gallery" data-section="gallery">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-16">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-10 gap-6">
+            <div class="max-w-2xl">
+              <span class="text-[11px] font-bold uppercase tracking-widest text-secondary">Campus Showcase</span>
+              <h2 class="text-3xl sm:text-[38px] text-primary font-bold tracking-tight mt-1">Photo Gallery</h2>
+              <p class="text-base text-on-surface-variant mt-2">Real moments from American School Dahod.</p>
+            </div>
+            <div id="gallery-filters" class="flex flex-wrap gap-2" role="group" aria-label="Filter photo gallery" hidden>
+              <button type="button" data-filter="all" aria-pressed="true" class="filter-pill px-4 py-2 rounded-full bg-surface-container-lowest border border-outline-variant/30 text-primary text-xs font-bold">All Photos</button>
+              <button type="button" data-filter="spaces" aria-pressed="false" class="filter-pill px-4 py-2 rounded-full bg-surface-container-lowest border border-outline-variant/30 text-primary text-xs font-bold">Learning Spaces</button>
+              <button type="button" data-filter="play" aria-pressed="false" class="filter-pill px-4 py-2 rounded-full bg-surface-container-lowest border border-outline-variant/30 text-primary text-xs font-bold">Play &amp; Sports</button>
+              <button type="button" data-filter="arts" aria-pressed="false" class="filter-pill px-4 py-2 rounded-full bg-surface-container-lowest border border-outline-variant/30 text-primary text-xs font-bold">Arts &amp; Celebrations</button>
+            </div>
+          </div>
+
+          <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+          <div id="gallery-empty" class="theme-card bg-surface-container-lowest border border-outline-variant/30 p-8 sm:p-12 text-center space-y-3">
+            <span class="material-symbols-outlined text-primary text-[44px]">photo_library</span>
+            <h3 class="text-lg font-bold text-primary">Campus Photos Coming Soon</h3>
+            <p class="text-sm text-on-surface-variant max-w-md mx-auto">Real photographs of our classrooms, activities, and celebrations can be uploaded directly from the Admin Panel.</p>
+            <div class="pt-2">
+              <a href="admin.html" class="theme-btn inline-flex items-center gap-2 px-5 py-2.5 bg-primary text-on-primary text-xs font-bold hover:opacity-90">
+                <span class="material-symbols-outlined text-[16px]">add_photo_alternate</span>
+                <span>Upload Photos in Admin</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 8: UPCOMING EVENTS (AUTO-HIDDEN WHEN EMPTY) -->
+      <section class="theme-section bg-surface" id="events" data-section="events" hidden>
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-16">
+          <div class="mb-10">
+            <span class="text-[11px] font-bold uppercase tracking-widest text-primary">Campus Calendar</span>
+            <h2 class="text-3xl sm:text-[38px] text-primary font-bold tracking-tight mt-1">Upcoming Events</h2>
+          </div>
+          <div id="events-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 9: DIGITAL NOTICE BOARD (AUTO-HIDDEN WHEN EMPTY) -->
+      <section class="theme-section bg-surface-container-low" id="notice-board" data-section="notices" hidden>
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-16">
+          <div class="mb-8">
+            <span class="text-[11px] font-bold uppercase tracking-widest text-secondary">Announcements</span>
+            <h2 class="text-3xl sm:text-[38px] text-primary font-bold tracking-tight mt-1">Digital Notice Board</h2>
+          </div>
+          <div class="theme-card bg-surface-container-lowest border border-outline-variant/20 shadow-sm p-4 sm:p-6">
+            <div id="notices-list" class="space-y-3.5"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 10: ADMISSION ENQUIRY FORM -->
+      <section class="theme-section bg-surface" id="admissions-roadmap" data-section="enquiry">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-16">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+            <div class="lg:col-span-5 space-y-6">
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-widest text-secondary">Welcome To Our Campus</span>
+                <h2 id="enquiry-section-heading" class="text-3xl sm:text-[38px] text-primary font-bold tracking-tight mt-1">Your Child's Next Chapter Starts Here</h2>
+                <p id="enquiry-section-sub" class="text-base text-on-surface-variant mt-2.5">
+                  Reach out to American School Dahod directly — enquiries go straight to our email and WhatsApp desk.
+                </p>
+              </div>
+
+              <div class="space-y-4">
+                <div class="p-4 bg-surface-container-lowest rounded-xl border border-outline-variant/20 shadow-sm flex items-start gap-4">
+                  <div class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold shrink-0">1</div>
+                  <div>
+                    <h3 class="text-primary font-bold text-[17px]">Online Enquiry</h3>
+                    <p class="text-on-surface-variant text-[13px] mt-1">Share your child’s details and contact info — sent directly to our email &amp; WhatsApp desk.</p>
+                  </div>
+                </div>
+                <div class="p-4 bg-surface-container-lowest rounded-xl border border-outline-variant/20 shadow-sm flex items-start gap-4">
+                  <div class="w-10 h-10 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-bold shrink-0">2</div>
+                  <div>
+                    <h3 class="text-primary font-bold text-[17px]">Campus Visit</h3>
+                    <p class="text-on-surface-variant text-[13px] mt-1">Explore our campus spaces in person and meet our caring team.</p>
+                  </div>
+                </div>
+                <div class="p-4 bg-surface-container-lowest rounded-xl border border-outline-variant/20 shadow-sm flex items-start gap-4">
+                  <div class="w-10 h-10 rounded-full bg-tertiary-container text-tertiary-fixed flex items-center justify-center font-bold shrink-0">3</div>
+                  <div>
+                    <h3 class="text-primary font-bold text-[17px]">Welcome &amp; Enrollment</h3>
+                    <p class="text-on-surface-variant text-[13px] mt-1">Complete simple admission formalities with guidance from our office.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="p-5 bg-primary text-on-primary rounded-2xl space-y-3 shadow-md">
+                <div class="flex items-center justify-between gap-3">
+                  <div>
+                    <span class="text-primary-fixed-dim text-[11px] uppercase font-bold">Admissions Helpline &amp; WhatsApp</span>
+                    <p id="card-phone-text" class="text-xl font-bold text-tertiary-fixed mt-0.5">+91 73030 30080</p>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <a id="card-wa-link" href="https://wa.me/917303030080" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"
+                       class="p-2.5 bg-[#168C48] text-white rounded-lg hover:brightness-110 transition-all">
+                      <span class="material-symbols-outlined text-[20px]">chat</span>
+                    </a>
+                    <a id="card-call-link" href="tel:+917303030080" aria-label="Call School Office"
+                       class="p-2.5 bg-secondary text-on-secondary rounded-lg hover:bg-secondary-container transition-colors">
+                      <span class="material-symbols-outlined text-[20px]">call</span>
+                    </a>
+                  </div>
+                </div>
+                <div class="pt-2.5 border-t border-white/15 flex items-center gap-2 text-sm text-primary-fixed-dim">
+                  <span class="material-symbols-outlined text-[18px] text-tertiary-fixed">mail</span>
+                  <a id="card-email-link" href="mailto:americanschool.dhd@gmail.com" class="hover:text-white break-all">americanschool.dhd@gmail.com</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 theme-card bg-surface-container-lowest p-6 sm:p-8 lg:p-10 border border-outline-variant/20 shadow-md">
+              <div class="flex items-center justify-between gap-4 mb-6">
+                <div>
+                  <h3 id="enquiry-heading" class="text-primary font-bold text-[22px] sm:text-[24px]">Admission Enquiry Form</h3>
+                  <p id="enquiry-form-sub" class="text-sm text-on-surface-variant mt-1">We respond promptly to every family enquiry.</p>
+                </div>
+                <img id="form-logo" src="assets/images/school-logo.png" alt="School Crest" class="w-12 h-12 object-contain hidden sm:block shrink-0" width="48" height="48" />
+              </div>
+
+              <form id="enquiry-form" aria-labelledby="enquiry-heading" method="POST" action="https://formsubmit.co/americanschool.dhd@gmail.com" class="space-y-5" novalidate>
+                <input type="text" name="_honey" tabindex="-1" aria-hidden="true" autocomplete="off" class="visually-hidden" />
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div class="flex flex-col">
+                    <label for="child-name" class="text-xs text-primary font-bold mb-1.5">Child's Full Name <span class="text-secondary" aria-hidden="true">*</span></label>
+                    <input id="child-name" name="child_name" type="text" required autocomplete="name" enterkeyhint="next" data-error="child-name-error" placeholder="Child's full name"
+                           class="form-control w-full px-4 py-2.5 rounded-lg bg-surface-container-low text-on-surface focus:bg-surface-container-lowest focus:outline-none" />
+                    <div id="child-name-error" class="error-msg"><span role="img" aria-label="Error">❌</span> Please enter your child's full name.</div>
+                  </div>
+
+                  <div class="flex flex-col">
+                    <label for="child-dob" class="text-xs text-primary font-bold mb-1.5">Child's Date of Birth <span class="text-secondary" aria-hidden="true">*</span></label>
+                    <input id="child-dob" name="child_dob" type="date" required autocomplete="bday" enterkeyhint="next" data-error="child-dob-error"
+                           class="form-control w-full px-4 py-2.5 rounded-lg bg-surface-container-low text-on-surface focus:bg-surface-container-lowest focus:outline-none" />
+                    <div id="child-dob-error" class="error-msg"><span role="img" aria-label="Error">❌</span> Please select date of birth.</div>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div class="flex flex-col">
+                    <label for="parent-name" class="text-xs text-primary font-bold mb-1.5">Parent / Guardian Name <span class="text-secondary" aria-hidden="true">*</span></label>
+                    <input id="parent-name" name="parent_name" type="text" required autocomplete="name" enterkeyhint="next" data-error="parent-name-error" placeholder="Parent or guardian name"
+                           class="form-control w-full px-4 py-2.5 rounded-lg bg-surface-container-low text-on-surface focus:bg-surface-container-lowest focus:outline-none" />
+                    <div id="parent-name-error" class="error-msg"><span role="img" aria-label="Error">❌</span> Please enter parent name.</div>
+                  </div>
+
+                  <div class="flex flex-col">
+                    <label for="parent-phone" class="text-xs text-primary font-bold mb-1.5">Mobile / WhatsApp Number <span class="text-secondary" aria-hidden="true">*</span></label>
+                    <input id="parent-phone" name="phone" type="tel" inputmode="tel" required autocomplete="tel" enterkeyhint="next" pattern="[+\d\s\-()]{10,16}" data-error="parent-phone-error" placeholder="+91 XXXXX XXXXX"
+                           class="form-control w-full px-4 py-2.5 rounded-lg bg-surface-container-low text-on-surface focus:bg-surface-container-lowest focus:outline-none" />
+                    <div id="parent-phone-error" class="error-msg"><span role="img" aria-label="Error">❌</span> Enter a valid 10-digit mobile number.</div>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div class="flex flex-col">
+                    <label for="parent-email" class="text-xs text-primary font-bold mb-1.5">Email Address</label>
+                    <input id="parent-email" name="email" type="email" autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="next" data-error="parent-email-error" placeholder="name@example.com"
+                           class="form-control w-full px-4 py-2.5 rounded-lg bg-surface-container-low text-on-surface focus:bg-surface-container-lowest focus:outline-none" />
+                    <div id="parent-email-error" class="error-msg"><span role="img" aria-label="Error">❌</span> Enter a valid email address.</div>
+                  </div>
+
+                  <div class="flex flex-col">
+                    <label for="parent-city" class="text-xs text-primary font-bold mb-1.5">City / Area</label>
+                    <input id="parent-city" name="city" type="text" autocomplete="address-level2" enterkeyhint="next" placeholder="Dahod / Nearby Area"
+                           class="form-control w-full px-4 py-2.5 rounded-lg bg-surface-container-low text-on-surface focus:bg-surface-container-lowest focus:outline-none" />
+                  </div>
+                </div>
+
+                <fieldset id="transport-fieldset" class="p-4 rounded-xl bg-surface-container-low/70 border border-outline-variant/25">
+                  <legend class="text-xs text-primary font-bold px-1">School Bus / Transport Needed?</legend>
+                  <div class="flex flex-wrap gap-6 pt-1">
+                    <label for="transport-yes" class="inline-flex items-center gap-2 cursor-pointer text-sm font-medium">
+                      <input id="transport-yes" type="radio" name="transport" value="Yes, school bus required" class="w-4 h-4 accent-primary" />
+                      <span>Yes, bus required</span>
+                    </label>
+                    <label for="transport-no" class="inline-flex items-center gap-2 cursor-pointer text-sm font-medium">
+                      <input id="transport-no" type="radio" name="transport" value="No, private drop/pick-up" checked class="w-4 h-4 accent-primary" />
+                      <span>No, own transport</span>
+                    </label>
+                  </div>
+                </fieldset>
+
+                <div class="flex flex-col">
+                  <label for="enquiry-notes" class="text-xs text-primary font-bold mb-1.5">Message or Questions</label>
+                  <textarea id="enquiry-notes" name="notes" rows="3" enterkeyhint="done" placeholder="Share any questions..."
+                            class="form-control w-full px-4 py-2.5 rounded-lg bg-surface-container-low text-on-surface focus:bg-surface-container-lowest focus:outline-none"></textarea>
+                </div>
+
+                <button id="enquiry-submit-btn" type="submit"
+                        class="theme-btn w-full py-3.5 px-6 bg-secondary text-on-secondary text-sm font-bold shadow-md hover:bg-secondary-container transition-all inline-flex items-center justify-center gap-2">
+                  <span class="material-symbols-outlined text-[20px]">send</span>
+                  <span>Submit Enquiry (Email &amp; WhatsApp)</span>
+                </button>
+                <div id="enquiry-status" role="status" aria-live="polite" hidden></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 11: BOOK A CAMPUS VISIT -->
+      <section class="theme-section bg-surface-container-low" id="book-visit" data-section="visit">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-16">
+          <div class="bg-primary text-on-primary rounded-3xl p-6 sm:p-10 lg:p-12 shadow-xl">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+              <div class="lg:col-span-6 space-y-4">
+                <span class="inline-block px-3 py-1 rounded-full bg-secondary text-on-secondary text-[11px] uppercase tracking-wider font-bold">Guided Visit</span>
+                <h2 id="visit-section-heading" class="text-3xl sm:text-[38px] font-bold tracking-tight text-on-primary">See Our Campus in Action</h2>
+                <p id="visit-section-sub" class="text-base text-primary-fixed-dim leading-relaxed">
+                  Visit our welcoming campus in Dahod, explore the spaces in person, and meet our caring team.
+                </p>
+              </div>
+
+              <div class="lg:col-span-6 theme-card bg-surface-container-lowest text-on-surface p-6 sm:p-7 shadow-lg">
+                <h3 id="visit-heading" class="text-lg text-primary font-bold mb-4">Select Your Preferred Visit Slot</h3>
+                <form id="visit-form" aria-labelledby="visit-heading" class="space-y-4" novalidate>
+                  <div>
+                    <span class="block text-xs font-bold text-on-surface-variant mb-2">Choose Visit Day</span>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                      <button type="button" data-visit-date="Tomorrow" aria-pressed="false" class="slot-btn p-2.5 rounded-lg bg-surface-container text-center text-primary font-bold text-xs border border-transparent">Tomorrow</button>
+                      <button type="button" data-visit-date="Friday" aria-pressed="true" class="slot-btn p-2.5 rounded-lg bg-surface-container text-center text-primary font-bold text-xs border border-transparent">Friday</button>
+                      <button type="button" data-visit-date="Saturday" aria-pressed="false" class="slot-btn p-2.5 rounded-lg bg-surface-container text-center text-primary font-bold text-xs border border-transparent">Saturday</button>
+                      <button type="button" data-visit-date="Monday" aria-pressed="false" class="slot-btn p-2.5 rounded-lg bg-surface-container text-center text-primary font-bold text-xs border border-transparent">Monday</button>
+                    </div>
+                  </div>
+
+                  <div>
+                    <span class="block text-xs font-bold text-on-surface-variant mb-2">Select Time Window</span>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                      <button type="button" data-visit-batch="Morning Batch (09:30 AM - 11:00 AM)" aria-pressed="true"
+                              class="slot-btn p-3 rounded-lg bg-surface-container text-left flex items-center justify-between border border-transparent">
+                        <div><span class="block font-bold text-sm">Morning Batch</span><span class="slot-sub text-xs text-on-surface-variant">09:30 AM - 11:00 AM</span></div>
+                        <span class="slot-icon material-symbols-outlined text-primary text-[18px]">wb_sunny</span>
+                      </button>
+                      <button type="button" data-visit-batch="Afternoon Batch (02:00 PM - 03:30 PM)" aria-pressed="false"
+                              class="slot-btn p-3 rounded-lg bg-surface-container text-left flex items-center justify-between border border-transparent">
+                        <div><span class="block font-bold text-sm">Afternoon Batch</span><span class="slot-sub text-xs text-on-surface-variant">02:00 PM - 03:30 PM</span></div>
+                        <span class="slot-icon material-symbols-outlined text-secondary text-[18px]">wb_twilight</span>
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div class="flex flex-col">
+                      <label for="visit-parent" class="text-xs font-bold text-on-surface-variant mb-1">Parent Name *</label>
+                      <input id="visit-parent" name="visit_parent" type="text" required autocomplete="name" data-error="visit-parent-error" placeholder="Your name"
+                             class="form-control w-full px-3.5 py-2 rounded-lg bg-surface-container-low text-on-surface focus:bg-surface-container-lowest focus:outline-none" />
+                      <div id="visit-parent-error" class="error-msg"><span role="img" aria-label="Error">❌</span> Enter your name.</div>
+                    </div>
+                    <div class="flex flex-col">
+                      <label for="visit-phone" class="text-xs font-bold text-on-surface-variant mb-1">Mobile Number *</label>
+                      <input id="visit-phone" name="visit_phone" type="tel" inputmode="tel" required autocomplete="tel" pattern="[+\d\s\-()]{10,16}" data-error="visit-phone-error" placeholder="+91 XXXXX XXXXX"
+                             class="form-control w-full px-3.5 py-2 rounded-lg bg-surface-container-low text-on-surface focus:bg-surface-container-lowest focus:outline-none" />
+                      <div id="visit-phone-error" class="error-msg"><span role="img" aria-label="Error">❌</span> Enter a valid mobile number.</div>
+                    </div>
+                  </div>
+
+                  <button id="visit-submit-btn" type="submit"
+                          class="theme-btn w-full py-3.5 bg-secondary text-on-secondary text-sm font-bold shadow hover:bg-secondary-container transition-all inline-flex items-center justify-center gap-2">
+                    <span class="material-symbols-outlined text-[18px]">event_available</span>
+                    <span>Confirm Campus Visit Request</span>
+                  </button>
+                  <div id="visit-status" role="status" aria-live="polite" hidden></div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 12: HIGHLIGHTS (AUTO-HIDDEN WHEN EMPTY) -->
+      <section class="theme-section bg-surface" id="highlights" data-section="highlights" hidden>
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-16">
+          <div class="text-center max-w-2xl mx-auto mb-10">
+            <span class="text-[11px] font-bold uppercase tracking-widest text-secondary">Milestones</span>
+            <h2 class="text-3xl sm:text-[38px] text-primary font-bold tracking-tight mt-1">School Highlights</h2>
+          </div>
+          <div id="highlights-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 13: PARENT TESTIMONIALS (AUTO-HIDDEN WHEN EMPTY) -->
+      <section class="theme-section bg-surface-container-low" id="testimonials" data-section="testimonials" hidden>
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-16">
+          <div class="text-center max-w-2xl mx-auto mb-10">
+            <span class="text-[11px] font-bold uppercase tracking-widest text-secondary">Community</span>
+            <h2 class="text-3xl sm:text-[38px] text-primary font-bold tracking-tight mt-1">Voices of Our Parents</h2>
+          </div>
+          <div id="testimonials-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 14: EDUCATORS / TEAM (AUTO-HIDDEN WHEN EMPTY) -->
+      <section class="theme-section bg-surface" id="team" data-section="team" hidden>
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-16">
+          <div class="mb-10">
+            <span class="text-[11px] font-bold uppercase tracking-widest text-primary">Caring Educators</span>
+            <h2 class="text-3xl sm:text-[38px] text-primary font-bold tracking-tight mt-1">Guiding Minds, Inspiring Smiles</h2>
+          </div>
+          <div id="team-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 15: CTA BANNER -->
+      <section class="theme-section bg-surface-container-low" data-section="ctaBanner">
+        <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-16">
+          <div class="bg-gradient-to-r from-primary via-primary-container to-primary text-on-primary rounded-3xl p-8 sm:p-12 lg:p-16 shadow-2xl text-center flex flex-col items-center">
+            <img id="cta-logo" src="assets/images/school-logo.png" alt="American School Dahod Emblem" loading="lazy" class="w-20 h-20 object-contain mb-4" width="80" height="80" />
+            <span class="px-3.5 py-1 rounded-full bg-secondary text-on-secondary text-[11px] uppercase tracking-wider font-bold mb-3">Admissions Enquiry Open</span>
+            <h2 id="cta-heading-text" class="text-3xl sm:text-[48px] max-w-3xl font-extrabold tracking-tight text-on-primary leading-tight">READY TO BEGIN THE JOURNEY?</h2>
+            <p id="cta-sub-text" class="text-base sm:text-lg text-primary-fixed-dim max-w-2xl mt-3 leading-relaxed">
+              Give your child a joyful, caring, and inspiring learning experience at American School Dahod.
+            </p>
+            <div class="flex flex-wrap items-center justify-center gap-4 mt-8">
+              <a href="#admissions-roadmap" class="theme-btn px-7 py-3.5 bg-secondary text-on-secondary text-sm font-bold shadow-lg hover:bg-secondary-container transition-all">Submit Admission Enquiry</a>
+              <a href="#book-visit" class="theme-btn px-7 py-3.5 bg-surface-container-lowest text-primary text-sm font-bold shadow-md hover:bg-surface-container-high transition-all">Schedule a Campus Visit</a>
+            </div>
+            <div class="mt-8 flex flex-wrap items-center justify-center gap-4 sm:gap-6 text-sm text-primary-fixed-dim">
+              <a id="cta-phone-link" href="tel:+917303030080" class="flex items-center gap-1.5 hover:text-white"><span class="material-symbols-outlined text-secondary text-[18px]">call</span><span id="cta-phone-text">+91 73030 30080</span></a>
+              <span class="hidden sm:inline">•</span>
+              <a id="cta-email-link" href="mailto:americanschool.dhd@gmail.com" class="flex items-center gap-1.5 hover:text-white"><span class="material-symbols-outlined text-tertiary-fixed text-[18px]">mail</span><span id="cta-email-text">americanschool.dhd@gmail.com</span></a>
+              <span class="hidden sm:inline">•</span>
+              <span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-tertiary-fixed text-[18px]">location_on</span><span id="cta-address-text">Dahod, Gujarat</span></span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="w-full bg-surface border-t border-outline-variant/40">
+    <div class="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-16 pt-16 pb-24 sm:pb-20">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-10">
+        <div class="lg:col-span-5 flex flex-col space-y-4">
+          <div class="flex items-center gap-3">
+            <img id="footer-logo" src="assets/images/school-logo.png" alt="American School Dahod Logo" loading="lazy" class="h-12 w-12 object-contain" width="48" height="48" />
+            <div class="flex flex-col">
+              <span id="footer-brand-name" class="text-xl font-bold text-primary leading-tight">American School</span>
+              <span id="footer-city" class="text-xs font-semibold uppercase tracking-wider text-on-surface-variant">Dahod, Gujarat</span>
+            </div>
+          </div>
+          <p id="footer-bio" class="text-sm text-on-surface-variant leading-relaxed">
+            A joyful, modern learning campus in Dahod built around Play, Learn, and Fun — nurturing curiosity, creativity, and confidence.
+          </p>
+          <div id="footer-social-links" class="flex items-center gap-2.5 pt-1"></div>
+        </div>
+
+        <div class="lg:col-span-3 flex flex-col space-y-3">
+          <h3 class="text-base text-primary font-bold">Quick Links</h3>
+          <ul class="space-y-2.5 text-sm text-on-surface-variant">
+            <li><a class="hover:text-primary" href="#play-learn-fun">Play • Learn • Fun</a></li>
+            <li><a class="hover:text-primary" href="#about">Learning Approach</a></li>
+            <li><a class="hover:text-primary" href="#gallery">Photo Gallery</a></li>
+            <li><a class="hover:text-primary" href="#admissions-roadmap">Admission Enquiry</a></li>
+            <li><a class="hover:text-primary" href="#book-visit">Schedule a Visit</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-4 flex flex-col space-y-3">
+          <h3 class="text-base text-primary font-bold">Contact Office</h3>
+          <ul class="space-y-2.5 text-sm text-on-surface-variant">
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[18px]">call</span><a id="footer-phone-link" href="tel:+917303030080" class="hover:text-primary font-semibold whitespace-nowrap"><span id="footer-phone-text">+91 73030 30080</span></a></li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-[18px]">mail</span><a id="footer-email-link" href="mailto:americanschool.dhd@gmail.com" class="hover:text-primary text-[13px] whitespace-nowrap"><span id="footer-email-text">americanschool.dhd@gmail.com</span></a></li>
+            <li class="flex items-start gap-2"><span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">pin_drop</span><span id="footer-address-text">Dahod, Gujarat</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-12 pt-6 border-t border-outline-variant/30 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-on-surface-variant">
+        <p id="footer-copyright">© 2026 American School Dahod. All rights reserved.</p>
+        <div class="flex items-center gap-4 text-xs font-semibold">
+          <a href="admin.html" class="hover:text-primary inline-flex items-center gap-1"><span class="material-symbols-outlined text-[15px]">tune</span>Admin Panel</a>
+          <span>•</span>
+          <span id="footer-motto" class="text-secondary">Play • Learn • Fun</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP -->
+  <a id="floating-wa-link" href="https://wa.me/917303030080?text=Hello%20American%20School%20Dahod%2C%20I%20would%20like%20to%20enquire%20about%20admissions." target="_blank" rel="noopener noreferrer"
+     aria-label="Chat on WhatsApp with American School Dahod"
+     class="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 px-4 py-3 rounded-full bg-[#168C48] text-white text-sm font-bold shadow-lg hover:brightness-110 hover:scale-105 transition-all">
+    <span class="material-symbols-outlined text-[20px]">chat</span>
+    <span class="hidden sm:inline">WhatsApp Enquiry</span>
+  </a>
+
+  <!-- DIALOG 1: LIGHTBOX -->
+  <dialog id="gallery-dialog" closedby="any" aria-labelledby="lightbox-title" class="modal-dialog">
+    <div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-2xl border border-outline-variant/30 w-full">
+      <div class="flex items-center justify-between px-5 py-3.5 border-b border-outline-variant/20 bg-surface-container-low">
+        <div class="flex items-center gap-2.5">
+          <span id="lightbox-badge" class="px-2.5 py-0.5 rounded-full bg-secondary text-on-secondary text-[11px] font-bold uppercase">Gallery</span>
+          <span id="lightbox-counter" class="text-[12px] font-bold text-on-surface-variant">1 / 1</span>
+        </div>
+        <form method="dialog">
+          <button type="submit" autofocus aria-label="Close photo preview" class="w-9 h-9 rounded-lg bg-surface-container-lowest text-primary hover:bg-surface-container-high flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]">close</span>
+          </button>
+        </form>
+      </div>
+      <div class="relative bg-primary flex items-center justify-center max-h-[65dvh] overflow-hidden">
+        <img id="lightbox-img" src="" alt="Campus photo" class="max-h-[65dvh] w-auto max-w-full object-contain" />
+        <button id="lightbox-prev" type="button" aria-label="Previous photo" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-surface-container-lowest/90 text-primary flex items-center justify-center shadow-md"><span class="material-symbols-outlined text-[22px]">chevron_left</span></button>
+        <button id="lightbox-next" type="button" aria-label="Next photo" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-surface-container-lowest/90 text-primary flex items-center justify-center shadow-md"><span class="material-symbols-outlined text-[22px]">chevron_right</span></button>
+      </div>
+      <div class="p-5 sm:p-6 bg-surface-container-lowest">
+        <h1 id="lightbox-title" class="text-primary font-bold text-[19px]">Campus Photo</h1>
+        <p id="lightbox-caption" class="text-sm text-on-surface-variant mt-1"></p>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- DIALOG 2: EVENT RSVP -->
+  <dialog id="event-dialog" closedby="any" aria-labelledby="event-dialog-title" class="modal-dialog modal-dialog-sm">
+    <div class="bg-surface-container-lowest rounded-2xl p-6 sm:p-7 shadow-2xl border border-outline-variant/30 w-full">
+      <div class="flex items-start justify-between gap-4 mb-4">
+        <div>
+          <span class="px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant text-[11px] font-bold uppercase">Event RSVP</span>
+          <h1 id="event-dialog-title" class="text-primary font-bold text-[20px] mt-1.5">Campus Event</h1>
+          <p id="event-dialog-meta" class="text-sm text-on-surface-variant mt-0.5"></p>
+        </div>
+        <form method="dialog">
+          <button type="submit" aria-label="Close registration modal" class="w-9 h-9 rounded-lg bg-surface-container-low text-primary flex items-center justify-center"><span class="material-symbols-outlined text-[20px]">close</span></button>
+        </form>
+      </div>
+      <form id="event-form" class="space-y-4" novalidate>
+        <input id="event-name-input" type="hidden" name="event_name" value="" />
+        <div class="flex flex-col">
+          <label for="event-parent" class="text-xs text-primary font-bold mb-1">Parent / Family Name *</label>
+          <input id="event-parent" name="event_parent" type="text" required autofocus autocomplete="name" data-error="event-parent-error" placeholder="Your name" class="form-control w-full px-4 py-2.5 rounded-lg bg-surface-container-low" />
+          <div id="event-parent-error" class="error-msg"><span role="img" aria-label="Error">❌</span> Enter your name.</div>
+        </div>
+        <div class="flex flex-col">
+          <label for="event-phone" class="text-xs text-primary font-bold mb-1">Mobile / WhatsApp Number *</label>
+          <input id="event-phone" name="event_phone" type="tel" inputmode="tel" required autocomplete="tel" pattern="[+\d\s\-()]{10,16}" data-error="event-phone-error" placeholder="+91 XXXXX XXXXX" class="form-control w-full px-4 py-2.5 rounded-lg bg-surface-container-low" />
+          <div id="event-phone-error" class="error-msg"><span role="img" aria-label="Error">❌</span> Enter a valid 10-digit mobile number.</div>
+        </div>
+        <button id="event-submit-btn" type="submit" class="theme-btn w-full py-3 bg-secondary text-on-secondary text-sm font-bold shadow inline-flex items-center justify-center gap-2">
+          <span class="material-symbols-outlined text-[18px]">check_circle</span><span>Confirm Seat (Email &amp; WhatsApp)</span>
+        </button>
+        <div id="event-status" role="status" aria-live="polite" hidden></div>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- DIALOG 3: NOTICE DETAILS -->
+  <dialog id="info-dialog" closedby="any" aria-labelledby="info-dialog-title" class="modal-dialog modal-dialog-sm">
+    <div class="bg-surface-container-lowest rounded-2xl p-6 sm:p-7 shadow-2xl border border-outline-variant/30 w-full">
+      <div class="flex items-start justify-between gap-4 mb-3">
+        <div>
+          <span id="info-dialog-badge" class="px-2.5 py-0.5 rounded-full bg-primary-fixed text-primary text-[11px] font-bold uppercase">Notice</span>
+          <h1 id="info-dialog-title" class="text-primary font-bold text-[20px] mt-1.5">Notice Details</h1>
+        </div>
+        <form method="dialog">
+          <button type="submit" autofocus aria-label="Close modal" class="w-9 h-9 rounded-lg bg-surface-container-low text-primary flex items-center justify-center"><span class="material-symbols-outlined text-[20px]">close</span></button>
+        </form>
+      </div>
+      <p id="info-dialog-body" class="text-base text-on-surface-variant leading-relaxed"></p>
+      <div class="mt-6 flex justify-end gap-3">
+        <form method="dialog"><button type="submit" class="px-4 py-2 rounded-lg bg-surface-container-low text-primary text-xs font-bold">Close</button></form>
+        <a id="info-dialog-cta" href="#admissions-roadmap" class="px-5 py-2.5 rounded-lg bg-secondary text-on-secondary text-xs font-bold">Enquire Now</a>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

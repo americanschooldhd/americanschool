@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Admin Dashboard — American School Dahod</title>
+  <link rel="icon" type="image/png" href="assets/images/school-logo.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Plus Jakarta Sans', 'sans-serif'] },
+          colors: {
+            wpbar: '#1d2327',
+            wpside: '#2c3338',
+            wpaccent: '#2271b1',
+            primary: '#002144',
+            secondary: '#ba002d',
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <style>
+    .wp-nav-btn[aria-current="page"] {
+      background-color: #2271b1;
+      color: #ffffff;
+      font-weight: 700;
+    }
+    .wp-panel[hidden] {
+      display: none !important;
+    }
+    .wp-input {
+      width: 100%;
+      padding: 0.625rem 0.875rem;
+      border-radius: 0.5rem;
+      border: 1.5px solid #cbd5e1;
+      background-color: #f8fafc;
+      color: #0f172a;
+      font-size: max(1rem, 0.9375rem);
+      min-height: 44px;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .wp-input:focus {
+      outline: none;
+      border-color: #2271b1;
+      background-color: #ffffff;
+      box-shadow: 0 0 0 3px rgba(34, 113, 177, 0.15);
+    }
+    .wp-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 0.875rem;
+      padding: 1.25rem;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    }
+    @media (min-width: 640px) {
+      .wp-card { padding: 1.5rem; }
+    }
+  </style>
+</head>
+<body class="bg-[#f0f0f1] text-slate-900 font-sans antialiased min-h-screen flex flex-col">
+
+  <!-- AUTH / SETUP GATE -->
+  <section id="auth-gate" class="min-h-screen flex items-center justify-center p-4 bg-gradient-to-br from-[#002144] via-[#19375c] to-[#0f172a]">
+    <div class="w-full max-w-md bg-white rounded-2xl shadow-2xl p-6 sm:p-8 space-y-6">
+      <div class="flex items-center gap-3.5">
+        <img src="assets/images/school-logo.png" alt="American School Dahod Logo" class="w-14 h-14 object-contain rounded-full border border-slate-200 p-1" width="56" height="56" />
+        <div>
+          <h1 id="auth-title" class="text-xl font-extrabold text-[#002144]">Admin Panel Login</h1>
+          <p id="auth-subtitle" class="text-sm text-slate-500">American School Dahod Website Studio</p>
+        </div>
+      </div>
+
+      <div id="auth-mode-badge" class="p-3 rounded-xl bg-blue-50 border border-blue-200 text-xs text-blue-900 leading-relaxed">
+        Checking server connection...
+      </div>
+
+      <form id="auth-form" class="space-y-4" novalidate>
+        <div>
+          <label for="auth-user" class="block text-sm font-bold text-slate-700 mb-1">Admin Username</label>
+          <input id="auth-user" name="username" type="text" required autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false"
+                 placeholder="admin" class="wp-input" />
+        </div>
+
+        <div>
+          <div class="flex items-center justify-between mb-1">
+            <label for="auth-pass" class="block text-sm font-bold text-slate-700">Password</label>
+            <button id="toggle-auth-pass" type="button" aria-pressed="false" class="text-xs font-semibold text-[#2271b1] hover:underline">Show password</button>
+          </div>
+          <input id="auth-pass" name="password" type="password" required autocomplete="current-password"
+                 placeholder="Enter password (min 6 chars)" class="wp-input" />
+        </div>
+
+        <div id="auth-confirm-wrap" hidden>
+          <label for="auth-pass-confirm" class="block text-sm font-bold text-slate-700 mb-1">Confirm Password</label>
+          <input id="auth-pass-confirm" name="password_confirm" type="password" autocomplete="new-password"
+                 placeholder="Re-enter password" class="wp-input" />
+        </div>
+
+        <div id="auth-error" role="alert" class="hidden p-3 rounded-lg bg-red-50 border border-red-200 text-sm text-red-700 font-medium"></div>
+
+        <button id="auth-submit-btn" type="submit"
+                class="w-full py-3 px-4 rounded-lg bg-[#2271b1] hover:bg-[#135e96] text-white font-bold text-sm shadow transition-colors flex items-center justify-center gap-2">
+          <span class="material-symbols-outlined text-[18px]">lock_open</span>
+          <span id="auth-submit-label">Sign In to Admin Panel</span>
+        </button>
+      </form>
+
+      <div class="pt-3 border-t border-slate-200 flex items-center justify-between text-xs text-slate-500">
+        <a href="index.html" class="font-semibold text-[#2271b1] hover:underline inline-flex items-center gap-1">
+          <span class="material-symbols-outlined text-[15px]">arrow_back</span>
+          <span>Back to Website</span>
+        </a>
+        <span>Play • Learn • Fun</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ADMIN WORKSPACE -->
+  <div id="admin-app" hidden class="min-h-screen flex flex-col">
+    <!-- WordPress-Style Top Admin Bar -->
+    <header class="sticky top-0 z-40 h-14 bg-wpbar text-white px-2.5 sm:px-5 flex items-center justify-between gap-2 border-b border-white/10 shadow-sm max-w-full overflow-hidden">
+      <div class="flex items-center gap-2 min-w-0 flex-1">
+        <button id="admin-drawer-open" type="button" aria-label="Open admin menu" aria-expanded="false" aria-controls="admin-mobile-drawer"
+                class="lg:hidden w-10 h-10 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[22px]">menu</span>
+        </button>
+        <img src="assets/images/school-logo.png" alt="Logo" class="w-8 h-8 rounded-full bg-white object-contain p-0.5 shrink-0" width="32" height="32" />
+        <div class="min-w-0">
+          <p class="font-bold text-xs sm:text-sm leading-tight truncate">ASD Admin</p>
+          <p id="sync-mode-label" class="text-[10px] sm:text-[11px] text-slate-300 truncate">Studio</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
+        <span id="unsaved-pill" hidden class="hidden md:inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-amber-500/20 text-amber-200 text-xs font-bold">
+          <span class="w-2 h-2 rounded-full bg-amber-400"></span>Unsaved
+        </span>
+        <a href="index.html" target="_blank" rel="noopener noreferrer" aria-label="View Live Site"
+           class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-xs sm:text-sm font-semibold whitespace-nowrap">
+          <span class="material-symbols-outlined text-[16px]">visibility</span>
+          <span class="hidden sm:inline">View Live Site</span>
+        </a>
+        <button id="save-all-btn" type="button"
+                class="inline-flex items-center gap-1 px-3 sm:px-4 py-2 rounded-lg bg-[#2271b1] hover:bg-[#135e96] text-white text-xs sm:text-sm font-bold shadow whitespace-nowrap">
+          <span class="material-symbols-outlined text-[16px]">save</span>
+          <span>Publish</span>
+        </button>
+        <button id="logout-btn" type="button" title="Log Out" aria-label="Log Out"
+                class="w-9 h-9 rounded-lg bg-white/10 hover:bg-red-600/80 flex items-center justify-center transition-colors shrink-0">
+          <span class="material-symbols-outlined text-[18px]">logout</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Admin Shell -->
+    <div class="flex-grow flex min-w-0 w-full">
+      <!-- Desktop Sidebar (WordPress Navigation) -->
+      <aside class="hidden lg:flex w-64 shrink-0 bg-wpbar text-slate-200 flex-col justify-between border-r border-white/10">
+        <nav aria-label="Admin Sections" class="p-3 space-y-1" id="desktop-admin-nav">
+          <button type="button" data-panel="dashboard" aria-current="page" class="wp-nav-btn w-full flex items-center gap-3 px-3.5 py-2.5 rounded-lg text-sm hover:bg-wpside transition-colors text-left">
+            <span class="material-symbols-outlined text-[19px]">dashboard</span><span>Dashboard</span>
+          </button>
+          <button type="button" data-panel="theme" class="wp-nav-btn w-full flex items-center gap-3 px-3.5 py-2.5 rounded-lg text-sm hover:bg-wpside transition-colors text-left">
+            <span class="material-symbols-outlined text-[19px]">palette</span><span>Appearance &amp; Theme</span>
+          </button>
+          <button type="button" data-panel="identity" class="wp-nav-btn w-full flex items-center gap-3 px-3.5 py-2.5 rounded-lg text-sm hover:bg-wpside transition-colors text-left">
+            <span class="material-symbols-outlined text-[19px]">school</span><span>Site Identity &amp; Contact</span>
+          </button>
+          <button type="button" data-panel="hero" class="wp-nav-btn w-full flex items-center gap-3 px-3.5 py-2.5 rounded-lg text-sm hover:bg-wpside transition-colors text-left">
+            <span class="material-symbols-outlined text-[19px]">web</span><span>Hero &amp; Play-Learn-Fun</span>
+          </button>
+          <button type="button" data-panel="learning" class="wp-nav-btn w-full flex items-center gap-3 px-3.5 py-2.5 rounded-lg text-sm hover:bg-wpside transition-colors text-left">
+            <span class="material-symbols-outlined text-[19px]">auto_stories</span><span>Approach &amp; Domains</span>
+          </button>
+          <button type="button" data-panel="gallery" class="wp-nav-btn w-full flex items-center gap-3 px-3.5 py-2.5 rounded-lg text-sm hover:bg-wpside transition-colors text-left">
+            <span class="material-symbols-outlined text-[19px]">photo_library</span><span>Photo Gallery</span>
+          </button>
+          <button type="button" data-panel="spaces" class="wp-nav-btn w-full flex items-center gap-3 px-3.5 py-2.5 rounded-lg text-sm hover:bg-wpside transition-colors text-left">
+            <span class="material-symbols-outlined text-[19px]">apartment</span><span>Campus Spaces</span>
+          </button>
+          <button type="button" data-panel="events" class="wp-nav-btn w-full flex items-center gap-3 px-3.5 py-2.5 rounded-lg text-sm hover:bg-wpside transition-colors text-left">
+            <span class="material-symbols-outlined text-[19px]">event_note</span><span>Events &amp; Notices</span>
+          </button>
+          <button type="button" data-panel="community" class="wp-nav-btn w-full flex items-center gap-3 px-3.5 py-2.5 rounded-lg text-sm hover:bg-wpside transition-colors text-left">
+            <span class="material-symbols-outlined text-[19px]">groups</span><span>Team, Reviews &amp; Awards</span>
+          </button>
+          <button type="button" data-panel="sections" class="wp-nav-btn w-full flex items-center gap-3 px-3.5 py-2.5 rounded-lg text-sm hover:bg-wpside transition-colors text-left">
+            <span class="material-symbols-outlined text-[19px]">tune</span><span>Sections &amp; Forms</span>
+          </button>
+          <button type="button" data-panel="account" class="wp-nav-btn w-full flex items-center gap-3 px-3.5 py-2.5 rounded-lg text-sm hover:bg-wpside transition-colors text-left">
+            <span class="material-symbols-outlined text-[19px]">admin_panel_settings</span><span>Account &amp; Backup</span>
+          </button>
+        </nav>
+        <div class="p-4 border-t border-white/10 text-xs text-slate-400">
+          <p class="font-semibold text-slate-200">Full Edit Access</p>
+          <p class="mt-0.5">All changes apply directly to your live school website.</p>
+        </div>
+      </aside>
+
+      <!-- Mobile Admin Drawer (<dialog class="Drawer">) -->
+      <dialog id="admin-mobile-drawer" class="Drawer" aria-label="Admin Navigation Drawer">
+        <div class="Drawer-scroller">
+          <nav class="Drawer-sheet bg-wpbar text-slate-100 p-4" aria-label="Mobile Admin Navigation">
+            <div class="flex items-center justify-between pb-4 border-b border-white/10">
+              <div class="flex items-center gap-2.5">
+                <img src="assets/images/school-logo.png" alt="Logo" class="w-9 h-9 rounded-full bg-white object-contain p-0.5" width="36" height="36" />
+                <span class="font-bold text-sm">Admin Menu</span>
+              </div>
+              <button id="admin-drawer-close" type="button" autofocus aria-label="Close admin menu"
+                      class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center">
+                <span class="material-symbols-outlined text-[20px]">close</span>
+              </button>
+            </div>
+            <div class="py-4 space-y-1" id="mobile-admin-nav"></div>
+          </nav>
+        </div>
+      </dialog>
+
+      <!-- Workspace Panels -->
+      <main class="flex-grow min-w-0 p-4 sm:p-6 lg:p-8 max-w-6xl w-full mx-auto space-y-6 pb-24">
+
+        <!-- PANEL 1: DASHBOARD -->
+        <section id="panel-dashboard" class="wp-panel space-y-6">
+          <div class="wp-card flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-gradient-to-r from-[#002144] to-[#19375c] text-white border-0">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-teal-300">Welcome to Your Website Studio</span>
+              <h2 class="text-2xl font-extrabold mt-1">American School Dahod</h2>
+              <p class="text-sm text-blue-100 mt-1">Manage your theme, photos, events, notices, team, and school info from any device — with zero fake demo content.</p>
+            </div>
+            <button type="button" data-jump="theme" class="px-5 py-3 rounded-xl bg-white text-[#002144] font-bold text-sm hover:bg-blue-50 shrink-0 inline-flex items-center gap-2">
+              <span class="material-symbols-outlined text-[18px]">palette</span>
+              <span>Customize Theme</span>
+            </button>
+          </div>
+
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-4" id="dashboard-stats"></div>
+
+          <div class="wp-card space-y-4">
+            <h3 class="text-lg font-bold text-slate-900">Quick Actions</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+              <button type="button" data-jump="gallery" class="p-4 rounded-xl border border-slate-200 hover:border-[#2271b1] hover:bg-blue-50/40 text-left flex items-center gap-3 transition-all">
+                <span class="w-10 h-10 rounded-lg bg-blue-100 text-[#2271b1] flex items-center justify-center shrink-0"><span class="material-symbols-outlined">add_photo_alternate</span></span>
+                <div><p class="font-bold text-sm">Upload Gallery Photos</p><p class="text-xs text-slate-500">Add real campus photos from phone/PC</p></div>
+              </button>
+              <button type="button" data-jump="theme" class="p-4 rounded-xl border border-slate-200 hover:border-[#2271b1] hover:bg-blue-50/40 text-left flex items-center gap-3 transition-all">
+                <span class="w-10 h-10 rounded-lg bg-rose-100 text-[#ba002d] flex items-center justify-center shrink-0"><span class="material-symbols-outlined">brush</span></span>
+                <div><p class="font-bold text-sm">Edit Colors &amp; Fonts</p><p class="text-xs text-slate-500">Pick presets or customize every color</p></div>
+              </button>
+              <button type="button" data-jump="events" class="p-4 rounded-xl border border-slate-200 hover:border-[#2271b1] hover:bg-blue-50/40 text-left flex items-center gap-3 transition-all">
+                <span class="w-10 h-10 rounded-lg bg-teal-100 text-teal-800 flex items-center justify-center shrink-0"><span class="material-symbols-outlined">campaign</span></span>
+                <div><p class="font-bold text-sm">Post Event or Notice</p><p class="text-xs text-slate-500">Publish updates immediately</p></div>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- PANEL 2: APPEARANCE & THEME CUSTOMIZER -->
+        <section id="panel-theme" class="wp-panel space-y-6" hidden>
+          <div class="wp-card space-y-5">
+            <div>
+              <h2 class="text-xl font-extrabold text-slate-900">1-Click Theme Presets</h2>
+              <p class="text-sm text-slate-500 mt-1">Choose a complete color palette, or fine-tune individual colors below.</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3" id="theme-presets"></div>
+          </div>
+
+          <div class="wp-card space-y-5">
+            <h3 class="text-lg font-bold text-slate-900">Custom Brand Colors</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4" id="theme-color-inputs"></div>
+          </div>
+
+          <div class="wp-card space-y-5">
+            <h3 class="text-lg font-bold text-slate-900">Typography &amp; Layout Style</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              <div>
+                <label for="theme-font" class="block text-sm font-bold text-slate-700 mb-1.5">Font Family</label>
+                <select id="theme-font" class="wp-input">
+                  <option value="Plus Jakarta Sans">Plus Jakarta Sans (Modern)</option>
+                  <option value="Poppins">Poppins (Friendly Geometric)</option>
+                  <option value="Nunito">Nunito (Soft &amp; Playful)</option>
+                  <option value="Fredoka">Fredoka (Kids Display)</option>
+                  <option value="Outfit">Outfit (Clean Editorial)</option>
+                  <option value="Inter">Inter (Crisp Minimal)</option>
+                </select>
+              </div>
+              <div>
+                <label for="theme-radius" class="block text-sm font-bold text-slate-700 mb-1.5">Corner Roundness</label>
+                <select id="theme-radius" class="wp-input">
+                  <option value="sharp">Clean Minimal (0.5rem)</option>
+                  <option value="balanced">Balanced Modern (1rem)</option>
+                  <option value="playful">Playful Soft (1.5rem)</option>
+                </select>
+              </div>
+              <div>
+                <label for="theme-density" class="block text-sm font-bold text-slate-700 mb-1.5">Section Spacing</label>
+                <select id="theme-density" class="wp-input">
+                  <option value="compact">Compact</option>
+                  <option value="balanced">Balanced</option>
+                  <option value="airy">Airy &amp; Spacious</option>
+                </select>
+              </div>
+              <div>
+                <label for="theme-header" class="block text-sm font-bold text-slate-700 mb-1.5">Header Style</label>
+                <select id="theme-header" class="wp-input">
+                  <option value="glass">Frosted Glass</option>
+                  <option value="solid">Solid Crisp White</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- Live Mini Theme Preview -->
+          <div class="wp-card space-y-3">
+            <h3 class="text-sm font-bold uppercase tracking-wider text-slate-500">Live Style Preview</h3>
+            <div id="theme-preview-box" class="p-6 rounded-xl border border-slate-200 transition-all">
+              <span id="tp-badge" class="inline-block px-3 py-1 rounded-full text-xs font-bold mb-2">Play • Learn • Fun</span>
+              <h4 id="tp-title" class="text-2xl font-extrabold">American School Dahod</h4>
+              <p id="tp-desc" class="text-sm mt-1">Preview of your live typography, surface colors, card roundness, and buttons.</p>
+              <div class="flex flex-wrap gap-3 mt-4">
+                <span id="tp-btn1" class="px-4 py-2 text-sm font-bold text-white">Admission Enquiry</span>
+                <span id="tp-btn2" class="px-4 py-2 text-sm font-bold border">Photo Gallery</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- PANEL 3: SITE IDENTITY & CONTACT -->
+        <section id="panel-identity" class="wp-panel space-y-6" hidden>
+          <div class="wp-card space-y-5">
+            <h2 class="text-xl font-extrabold text-slate-900">School Branding &amp; Logo</h2>
+            <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4 p-4 rounded-xl bg-slate-50 border border-slate-200">
+              <img id="logo-preview" src="assets/images/school-logo.png" alt="School Logo Preview" class="w-20 h-20 object-contain rounded-xl bg-white border border-slate-200 p-1.5 shrink-0" width="80" height="80" />
+              <div class="space-y-2">
+                <label class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-[#2271b1] hover:bg-[#135e96] text-white text-sm font-bold cursor-pointer">
+                  <span class="material-symbols-outlined text-[18px]">upload</span>
+                  <span>Upload New Logo</span>
+                  <input id="logo-upload-input" type="file" accept="image/*" class="visually-hidden" />
+                </label>
+                <p class="text-xs text-slate-500">PNG or SVG/WebP works best. Replaces logo in header, footer, and favicon.</p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div><label for="site-name" class="block text-sm font-bold text-slate-700 mb-1">School Name</label><input id="site-name" type="text" class="wp-input" /></div>
+              <div><label for="site-city" class="block text-sm font-bold text-slate-700 mb-1">City Badge</label><input id="site-city" type="text" class="wp-input" /></div>
+              <div><label for="site-motto" class="block text-sm font-bold text-slate-700 mb-1">Motto</label><input id="site-motto" type="text" class="wp-input" /></div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 items-end">
+              <div><label for="site-announcement" class="block text-sm font-bold text-slate-700 mb-1">Top Bar Announcement</label><input id="site-announcement" type="text" class="wp-input" /></div>
+              <label class="inline-flex items-center gap-2.5 p-3 rounded-lg bg-slate-50 border border-slate-200 cursor-pointer min-h-[44px]">
+                <input id="site-show-topbar" type="checkbox" class="w-4 h-4 accent-[#2271b1]" />
+                <span class="text-sm font-semibold text-slate-700">Show top utility announcement bar</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="wp-card space-y-5">
+            <h3 class="text-lg font-bold text-slate-900">Contact, Location &amp; Footer</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div><label for="site-phone" class="block text-sm font-bold text-slate-700 mb-1">Display Phone Number</label><input id="site-phone" type="tel" class="wp-input" /></div>
+              <div><label for="site-whatsapp" class="block text-sm font-bold text-slate-700 mb-1">WhatsApp Digits (with country code, e.g. 917303030080)</label><input id="site-whatsapp" type="text" inputmode="numeric" class="wp-input" /></div>
+              <div><label for="site-email" class="block text-sm font-bold text-slate-700 mb-1">Enquiry Email Address</label><input id="site-email" type="email" class="wp-input" /></div>
+              <div><label for="site-address" class="block text-sm font-bold text-slate-700 mb-1">Campus Address</label><input id="site-address" type="text" class="wp-input" /></div>
+              <div><label for="site-maps" class="block text-sm font-bold text-slate-700 mb-1">Google Maps Link (optional)</label><input id="site-maps" type="url" placeholder="https://maps.google.com/..." class="wp-input" /></div>
+              <div><label for="site-copyright" class="block text-sm font-bold text-slate-700 mb-1">Footer Copyright Text</label><input id="site-copyright" type="text" class="wp-input" /></div>
+            </div>
+            <div><label for="site-footer-bio" class="block text-sm font-bold text-slate-700 mb-1">Footer Short Bio</label><textarea id="site-footer-bio" rows="2" class="wp-input"></textarea></div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div><label for="social-ig" class="block text-sm font-bold text-slate-700 mb-1">Instagram URL (optional)</label><input id="social-ig" type="url" placeholder="https://instagram.com/..." class="wp-input" /></div>
+              <div><label for="social-fb" class="block text-sm font-bold text-slate-700 mb-1">Facebook URL (optional)</label><input id="social-fb" type="url" placeholder="https://facebook.com/..." class="wp-input" /></div>
+              <div><label for="social-yt" class="block text-sm font-bold text-slate-700 mb-1">YouTube URL (optional)</label><input id="social-yt" type="url" placeholder="https://youtube.com/..." class="wp-input" /></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- PANEL 4: HERO & PLAY-LEARN-FUN -->
+        <section id="panel-hero" class="wp-panel space-y-6" hidden>
+          <div class="wp-card space-y-5">
+            <h2 class="text-xl font-extrabold text-slate-900">Hero Banner Content</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div><label for="hero-badge" class="block text-sm font-bold text-slate-700 mb-1">Top Pill Badge</label><input id="hero-badge" type="text" class="wp-input" /></div>
+              <div><label for="hero-start" class="block text-sm font-bold text-slate-700 mb-1">Headline Start</label><input id="hero-start" type="text" class="wp-input" /></div>
+              <div><label for="hero-highlight" class="block text-sm font-bold text-slate-700 mb-1">Colored Highlight Word</label><input id="hero-highlight" type="text" class="wp-input" /></div>
+              <div><label for="hero-middle" class="block text-sm font-bold text-slate-700 mb-1">Headline Middle</label><input id="hero-middle" type="text" class="wp-input" /></div>
+              <div><label for="hero-underline" class="block text-sm font-bold text-slate-700 mb-1">Underlined Final Word</label><input id="hero-underline" type="text" class="wp-input" /></div>
+              <div><label for="hero-btn1" class="block text-sm font-bold text-slate-700 mb-1">Primary Button Text</label><input id="hero-btn1" type="text" class="wp-input" /></div>
+              <div><label for="hero-btn2" class="block text-sm font-bold text-slate-700 mb-1">Secondary Button Text</label><input id="hero-btn2" type="text" class="wp-input" /></div>
+            </div>
+            <div><label for="hero-subtitle" class="block text-sm font-bold text-slate-700 mb-1">Hero Subtitle</label><textarea id="hero-subtitle" rows="2" class="wp-input"></textarea></div>
+
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-3">
+              <div class="flex flex-wrap items-center justify-between gap-3">
+                <div>
+                  <p class="font-bold text-sm text-slate-800">Hero Feature Photo (Optional)</p>
+                  <p class="text-xs text-slate-500">If empty, the Hero displays your official school crest &amp; Play-Learn-Fun showcase card.</p>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                  <label class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-[#2271b1] text-white text-xs font-bold cursor-pointer">
+                    <span class="material-symbols-outlined text-[16px]">upload</span><span>Upload Hero Photo</span>
+                    <input id="hero-image-upload" type="file" accept="image/*" class="visually-hidden" />
+                  </label>
+                  <button id="hero-image-clear" type="button" class="px-3.5 py-2 rounded-lg bg-slate-200 text-slate-700 text-xs font-bold hover:bg-slate-300">Clear Photo</button>
+                </div>
+              </div>
+              <div id="hero-image-preview-wrap" hidden class="max-w-sm rounded-xl overflow-hidden border border-slate-200">
+                <img id="hero-image-preview" src="" alt="Hero photo preview" class="w-full h-44 object-cover" />
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div><label for="hero-card-title" class="block text-xs font-bold text-slate-600 mb-1">Hero Card Title</label><input id="hero-card-title" type="text" class="wp-input" /></div>
+                <div><label for="hero-card-sub" class="block text-xs font-bold text-slate-600 mb-1">Hero Card Subtitle</label><input id="hero-card-sub" type="text" class="wp-input" /></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="wp-card space-y-5">
+            <h3 class="text-lg font-bold text-slate-900">Play • Learn • Fun Tabs</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div><label for="triad-heading" class="block text-sm font-bold text-slate-700 mb-1">Section Heading</label><input id="triad-heading" type="text" class="wp-input" /></div>
+              <div><label for="triad-sub" class="block text-sm font-bold text-slate-700 mb-1">Section Subheading</label><input id="triad-sub" type="text" class="wp-input" /></div>
+            </div>
+            <div id="triad-editor-list" class="grid grid-cols-1 lg:grid-cols-3 gap-4"></div>
+          </div>
+        </section>
+
+        <!-- PANEL 5: APPROACH & LEARNING DOMAINS -->
+        <section id="panel-learning" class="wp-panel space-y-6" hidden>
+          <div class="wp-card space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div><h2 class="text-xl font-extrabold text-slate-900">Learning Approach Pillars</h2><p class="text-sm text-slate-500">Edit, add, or remove approach cards.</p></div>
+              <button id="add-approach-btn" type="button" class="px-4 py-2 rounded-lg bg-[#2271b1] text-white text-xs font-bold inline-flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">add</span>Add Pillar</button>
+            </div>
+            <div id="approach-editor-list" class="space-y-3"></div>
+          </div>
+
+          <div class="wp-card space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div><h3 class="text-lg font-bold text-slate-900">Growth Pathway Steps</h3><p class="text-sm text-slate-500">Edit or reorder steps shown in the pathway section.</p></div>
+              <button id="add-pathway-btn" type="button" class="px-4 py-2 rounded-lg bg-[#2271b1] text-white text-xs font-bold inline-flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">add</span>Add Step</button>
+            </div>
+            <div id="pathway-editor-list" class="space-y-3"></div>
+          </div>
+
+          <div class="wp-card space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div><h3 class="text-lg font-bold text-slate-900">Explore Your World (Learning Domains)</h3><p class="text-sm text-slate-500">Customize the activity &amp; learning domain cards.</p></div>
+              <button id="add-domain-btn" type="button" class="px-4 py-2 rounded-lg bg-[#2271b1] text-white text-xs font-bold inline-flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">add</span>Add Domain</button>
+            </div>
+            <div id="domains-editor-list" class="space-y-3"></div>
+          </div>
+        </section>
+
+        <!-- PANEL 6: PHOTO GALLERY MANAGER -->
+        <section id="panel-gallery" class="wp-panel space-y-6" hidden>
+          <div class="wp-card space-y-4">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div>
+                <h2 class="text-xl font-extrabold text-slate-900">Campus Photo Gallery</h2>
+                <p class="text-sm text-slate-500">Upload real campus photos from your phone or computer. You can select multiple photos at once.</p>
+              </div>
+              <label class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#2271b1] hover:bg-[#135e96] text-white text-sm font-bold cursor-pointer shadow shrink-0">
+                <span class="material-symbols-outlined text-[20px]">add_photo_alternate</span>
+                <span>Upload Photos</span>
+                <input id="gallery-upload-input" type="file" accept="image/*" multiple class="visually-hidden" />
+              </label>
+            </div>
+
+            <div id="gallery-dropzone" class="p-6 rounded-xl border-2 border-dashed border-slate-300 bg-slate-50 text-center text-sm text-slate-500">
+              Drag &amp; drop photos here, or tap <strong>Upload Photos</strong> above (JPG, PNG, WebP).
+            </div>
+
+            <div id="gallery-editor-list" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+          </div>
+        </section>
+
+        <!-- PANEL 7: CAMPUS SPACES -->
+        <section id="panel-spaces" class="wp-panel space-y-6" hidden>
+          <div class="wp-card space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h2 class="text-xl font-extrabold text-slate-900">Campus Spaces ("More Than a Classroom")</h2>
+                <p class="text-sm text-slate-500">Add real rooms, play zones, libraries, and sports areas with photos. Hidden on public site until you add items.</p>
+              </div>
+              <button id="add-space-btn" type="button" class="px-4 py-2.5 rounded-lg bg-[#2271b1] text-white text-xs font-bold inline-flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-[18px]">add</span><span>Add Campus Space</span>
+              </button>
+            </div>
+            <div id="spaces-editor-list" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+          </div>
+        </section>
+
+        <!-- PANEL 8: EVENTS & NOTICES -->
+        <section id="panel-events" class="wp-panel space-y-6" hidden>
+          <div class="wp-card space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h2 class="text-xl font-extrabold text-slate-900">Upcoming Events</h2>
+                <p class="text-sm text-slate-500">Publish real campus events. Empty by default — section shows automatically once you add an event.</p>
+              </div>
+              <button id="add-event-btn" type="button" class="px-4 py-2.5 rounded-lg bg-[#2271b1] text-white text-xs font-bold inline-flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-[18px]">add</span><span>Add Event</span>
+              </button>
+            </div>
+            <div id="events-editor-list" class="space-y-4"></div>
+          </div>
+
+          <div class="wp-card space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h3 class="text-lg font-bold text-slate-900">Digital Notice Board</h3>
+                <p class="text-sm text-slate-500">Add official announcements and parent notices.</p>
+              </div>
+              <button id="add-notice-btn" type="button" class="px-4 py-2.5 rounded-lg bg-[#2271b1] text-white text-xs font-bold inline-flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-[18px]">add</span><span>Add Notice</span>
+              </button>
+            </div>
+            <div id="notices-editor-list" class="space-y-4"></div>
+          </div>
+        </section>
+
+        <!-- PANEL 9: TEAM, TESTIMONIALS & HIGHLIGHTS -->
+        <section id="panel-community" class="wp-panel space-y-6" hidden>
+          <div class="wp-card space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div><h2 class="text-xl font-extrabold text-slate-900">Educators &amp; Leadership Team</h2><p class="text-sm text-slate-500">Add real team profiles &amp; portraits.</p></div>
+              <button id="add-team-btn" type="button" class="px-4 py-2.5 rounded-lg bg-[#2271b1] text-white text-xs font-bold inline-flex items-center gap-1.5"><span class="material-symbols-outlined text-[18px]">add</span>Add Member</button>
+            </div>
+            <div id="team-editor-list" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+          </div>
+
+          <div class="wp-card space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div><h3 class="text-lg font-bold text-slate-900">Parent Voices / Testimonials</h3><p class="text-sm text-slate-500">Add real parent reviews.</p></div>
+              <button id="add-testimonial-btn" type="button" class="px-4 py-2.5 rounded-lg bg-[#2271b1] text-white text-xs font-bold inline-flex items-center gap-1.5"><span class="material-symbols-outlined text-[18px]">add</span>Add Review</button>
+            </div>
+            <div id="testimonials-editor-list" class="space-y-4"></div>
+          </div>
+
+          <div class="wp-card space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div><h3 class="text-lg font-bold text-slate-900">School Highlights / Milestones</h3><p class="text-sm text-slate-500">Add real awards or key milestones.</p></div>
+              <button id="add-highlight-btn" type="button" class="px-4 py-2.5 rounded-lg bg-[#2271b1] text-white text-xs font-bold inline-flex items-center gap-1.5"><span class="material-symbols-outlined text-[18px]">add</span>Add Highlight</button>
+            </div>
+            <div id="highlights-editor-list" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+          </div>
+        </section>
+
+        <!-- PANEL 10: SECTIONS VISIBILITY & FORMS -->
+        <section id="panel-sections" class="wp-panel space-y-6" hidden>
+          <div class="wp-card space-y-4">
+            <h2 class="text-xl font-extrabold text-slate-900">Show / Hide Website Sections</h2>
+            <p class="text-sm text-slate-500">Turn any section on or off like a WordPress page builder.</p>
+            <div id="visibility-toggles" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+          </div>
+
+          <div class="wp-card space-y-4">
+            <h3 class="text-lg font-bold text-slate-900">Enquiry &amp; Visit Section Copy</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div><label for="form-enquiry-heading" class="block text-sm font-bold text-slate-700 mb-1">Admissions Section Heading</label><input id="form-enquiry-heading" type="text" class="wp-input" /></div>
+              <div><label for="form-title" class="block text-sm font-bold text-slate-700 mb-1">Enquiry Card Title</label><input id="form-title" type="text" class="wp-input" /></div>
+              <div><label for="form-visit-heading" class="block text-sm font-bold text-slate-700 mb-1">Campus Visit Heading</label><input id="form-visit-heading" type="text" class="wp-input" /></div>
+              <div><label for="form-cta-heading" class="block text-sm font-bold text-slate-700 mb-1">Bottom Banner Headline</label><input id="form-cta-heading" type="text" class="wp-input" /></div>
+            </div>
+            <div><label for="form-enquiry-sub" class="block text-sm font-bold text-slate-700 mb-1">Admissions Subtitle</label><textarea id="form-enquiry-sub" rows="2" class="wp-input"></textarea></div>
+            <div><label for="form-visit-sub" class="block text-sm font-bold text-slate-700 mb-1">Campus Visit Subtitle</label><textarea id="form-visit-sub" rows="2" class="wp-input"></textarea></div>
+            <label class="inline-flex items-center gap-2.5 p-3 rounded-lg bg-slate-50 border border-slate-200 cursor-pointer">
+              <input id="form-show-transport" type="checkbox" class="w-4 h-4 accent-[#2271b1]" />
+              <span class="text-sm font-semibold text-slate-700">Show "School Bus / Transport Needed?" option in Enquiry Form</span>
+            </label>
+          </div>
+        </section>
+
+        <!-- PANEL 11: ACCOUNT & BACKUP -->
+        <section id="panel-account" class="wp-panel space-y-6" hidden>
+          <div id="php-credentials-card" class="wp-card space-y-4">
+            <h2 class="text-xl font-extrabold text-slate-900">Change Admin Credentials</h2>
+            <form id="credentials-form" class="grid grid-cols-1 sm:grid-cols-3 gap-4 items-end">
+              <div><label for="cred-current" class="block text-sm font-bold text-slate-700 mb-1">Current Password</label><input id="cred-current" type="password" required class="wp-input" /></div>
+              <div><label for="cred-user" class="block text-sm font-bold text-slate-700 mb-1">New Username</label><input id="cred-user" type="text" required minlength="3" class="wp-input" /></div>
+              <div><label for="cred-new" class="block text-sm font-bold text-slate-700 mb-1">New Password (optional)</label><input id="cred-new" type="password" minlength="6" placeholder="Leave blank to keep" class="wp-input" /></div>
+              <div class="sm:col-span-3">
+                <button type="submit" class="px-5 py-2.5 rounded-lg bg-[#2271b1] hover:bg-[#135e96] text-white text-sm font-bold">Update Login Details</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="wp-card space-y-4">
+            <h3 class="text-lg font-bold text-slate-900">Backup &amp; Portable Data</h3>
+            <p class="text-sm text-slate-500">Export your complete website configuration as JSON (`site-data.json`) or import a saved backup.</p>
+            <div class="flex flex-wrap gap-3">
+              <button id="export-json-btn" type="button" class="px-4 py-2.5 rounded-lg bg-slate-800 text-white text-sm font-bold inline-flex items-center gap-2 hover:bg-slate-900">
+                <span class="material-symbols-outlined text-[18px]">download</span><span>Download site-data.json</span>
+              </button>
+              <label class="px-4 py-2.5 rounded-lg bg-slate-100 border border-slate-300 text-slate-800 text-sm font-bold inline-flex items-center gap-2 cursor-pointer hover:bg-slate-200">
+                <span class="material-symbols-outlined text-[18px]">upload_file</span><span>Import Backup JSON</span>
+                <input id="import-json-input" type="file" accept="application/json,.json" class="visually-hidden" />
+              </label>
+              <button id="reset-clean-btn" type="button" class="px-4 py-2.5 rounded-lg bg-red-50 border border-red-200 text-red-700 text-sm font-bold inline-flex items-center gap-2 hover:bg-red-100">
+                <span class="material-symbols-outlined text-[18px]">restart_alt</span><span>Reset to Clean Default</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- Toast Region (popover="manual") -->
+  <div id="toast-region" role="region" aria-label="Notifications" class="toast-container"></div>
+
+  <script src="assets/js/admin.js" defer></script>
+</body>
+</html>

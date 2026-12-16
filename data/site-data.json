@@ -1,0 +1,173 @@
+{
+  "theme": {
+    "presetId": "modern-navy",
+    "primaryColor": "#002144",
+    "primaryContainerColor": "#19375c",
+    "secondaryColor": "#ba002d",
+    "secondaryHoverColor": "#e02641",
+    "accentColor": "#43b9b5",
+    "bgColor": "#f9f9ff",
+    "surfaceColor": "#ffffff",
+    "surfaceLowColor": "#f1f3ff",
+    "textColor": "#121b2e",
+    "mutedColor": "#43474e",
+    "fontFamily": "Plus Jakarta Sans",
+    "radiusScale": "balanced",
+    "sectionDensity": "balanced",
+    "headerStyle": "glass"
+  },
+  "site": {
+    "schoolName": "American School",
+    "cityTag": "Dahod",
+    "motto": "Play • Learn • Fun",
+    "logoUrl": "assets/images/school-logo.png",
+    "showTopBar": true,
+    "announcementText": "Admissions Open — Welcoming Young Learners",
+    "phone": "+91 73030 30080",
+    "whatsapp": "917303030080",
+    "email": "americanschool.dhd@gmail.com",
+    "address": "Dahod, Gujarat",
+    "mapsUrl": "",
+    "footerBio": "A joyful, modern learning campus in Dahod built around Play, Learn, and Fun — nurturing curiosity, creativity, and confidence.",
+    "copyrightText": "© 2026 American School Dahod. All rights reserved.",
+    "social": {
+      "instagram": "",
+      "facebook": "",
+      "youtube": ""
+    }
+  },
+  "visibility": {
+    "hero": true,
+    "triad": true,
+    "approach": true,
+    "pathway": true,
+    "domains": true,
+    "campusSpaces": true,
+    "gallery": true,
+    "events": true,
+    "notices": true,
+    "enquiry": true,
+    "visit": true,
+    "highlights": true,
+    "testimonials": true,
+    "team": true,
+    "ctaBanner": true
+  },
+  "hero": {
+    "badgeText": "Play • Learn • Fun • Dahod",
+    "headlineStart": "WHERE",
+    "headlineHighlight": "LEARNING",
+    "headlineMiddle": "MEETS INFINITE",
+    "headlineUnderline": "POSSIBILITY",
+    "subtitle": "At American School Dahod, children explore, create, play, and grow with curiosity, confidence, and joy every day.",
+    "primaryBtnText": "Admission Enquiry",
+    "secondaryBtnText": "View Photo Gallery",
+    "heroImage": "",
+    "heroCardTitle": "Joyful Learning Campus",
+    "heroCardSubtitle": "Welcoming, safe & activity-led spaces in Dahod"
+  },
+  "triad": {
+    "eyebrow": "Our Core Triad",
+    "heading": "Play • Learn • Fun",
+    "subheading": "Switch between our core pillars to explore how every school day inspires joyful growth.",
+    "play": {
+      "badge": "Active Play & Movement",
+      "title": "Play Sparks Natural Curiosity",
+      "description": "Through safe outdoor play, sensory movement, and cheerful team games, children build coordination, friendship, and healthy energy.",
+      "image": ""
+    },
+    "learn": {
+      "badge": "Joyful Discovery",
+      "title": "Curiosity-Driven Foundations",
+      "description": "Hands-on activities, visual storytelling, reading corners, and playful puzzles help young learners grasp ideas naturally without pressure.",
+      "image": ""
+    },
+    "fun": {
+      "badge": "Creative Expression",
+      "title": "Celebration, Art & Imagination",
+      "description": "Music, art, craft, storytelling, and joyful campus celebrations nurture happy hearts and confident young voices.",
+      "image": ""
+    }
+  },
+  "approach": {
+    "eyebrow": "Our Approach",
+    "heading": "A Different Way to Learn",
+    "subheading": "Thoughtfully designed for happy young minds in Dahod.",
+    "items": [
+      {
+        "icon": "auto_stories",
+        "tag": "Pillar 01",
+        "title": "Joyful Inquiry",
+        "description": "Gentle conceptual understanding through visual storytelling, open questions, and hands-on discovery.",
+        "footer": "Activity-Led Learning"
+      },
+      {
+        "icon": "toys",
+        "tag": "Pillar 02",
+        "title": "Build & Imagine",
+        "description": "Creative corners with building blocks, craft tools, puzzles, and interactive discovery kits.",
+        "footer": "Creative Exploration"
+      },
+      {
+        "icon": "park",
+        "tag": "Pillar 03",
+        "title": "Nature & Wonder",
+        "description": "Fresh outdoor movement, sensory play, and joyful curiosity about the world around us.",
+        "footer": "Outdoor Discovery"
+      },
+      {
+        "icon": "favorite",
+        "tag": "Pillar 04",
+        "title": "Kindness & Confidence",
+        "description": "Caring manners, sharing, polite communication, and happy confidence in a warm setting.",
+        "footer": "Values & Habits"
+      }
+    ]
+  },
+  "pathway": {
+    "eyebrow": "Daily Rhythm",
+    "heading": "The Joyful Growth Pathway",
+    "subheading": "Five simple steps woven into every child's experience at school.",
+    "items": [
+      { "step": "01", "tag": "Curiosity", "title": "Discover", "description": "Sensory play, joyful sounds, colors, and warm bonding." },
+      { "step": "02", "tag": "Wonder", "title": "Explore", "description": "Interactive stories, playful numbers, and active movement." },
+      { "step": "03", "tag": "Imagination", "title": "Create", "description": "Art, clay, music, building blocks, and creative expression." },
+      { "step": "04", "tag": "Teamwork", "title": "Collaborate", "description": "Group puzzles, team play, listening, and sharing." },
+      { "step": "05", "tag": "Confidence", "title": "Shine & Grow", "description": "Expressive speaking, problem solving, and daily pride." }
+    ]
+  },
+  "domains": {
+    "eyebrow": "Holistic Experiences",
+    "heading": "Explore Your World",
+    "subheading": "Eight joyful areas crafted to nurture bright curiosity and creativity.",
+    "items": [
+      { "icon": "smart_toy", "title": "Creative Logic & Tech", "description": "Fun logic puzzles, visual learning boards, and guided discovery kits.", "tag": "Interactive" },
+      { "icon": "science", "title": "Wonder & Nature", "description": "Simple hands-on nature curiosity and exciting mini-explorations.", "tag": "Discovery" },
+      { "icon": "palette", "title": "Art & Craft Studio", "description": "Painting, clay modeling, origami, and colorful creative projects.", "tag": "Creative Studio" },
+      { "icon": "menu_book", "title": "Stories & Languages", "description": "Joyful phonics, picture books, and confident everyday speaking.", "tag": "Reading" },
+      { "icon": "calculate", "title": "Numbers & Puzzles", "description": "Counting games, shape blocks, patterns, and playful brain teasers.", "tag": "Logical Play" },
+      { "icon": "sports_soccer", "title": "Active Play & Games", "description": "Outdoor movement, stretching, coordination games, and teamwork.", "tag": "Play & Sports" },
+      { "icon": "music_note", "title": "Music & Rhythm", "description": "Sing-along circles, rhythm instruments, dance, and stage expression.", "tag": "Performing Arts" },
+      { "icon": "diversity_3", "title": "Kindness & Habits", "description": "Caring manners, teamwork, healthy routines, and self-confidence.", "tag": "Life Skills" }
+    ]
+  },
+  "campusSpaces": [],
+  "gallery": [],
+  "events": [],
+  "notices": [],
+  "highlights": [],
+  "testimonials": [],
+  "team": [],
+  "forms": {
+    "enquiryEyebrow": "Welcome To Our Campus",
+    "enquiryHeading": "Your Child's Next Chapter Starts Here",
+    "enquirySubtitle": "Reach out to American School Dahod directly — enquiries go straight to our email and WhatsApp desk.",
+    "formTitle": "Admission Enquiry Form",
+    "formSubtitle": "We respond promptly to every family enquiry.",
+    "showTransportOption": true,
+    "visitHeading": "See Our Campus in Action",
+    "visitSubtitle": "Visit our welcoming campus in Dahod, explore the spaces in person, and meet our caring team.",
+    "ctaHeading": "READY TO BEGIN THE JOURNEY?",
+    "ctaSubtitle": "Give your child a joyful, caring, and inspiring learning experience at American School Dahod."
+  }
+}
